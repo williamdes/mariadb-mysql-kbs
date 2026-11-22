@@ -91,6 +91,21 @@ $variables = [];
 $nbr                = 0;
 $nbrConflicts       = 0;
 $nbrConflictsSolved = 0;
+
+/**
+ * These URLs are published to the consumers of the merged files, so only
+ * absolute https URLs with a host are accepted. Refuse anything else rather
+ * than emitting a `javascript:` (or similar) URL.
+ */
+function validateUrl($url): string
+{
+    if (is_string($url) !== true || preg_match('#^https://[a-z0-9.-]+#i', $url) !== 1) {
+        throw new RuntimeException('Refusing non-https URL in the knowledge base: ' . var_export($url, true));
+    }
+
+    return $url;
+}
+
 foreach ($files as $file) {
     $fileData = json_decode(file_get_contents($file));
     if (isset($fileData->data) === false) {
@@ -109,7 +124,7 @@ foreach ($files as $file) {
                 $variables[$identifier] = $doc;
                 $kbEntry                = new stdClass();
                 $kbEntry->anchor        = $doc->id ?? null;
-                $kbEntry->url           = $fileData->url;
+                $kbEntry->url           = validateUrl($fileData->url ?? null);
                 $doc->ids[]             = $kbEntry;
                 unset($doc->id);
             } else {
@@ -118,7 +133,7 @@ foreach ($files as $file) {
                 }
                 $kbEntry         = new stdClass();
                 $kbEntry->anchor = $doc->id;
-                $kbEntry->url    = $fileData->url;
+                $kbEntry->url    = validateUrl($fileData->url ?? null);
                 $doc->ids[]      = $kbEntry;
                 unset($doc->id);
                 //echo $identifier." duplicate ! in ".str_replace($dataDir, "", $file).PHP_EOL;
@@ -449,11 +464,13 @@ foreach ($fileOut->vars as $id => &$doc) {
         $kbEntryMin->a = $kbEntry->anchor;
 
         $kbEntryMin->u = $urlId;
-        if (preg_match('/mysql\.com/', $kbEntry->url)) {
+        $urlHost       = parse_url((string) $kbEntry->url, PHP_URL_HOST);
+        $urlHost       = is_string($urlHost) ? strtolower($urlHost) : '';
+        if ($urlHost === 'mysql.com' || substr($urlHost, -10) === '.mysql.com') {
             $kbEntryMin->t = $fileOut->types['MYSQL'];
-        } elseif (preg_match('/mariadb\.com/', $kbEntry->url)) {
+        } elseif ($urlHost === 'mariadb.com' || substr($urlHost, -12) === '.mariadb.com') {
             $kbEntryMin->t = $fileOut->types['MARIADB'];
-        } elseif (preg_match('/docs\.aws\.amazon\.com/', $kbEntry->url)) {
+        } elseif ($urlHost === 'docs.aws.amazon.com') {
             $kbEntryMin->t = $fileOut->types['AURORA-MYSQL'];
         }
         $data->a[] = $kbEntryMin;
@@ -465,13 +482,12 @@ $fileOut->varTypes = array_flip($fileOut->varTypes);
 $fileOut->version  = 2.0;
 file_put_contents(__DIR__ . '/../dist/merged-ultraslim.json', json_encode($fileOut, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . PHP_EOL);
 
-$content = '<?php' . PHP_EOL . '$data = ' . json_encode($fileOut, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . ';' . PHP_EOL;
-
-$content = str_replace(
-    ['{', '}', ':'],
-    ['[', ']', '=>'],
-    $content
-);
+// Use var_export() so the emitted PHP is a faithful, safely-escaped literal.
+// A blind str_replace() over the JSON also rewrote ':' , '{' and '}' inside
+// string values, corrupting every URL (https=>//...) and any default value.
+// The round-trip keeps the historical array shape consumers already rely on.
+$data    = json_decode(json_encode($fileOut, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), true);
+$content = '<?php' . PHP_EOL . '$data = ' . var_export($data, true) . ';' . PHP_EOL;
 
 file_put_contents(__DIR__ . '/../dist/merged-ultraslim.php', $content);
 echo 'Files merged !' . PHP_EOL;

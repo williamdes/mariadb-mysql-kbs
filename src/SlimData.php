@@ -128,11 +128,13 @@ class SlimData extends stdClass implements JsonSerializable
                         if ($entry->a === null) {
                             unset($entry->a);
                         }
-                        if (preg_match('!^https://mariadb.com!', $kbd->getUrl())) {
+                        // Anchored to the full host so a look-alike such as
+                        // https://mariadb.com.evil.tld cannot match.
+                        if (preg_match('!^https://mariadb\.com/!', $kbd->getUrl())) {
                             $entry->t = $this->types['MARIADB'];
-                        } elseif (preg_match('!^https://dev.mysql.com!', $kbd->getUrl())) {
+                        } elseif (preg_match('!^https://dev\.mysql\.com/!', $kbd->getUrl())) {
                             $entry->t = $this->types['MYSQL'];
-                        } elseif (preg_match('!^https://docs.aws.amazon.com!', $kbd->getUrl())) {
+                        } elseif (preg_match('!^https://docs\.aws\.amazon\.com/!', $kbd->getUrl())) {
                             $entry->t = $this->types['AURORA-MYSQL'];
                         }
                         if (isset($entry->t)) {// If has no valid type, skip.

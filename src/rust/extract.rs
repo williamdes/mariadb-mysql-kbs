@@ -90,6 +90,26 @@ pub fn get_html_from_url(agent: Agent, url: &str) -> Result<QueryResponse, Query
     }
 }
 
+/// Maximum number of bytes read from a response body (10 MiB, the same cap
+/// ureq applies by default). An unbounded read would let a hostile or broken
+/// server exhaust memory.
+const MAX_BODY_BYTES: u64 = 10 * 1024 * 1024;
+
+/// Remote content is untrusted. Keep it from driving the terminal: ANSI/OSC
+/// escape sequences can retitle the window or write to the clipboard. Newlines
+/// and tabs are preserved; every other control character is shown escaped.
+fn sanitize_for_terminal(text: &str) -> String {
+    let mut out = String::with_capacity(text.len());
+    for ch in text.chars() {
+        match ch {
+            '\n' | '\t' => out.push(ch),
+            c if c.is_control() => out.push_str(&format!("\\x{:02x}", c as u32)),
+            c => out.push(c),
+        }
+    }
+    out
+}
+
 /// Fetch a URL exactly as the extractor does (same client and headers) and
 /// print the raw HTTP response — status code, version, headers and body — to
 /// make debugging what a page returns easy from the CLI.
@@ -102,13 +122,16 @@ pub fn debug_url(url: &str) {
         Ok(mut response) => {
             let final_url = response.get_uri().to_string();
             println!("{:?} {}", response.version(), response.status());
-            println!("URL: {final_url}");
+            println!("URL: {}", sanitize_for_terminal(&final_url));
             for (name, value) in response.headers() {
-                println!("{name}: {}", value.to_str().unwrap_or("<non-utf8>"));
+                println!(
+                    "{name}: {}",
+                    sanitize_for_terminal(value.to_str().unwrap_or("<non-utf8>"))
+                );
             }
             println!();
-            match response.body_mut().read_to_string() {
-                Ok(body) => println!("{body}"),
+            match response.body_mut().with_config().limit(MAX_BODY_BYTES).read_to_string() {
+                Ok(body) => println!("{}", sanitize_for_terminal(&body)),
                 Err(err) => eprintln!("<failed to read body: {err}>"),
             }
         }

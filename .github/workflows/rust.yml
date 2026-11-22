@@ -34,7 +34,7 @@ jobs:
         name: Build and test
         steps:
             - name: Checkout repository
-              uses: actions/checkout@v6
+              uses: actions/checkout@v7
             - name: Install Rust toolchain
               uses: dtolnay/rust-toolchain@stable
               with:
@@ -68,7 +68,7 @@ jobs:
                 echo "$HOME/.local/bin" >> $GITHUB_PATH
             - name: Run grcov
               run: grcov . --binary-path target/debug/deps/ -s . -t lcov --branch --ignore-not-existing --ignore '../**' --ignore '/*' -o coverage.lcov
-            - uses: codecov/codecov-action@v5
+            - uses: codecov/codecov-action@v7
               with:
                   files: ./coverage.lcov
                   flags: rust

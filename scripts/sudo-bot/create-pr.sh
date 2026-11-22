@@ -1,6 +1,6 @@
 #!/bin/sh -eu
 
-ROOT="$(realpath "$(dirname $0)/../../")"
+ROOT="$(realpath "$(dirname "$0")/../../")"
 HOME="$(realpath ~/)"
 
 echo "Running in: ${ROOT}"
@@ -22,7 +22,9 @@ moveBuildToTempFolder() {
 
 cleanGhPages() {
     git checkout gh-pages
-    git ls-files ./ | grep -v -P '^.github' | xargs -r -n 1 rm -v
+    # NUL-separated so filenames containing spaces/newlines are handled, and
+    # `rm --` so a name starting with '-' is not parsed as an option.
+    git ls-files -z ./ | grep -zv -P '^.github' | xargs -0 -r rm -v --
     # Delete remaining files
     find ./ -not -path ./ -not -path '*/.git*' -not -path '*/.github*' -print -delete
 }
@@ -38,8 +40,8 @@ extractSecrets() {
 }
 
 copyUsefullFiles() {
-    cp ./scripts/sudo-bot/${TEMPLATE_FILE} ~/${TEMPLATE_FILE}
-    cp ./scripts/sudo-bot/.sudo-bot-ignore ~/.sudo-bot-ignore
+    cp "./scripts/sudo-bot/${TEMPLATE_FILE}" "${HOME}/${TEMPLATE_FILE}"
+    cp ./scripts/sudo-bot/.sudo-bot-ignore "${HOME}/.sudo-bot-ignore"
 }
 
 flushSecrets() {
@@ -47,8 +49,8 @@ flushSecrets() {
 }
 
 flushUsefullFiles() {
-    rm ~/${TEMPLATE_FILE}
-    rm ~/.sudo-bot-ignore
+    rm "${HOME}/${TEMPLATE_FILE}"
+    rm "${HOME}/.sudo-bot-ignore"
 }
 
 printf 'Running script...\n'
@@ -77,12 +79,12 @@ fi
 
 printf 'Found at: %s\n' "${SUDO_BOT}"
 
-$SUDO_BOT --version
+"${SUDO_BOT}" --version
 
 printf 'Running...\n'
 
 # Manually expand ~ because NodeJs seems not understanding it
-$SUDO_BOT --verbose \
+"${SUDO_BOT}" --verbose \
     --jwt-file="${HOME}/.secret_jwt.pem" \
     --gh-app-id='17453' \
     --installation-id="${INSTALLATION_ID}" \

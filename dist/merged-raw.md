@@ -2211,6 +2211,7 @@
 |----|-----|
 |Name|`wsrep_black_box_size`|
 |Command line|`--wsrep-black-box-size=#`|
+|Type of variable|`byte`|
 |Scope|`global`|
 |Default value|`0`|
 |Dynamic|`true`|

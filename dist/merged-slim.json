@@ -1948,6 +1948,7 @@
             "scope": [
                 "global"
             ],
+            "type": "byte",
             "ids": [
                 "13#wsrep_black_box_size"
             ]

@@ -42,6 +42,8 @@ pub fn clean_type(type_str: String) -> Option<String> {
             || type_str.contains("size in mb")
             || type_str.contains("bytes read from")
             || type_str.contains("bytes written to")
+            // e.g. "numeric (bytes)" as documented for wsrep_black_box_size
+            || type_str.contains("(bytes)")
         {
             return Some("byte".to_string());
         } else if type_str.contains("number of")
@@ -421,6 +423,13 @@ mod tests {
     #[test]
     fn clean_binary_types_in_bytes() {
         let type_str = clean_type("in bytes".to_string());
+        assert_eq!(type_str, Some("byte".to_string()));
+    }
+
+    #[test]
+    fn clean_binary_types_numeric_bytes() {
+        // wsrep_black_box_size documents "Data Type: Numeric (bytes)"
+        let type_str = clean_type("numeric (bytes)".to_string());
         assert_eq!(type_str, Some("byte".to_string()));
     }
 

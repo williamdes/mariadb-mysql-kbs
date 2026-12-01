@@ -2455,6 +2455,7 @@
             "scope": [
                 "global"
             ],
+            "type": "byte",
             "ids": [
                 {
                     "anchor": "wsrep_black_box_size",

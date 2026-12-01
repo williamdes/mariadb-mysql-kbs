@@ -2242,6 +2242,7 @@ $data = array (
     'wsrep_black_box_size' => 
     array (
       'd' => true,
+      't' => 9,
       'a' => 
       array (
         0 => 

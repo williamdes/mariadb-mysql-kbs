@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "default": "0 (from MariaDB 11.0, when the variable returned to a numeric type)fix_reuse_range_for_ref, fix_card_multiplier (from MariaDB 10.6.20 and MariaDB 10.11.10, before MariaDB 11.0)Empty (from MariaDB 10.6.18 and MariaDB 10.11.8, when the data type became set)0 (in MariaDB 10.6.17 and MariaDB 10.11.7, when the data type was numeric)",
+      "dynamic": true,
+      "id": "optimizer_adjust_secondary_key_costs",
+      "name": "optimizer_adjust_secondary_key_costs",
+      "scope": [
+        "global",
+        "session"
+      ],
+      "type": "set"
+    }
+  ],
+  "name": "optimizer-adjust-secondary-key-costs",
+  "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizations/optimizer_adjust_secondary_key_costs"
+}

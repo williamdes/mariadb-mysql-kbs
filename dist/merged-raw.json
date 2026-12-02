@@ -4409,6 +4409,39 @@
                 }
             ]
         },
+        "max_tmp_session_space_usage": {
+            "cli": "--max-tmp-session-space-usage=num",
+            "default": "1099511627776",
+            "dynamic": true,
+            "name": "max_tmp_session_space_usage",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "max_tmp_session_space_usage",
+                    "url": "https://mariadb.com/docs/server/security/limiting-size-of-created-disk-temporary-files-and-tables/max_tmp_session_space_usage-system-variable"
+                }
+            ]
+        },
+        "max_tmp_total_space_usage": {
+            "cli": "--max-tmp-total-space-usage=num",
+            "default": "1099511627776",
+            "dynamic": true,
+            "name": "max_tmp_total_space_usage",
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "max_tmp_total_space_usage",
+                    "url": "https://mariadb.com/docs/server/security/limiting-size-of-created-disk-temporary-files-and-tables/max_tmp_total_space_usage-system-variable"
+                }
+            ]
+        },
         "Mroonga_count_skip": {
             "name": "Mroonga_count_skip",
             "type": "integer",
@@ -9482,6 +9515,22 @@
                 {
                     "anchor": "rocksdb_write_policy",
                     "url": "https://mariadb.com/docs/server/server-usage/storage-engines/myrocks/myrocks-system-variables"
+                }
+            ]
+        },
+        "optimizer_adjust_secondary_key_costs": {
+            "default": "0 (from MariaDB 11.0, when the variable returned to a numeric type)fix_reuse_range_for_ref, fix_card_multiplier (from MariaDB 10.6.20 and MariaDB 10.11.10, before MariaDB 11.0)Empty (from MariaDB 10.6.18 and MariaDB 10.11.8, when the data type became set)0 (in MariaDB 10.6.17 and MariaDB 10.11.7, when the data type was numeric)",
+            "dynamic": true,
+            "name": "optimizer_adjust_secondary_key_costs",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "set",
+            "ids": [
+                {
+                    "anchor": "optimizer_adjust_secondary_key_costs",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizations/optimizer_adjust_secondary_key_costs"
                 }
             ]
         },
@@ -33284,6 +33333,89 @@
                 {
                     "anchor": "userstat",
                     "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizations/statistics-for-optimizing-queries/user-statistics"
+                }
+            ]
+        },
+        "mhnsw_default_distance": {
+            "cli": "--mhnsw-default-distance=val",
+            "default": "euclidean",
+            "dynamic": true,
+            "name": "mhnsw_default_distance",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "euclidean",
+                "cosine"
+            ],
+            "ids": [
+                {
+                    "anchor": "mhnsw_default_distance",
+                    "url": "https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables"
+                }
+            ]
+        },
+        "mhnsw_default_m": {
+            "cli": "--mhnsw-default-m=#",
+            "default": "6",
+            "dynamic": true,
+            "name": "mhnsw_default_m",
+            "range": {
+                "from": 3,
+                "to": 200
+            },
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "mhnsw_default_m",
+                    "url": "https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables"
+                }
+            ]
+        },
+        "mhnsw_ef_search": {
+            "cli": "--mhnsw-ef-search=#",
+            "default": "20",
+            "dynamic": true,
+            "name": "mhnsw_ef_search",
+            "range": {
+                "from": 1,
+                "to": 10000
+            },
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "mhnsw_ef_search",
+                    "url": "https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables"
+                }
+            ]
+        },
+        "mhnsw_max_cache_size": {
+            "cli": "--mhnsw-max-cache-size=#",
+            "default": "16777216",
+            "dynamic": true,
+            "name": "mhnsw_max_cache_size",
+            "range": {
+                "from": 1048576,
+                "to": 1.8446744073709552e+19
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "mhnsw_max_cache_size",
+                    "url": "https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables"
                 }
             ]
         },

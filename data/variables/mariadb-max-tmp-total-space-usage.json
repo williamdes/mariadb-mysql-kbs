@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "cli": "--max-tmp-total-space-usage=num",
+      "default": "1099511627776",
+      "dynamic": true,
+      "id": "max_tmp_total_space_usage",
+      "name": "max_tmp_total_space_usage",
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    }
+  ],
+  "name": "max-tmp-total-space-usage",
+  "url": "https://mariadb.com/docs/server/security/limiting-size-of-created-disk-temporary-files-and-tables/max_tmp_total_space_usage-system-variable"
+}

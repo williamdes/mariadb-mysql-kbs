@@ -3823,6 +3823,36 @@
 |------|----|
 |mariadb.com|[server_audit_writes_failed](https://mariadb.com/docs/server/reference/plugins/mariadb-audit-plugin/mariadb-audit-plugin-status-variables#server_audit_writes_failed)|
 
+## max_tmp_session_space_usage
+|name|value|
+|----|-----|
+|Name|`max_tmp_session_space_usage`|
+|Command line|`--max-tmp-session-space-usage=num`|
+|Type of variable|`integer`|
+|Scope|`global`, `session`|
+|Default value|`1099511627776`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[max_tmp_session_space_usage](https://mariadb.com/docs/server/security/limiting-size-of-created-disk-temporary-files-and-tables/max_tmp_session_space_usage-system-variable#max_tmp_session_space_usage)|
+
+## max_tmp_total_space_usage
+|name|value|
+|----|-----|
+|Name|`max_tmp_total_space_usage`|
+|Command line|`--max-tmp-total-space-usage=num`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`1099511627776`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[max_tmp_total_space_usage](https://mariadb.com/docs/server/security/limiting-size-of-created-disk-temporary-files-and-tables/max_tmp_total_space_usage-system-variable#max_tmp_total_space_usage)|
+
 ## Mroonga_count_skip
 |name|value|
 |----|-----|
@@ -8123,6 +8153,20 @@
 |source|anchor name|
 |------|----|
 |mariadb.com|[rocksdb_write_policy](https://mariadb.com/docs/server/server-usage/storage-engines/myrocks/myrocks-system-variables#rocksdb_write_policy)|
+
+## optimizer_adjust_secondary_key_costs
+|name|value|
+|----|-----|
+|Name|`optimizer_adjust_secondary_key_costs`|
+|Type of variable|`set`|
+|Scope|`global`, `session`|
+|Default value|`0 (from MariaDB 11.0, when the variable returned to a numeric type)fix_reuse_range_for_ref, fix_card_multiplier (from MariaDB 10.6.20 and MariaDB 10.11.10, before MariaDB 11.0)Empty (from MariaDB 10.6.18 and MariaDB 10.11.8, when the data type became set)0 (in MariaDB 10.6.17 and MariaDB 10.11.7, when the data type was numeric)`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[optimizer_adjust_secondary_key_costs](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizations/optimizer_adjust_secondary_key_costs#optimizer_adjust_secondary_key_costs)|
 
 ## oqgraph_allow_create_integer_latch
 |name|value|
@@ -26488,6 +26532,70 @@
 |source|anchor name|
 |------|----|
 |mariadb.com|[userstat](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizations/statistics-for-optimizing-queries/user-statistics#userstat)|
+
+## mhnsw_default_distance
+|name|value|
+|----|-----|
+|Name|`mhnsw_default_distance`|
+|Command line|`--mhnsw-default-distance=val`|
+|Type of variable|`enumeration`|
+|Scope|`global`, `session`|
+|Default value|`euclidean`|
+|Dynamic|`true`|
+|Valid value(s)|`euclidean`, `cosine`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[mhnsw_default_distance](https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables#mhnsw_default_distance)|
+
+## mhnsw_default_m
+|name|value|
+|----|-----|
+|Name|`mhnsw_default_m`|
+|Command line|`--mhnsw-default-m=#`|
+|Type of variable|`integer`|
+|Scope|`global`, `session`|
+|Default value|`6`|
+|Dynamic|`true`|
+|Range|from: `3` to: `200`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[mhnsw_default_m](https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables#mhnsw_default_m)|
+
+## mhnsw_ef_search
+|name|value|
+|----|-----|
+|Name|`mhnsw_ef_search`|
+|Command line|`--mhnsw-ef-search=#`|
+|Type of variable|`integer`|
+|Scope|`global`, `session`|
+|Default value|`20`|
+|Dynamic|`true`|
+|Range|from: `1` to: `10000`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[mhnsw_ef_search](https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables#mhnsw_ef_search)|
+
+## mhnsw_max_cache_size
+|name|value|
+|----|-----|
+|Name|`mhnsw_max_cache_size`|
+|Command line|`--mhnsw-max-cache-size=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`16777216`|
+|Dynamic|`true`|
+|Range|from: `1048576` to: `1.844674407371E+19`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[mhnsw_max_cache_size](https://mariadb.com/docs/server/reference/sql-structure/vectors/vector-system-variables#mhnsw_max_cache_size)|
 
 ## system_versioning_alter_history
 |name|value|

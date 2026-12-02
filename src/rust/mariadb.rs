@@ -233,6 +233,23 @@ const PAGES: &[Page] = &[
         url: "reference/plugins/other-plugins/query-response-time-plugin",
         name: "query-response-time-plugin-variables",
     },
+    // --- variables that only have their own dedicated reference page ---
+    Page {
+        url: "security/limiting-size-of-created-disk-temporary-files-and-tables/max_tmp_session_space_usage-system-variable",
+        name: "max-tmp-session-space-usage",
+    },
+    Page {
+        url: "security/limiting-size-of-created-disk-temporary-files-and-tables/max_tmp_total_space_usage-system-variable",
+        name: "max-tmp-total-space-usage",
+    },
+    Page {
+        url: "reference/sql-structure/vectors/vector-system-variables",
+        name: "vector-system-variables",
+    },
+    Page {
+        url: "ha-and-performance/optimization-and-tuning/query-optimizations/optimizer_adjust_secondary_key_costs",
+        name: "optimizer-adjust-secondary-key-costs",
+    },
 ];
 
 pub fn get_pages() -> Vec<PageProcess<'static>> {

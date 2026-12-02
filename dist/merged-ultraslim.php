@@ -20584,6 +20584,50 @@ $data = array (
         ),
       ),
     ),
+    'Com_revoke_role' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'com_revoke_role',
+          'u' => 52,
+          't' => 2,
+        ),
+      ),
+    ),
+    'Com_show_variables' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'com_show_variables',
+          'u' => 52,
+          't' => 2,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Feature_vector_index' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'feature_vector_index',
+          'u' => 52,
+          't' => 2,
+        ),
+      ),
+    ),
     'allow_suspicious_udfs' => 
     array (
       't' => 2,
@@ -50162,18 +50206,6 @@ $data = array (
       ),
     ),
     'Com_show_replicas' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_show_variables' => 
     array (
       'a' => 
       array (

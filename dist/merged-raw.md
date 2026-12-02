@@ -16405,6 +16405,41 @@
 |dev.mysql.com|[statvar_Uptime_since_flush_status](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Uptime_since_flush_status)|
 |dev.mysql.com|[statvar_Uptime_since_flush_status](https://dev.mysql.com/doc/refman/5.7/en/server-status-variables.html#statvar_Uptime_since_flush_status)|
 
+## Com_revoke_role
+|name|value|
+|----|-----|
+|Name|`Com_revoke_role`|
+|Type of variable|`integer`|
+|Scope|`global`, `session`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[com_revoke_role](https://mariadb.com/docs/server/server-management/variables-and-modes/server-status-variables#com_revoke_role)|
+
+## Com_show_variables
+|name|value|
+|----|-----|
+|Name|`Com_show_variables`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[com_show_variables](https://mariadb.com/docs/server/server-management/variables-and-modes/server-status-variables#com_show_variables)|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Feature_vector_index
+|name|value|
+|----|-----|
+|Name|`Feature_vector_index`|
+|Type of variable|`integer`|
+|Scope|`global`, `session`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[feature_vector_index](https://mariadb.com/docs/server/server-management/variables-and-modes/server-status-variables#feature_vector_index)|
+
 ## allow_suspicious_udfs
 |name|value|
 |----|-----|
@@ -41912,16 +41947,6 @@
 |name|value|
 |----|-----|
 |Name|`Com_show_replicas`|
-
-### Documentation(s)
-|source|anchor name|
-|------|----|
-|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
-
-## Com_show_variables
-|name|value|
-|----|-----|
-|Name|`Com_show_variables`|
 
 ### Documentation(s)
 |source|anchor name|

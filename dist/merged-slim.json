@@ -14313,6 +14313,35 @@
                 "48#statvar_Uptime_since_flush_status"
             ]
         },
+        "Com_revoke_role": {
+            "name": "Com_revoke_role",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                "52#com_revoke_role"
+            ]
+        },
+        "Com_show_variables": {
+            "name": "Com_show_variables",
+            "ids": [
+                "52#com_show_variables",
+                "47#statvar_Com_xxx"
+            ]
+        },
+        "Feature_vector_index": {
+            "name": "Feature_vector_index",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                "52#feature_vector_index"
+            ]
+        },
         "allow_suspicious_udfs": {
             "cli": "--allow-suspicious-udfs[={OFF|ON}]",
             "default": "OFF",
@@ -36981,12 +37010,6 @@
         },
         "Com_show_replicas": {
             "name": "Com_show_replicas",
-            "ids": [
-                "47#statvar_Com_xxx"
-            ]
-        },
-        "Com_show_variables": {
-            "name": "Com_show_variables",
             "ids": [
                 "47#statvar_Com_xxx"
             ]

@@ -20274,6 +20274,47 @@
                 }
             ]
         },
+        "Com_revoke_role": {
+            "name": "Com_revoke_role",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "com_revoke_role",
+                    "url": "https://mariadb.com/docs/server/server-management/variables-and-modes/server-status-variables"
+                }
+            ]
+        },
+        "Com_show_variables": {
+            "name": "Com_show_variables",
+            "ids": [
+                {
+                    "anchor": "com_show_variables",
+                    "url": "https://mariadb.com/docs/server/server-management/variables-and-modes/server-status-variables"
+                },
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Feature_vector_index": {
+            "name": "Feature_vector_index",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "feature_vector_index",
+                    "url": "https://mariadb.com/docs/server/server-management/variables-and-modes/server-status-variables"
+                }
+            ]
+        },
         "allow_suspicious_udfs": {
             "cli": "--allow-suspicious-udfs[={OFF|ON}]",
             "default": "OFF",
@@ -50853,15 +50894,6 @@
         },
         "Com_show_replicas": {
             "name": "Com_show_replicas",
-            "ids": [
-                {
-                    "anchor": "statvar_Com_xxx",
-                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
-                }
-            ]
-        },
-        "Com_show_variables": {
-            "name": "Com_show_variables",
             "ids": [
                 {
                     "anchor": "statvar_Com_xxx",

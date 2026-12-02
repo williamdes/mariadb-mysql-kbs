@@ -2844,6 +2844,33 @@
         "global"
       ],
       "type": "integer"
+    },
+    {
+      "id": "com_revoke_role",
+      "name": "Com_revoke_role",
+      "scope": [
+        "global",
+        "session"
+      ],
+      "type": "integer"
+    },
+    {
+      "id": "com_show_variables",
+      "name": "Com_show_variables",
+      "scope": [
+        "global",
+        "session"
+      ],
+      "type": "integer"
+    },
+    {
+      "id": "feature_vector_index",
+      "name": "Feature_vector_index",
+      "scope": [
+        "global",
+        "session"
+      ],
+      "type": "integer"
     }
   ],
   "name": "server-status-variables",

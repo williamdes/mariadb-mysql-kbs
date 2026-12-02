@@ -3,6 +3,7 @@
 #![cfg_attr(test, allow(clippy::all, clippy::pedantic, clippy::nursery))]
 
 pub mod aurora_mysql;
+pub mod check_variables;
 pub mod cleaner;
 pub mod data;
 pub mod extract;
@@ -59,6 +60,31 @@ enum Commands {
         )]
         source: ExtractCommands,
     },
+    #[command(
+        about = "Start MySQL/MariaDB Docker containers to find variables missing from the data",
+        long_about = "Discover available versions from the Docker Hub registry API, run each \
+                      selected major.minor container, query SHOW GLOBAL VARIABLES/STATUS and \
+                      report the names absent from data/variables/."
+    )]
+    CheckServerVariables {
+        #[arg(long, value_enum, default_value_t = CheckFamily::All, help = "Server family to check")]
+        family: CheckFamily,
+        #[arg(long, help = "Only the newest minor of each major version")]
+        latest_per_major: bool,
+        #[arg(
+            long,
+            value_name = "LIST",
+            value_delimiter = ',',
+            help = "Comma-separated minor versions to check (e.g. 8.0,8.4,11.4)"
+        )]
+        versions: Vec<String>,
+        #[arg(long, default_value_t = 180, help = "Seconds to wait for each server to be ready")]
+        timeout: u64,
+        #[arg(long, help = "Keep pulled images after checking")]
+        keep_images: bool,
+        #[arg(long, value_name = "FILE", help = "Write a full JSON report to this file")]
+        output: Option<String>,
+    },
 }
 
 #[derive(ValueEnum, Copy, Clone, Debug, PartialEq, Eq)]
@@ -66,6 +92,13 @@ enum ExtractCommands {
     All,
     Mysql,
     AuroraMysql,
+    Mariadb,
+}
+
+#[derive(ValueEnum, Copy, Clone, Debug)]
+enum CheckFamily {
+    All,
+    Mysql,
     Mariadb,
 }
 
@@ -104,5 +137,29 @@ fn main() {
                 find_missing_data::run(extract::ExtractionPreference::MariaDB);
             }
         },
+        Commands::CheckServerVariables {
+            family,
+            latest_per_major,
+            versions,
+            timeout,
+            keep_images,
+            output,
+        } => {
+            let family = match family {
+                CheckFamily::All => check_variables::Family::All,
+                CheckFamily::Mysql => check_variables::Family::MySql,
+                CheckFamily::Mariadb => check_variables::Family::MariaDB,
+            };
+            check_variables::run(
+                family,
+                check_variables::Options {
+                    latest_per_major,
+                    versions,
+                    timeout,
+                    keep_images,
+                    output,
+                },
+            );
+        }
     }
 }

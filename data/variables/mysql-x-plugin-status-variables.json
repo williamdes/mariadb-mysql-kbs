@@ -1,0 +1,322 @@
+{
+  "data": [
+    {
+      "id": "statvar_Mysqlx_aborted_clients",
+      "name": "Mysqlx_aborted_clients"
+    },
+    {
+      "id": "statvar_Mysqlx_address",
+      "name": "Mysqlx_address"
+    },
+    {
+      "id": "statvar_Mysqlx_bytes_received",
+      "name": "Mysqlx_bytes_received"
+    },
+    {
+      "id": "statvar_Mysqlx_bytes_received_compressed_payload",
+      "name": "Mysqlx_bytes_received_compressed_payload"
+    },
+    {
+      "id": "statvar_Mysqlx_bytes_received_uncompressed_frame",
+      "name": "Mysqlx_bytes_received_uncompressed_frame"
+    },
+    {
+      "id": "statvar_Mysqlx_bytes_sent",
+      "name": "Mysqlx_bytes_sent"
+    },
+    {
+      "id": "statvar_Mysqlx_bytes_sent_compressed_payload",
+      "name": "Mysqlx_bytes_sent_compressed_payload"
+    },
+    {
+      "id": "statvar_Mysqlx_bytes_sent_uncompressed_frame",
+      "name": "Mysqlx_bytes_sent_uncompressed_frame"
+    },
+    {
+      "id": "statvar_Mysqlx_compression_algorithm",
+      "name": "Mysqlx_compression_algorithm"
+    },
+    {
+      "id": "statvar_Mysqlx_compression_level",
+      "name": "Mysqlx_compression_level"
+    },
+    {
+      "id": "statvar_Mysqlx_connection_accept_errors",
+      "name": "Mysqlx_connection_accept_errors"
+    },
+    {
+      "id": "statvar_Mysqlx_connection_errors",
+      "name": "Mysqlx_connection_errors"
+    },
+    {
+      "id": "statvar_Mysqlx_connections_accepted",
+      "name": "Mysqlx_connections_accepted"
+    },
+    {
+      "id": "statvar_Mysqlx_connections_closed",
+      "name": "Mysqlx_connections_closed"
+    },
+    {
+      "id": "statvar_Mysqlx_connections_rejected",
+      "name": "Mysqlx_connections_rejected"
+    },
+    {
+      "id": "statvar_Mysqlx_crud_create_view",
+      "name": "Mysqlx_crud_create_view"
+    },
+    {
+      "id": "statvar_Mysqlx_crud_delete",
+      "name": "Mysqlx_crud_delete"
+    },
+    {
+      "id": "statvar_Mysqlx_crud_drop_view",
+      "name": "Mysqlx_crud_drop_view"
+    },
+    {
+      "id": "statvar_Mysqlx_crud_find",
+      "name": "Mysqlx_crud_find"
+    },
+    {
+      "id": "statvar_Mysqlx_crud_insert",
+      "name": "Mysqlx_crud_insert"
+    },
+    {
+      "id": "statvar_Mysqlx_crud_modify_view",
+      "name": "Mysqlx_crud_modify_view"
+    },
+    {
+      "id": "statvar_Mysqlx_crud_update",
+      "name": "Mysqlx_crud_update"
+    },
+    {
+      "id": "statvar_Mysqlx_cursor_close",
+      "name": "Mysqlx_cursor_close"
+    },
+    {
+      "id": "statvar_Mysqlx_cursor_fetch",
+      "name": "Mysqlx_cursor_fetch"
+    },
+    {
+      "id": "statvar_Mysqlx_cursor_open",
+      "name": "Mysqlx_cursor_open"
+    },
+    {
+      "id": "statvar_Mysqlx_errors_sent",
+      "name": "Mysqlx_errors_sent"
+    },
+    {
+      "id": "statvar_Mysqlx_errors_unknown_message_type",
+      "name": "Mysqlx_errors_unknown_message_type"
+    },
+    {
+      "id": "statvar_Mysqlx_expect_close",
+      "name": "Mysqlx_expect_close"
+    },
+    {
+      "id": "statvar_Mysqlx_expect_open",
+      "name": "Mysqlx_expect_open"
+    },
+    {
+      "id": "statvar_Mysqlx_init_error",
+      "name": "Mysqlx_init_error"
+    },
+    {
+      "id": "statvar_Mysqlx_messages_sent",
+      "name": "Mysqlx_messages_sent"
+    },
+    {
+      "id": "statvar_Mysqlx_notice_global_sent",
+      "name": "Mysqlx_notice_global_sent"
+    },
+    {
+      "id": "statvar_Mysqlx_notice_other_sent",
+      "name": "Mysqlx_notice_other_sent"
+    },
+    {
+      "id": "statvar_Mysqlx_notice_warning_sent",
+      "name": "Mysqlx_notice_warning_sent"
+    },
+    {
+      "id": "statvar_Mysqlx_notified_by_group_replication",
+      "name": "Mysqlx_notified_by_group_replication"
+    },
+    {
+      "id": "statvar_Mysqlx_port",
+      "name": "Mysqlx_port"
+    },
+    {
+      "id": "statvar_Mysqlx_prep_deallocate",
+      "name": "Mysqlx_prep_deallocate"
+    },
+    {
+      "id": "statvar_Mysqlx_prep_execute",
+      "name": "Mysqlx_prep_execute"
+    },
+    {
+      "id": "statvar_Mysqlx_prep_prepare",
+      "name": "Mysqlx_prep_prepare"
+    },
+    {
+      "id": "statvar_Mysqlx_rows_sent",
+      "name": "Mysqlx_rows_sent"
+    },
+    {
+      "id": "statvar_Mysqlx_sessions",
+      "name": "Mysqlx_sessions"
+    },
+    {
+      "id": "statvar_Mysqlx_sessions_accepted",
+      "name": "Mysqlx_sessions_accepted"
+    },
+    {
+      "id": "statvar_Mysqlx_sessions_closed",
+      "name": "Mysqlx_sessions_closed"
+    },
+    {
+      "id": "statvar_Mysqlx_sessions_fatal_error",
+      "name": "Mysqlx_sessions_fatal_error"
+    },
+    {
+      "id": "statvar_Mysqlx_sessions_killed",
+      "name": "Mysqlx_sessions_killed"
+    },
+    {
+      "id": "statvar_Mysqlx_sessions_rejected",
+      "name": "Mysqlx_sessions_rejected"
+    },
+    {
+      "id": "statvar_Mysqlx_socket",
+      "name": "Mysqlx_socket"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_accept_renegotiates",
+      "name": "Mysqlx_ssl_accept_renegotiates"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_accepts",
+      "name": "Mysqlx_ssl_accepts"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_active",
+      "name": "Mysqlx_ssl_active"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_cipher",
+      "name": "Mysqlx_ssl_cipher"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_cipher_list",
+      "name": "Mysqlx_ssl_cipher_list"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_ctx_verify_depth",
+      "name": "Mysqlx_ssl_ctx_verify_depth"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_ctx_verify_mode",
+      "name": "Mysqlx_ssl_ctx_verify_mode"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_finished_accepts",
+      "name": "Mysqlx_ssl_finished_accepts"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_server_not_after",
+      "name": "Mysqlx_ssl_server_not_after"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_server_not_before",
+      "name": "Mysqlx_ssl_server_not_before"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_verify_depth",
+      "name": "Mysqlx_ssl_verify_depth"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_verify_mode",
+      "name": "Mysqlx_ssl_verify_mode"
+    },
+    {
+      "id": "statvar_Mysqlx_ssl_version",
+      "name": "Mysqlx_ssl_version"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_create_collection",
+      "name": "Mysqlx_stmt_create_collection"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_create_collection_index",
+      "name": "Mysqlx_stmt_create_collection_index"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_disable_notices",
+      "name": "Mysqlx_stmt_disable_notices"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_drop_collection",
+      "name": "Mysqlx_stmt_drop_collection"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_drop_collection_index",
+      "name": "Mysqlx_stmt_drop_collection_index"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_enable_notices",
+      "name": "Mysqlx_stmt_enable_notices"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_ensure_collection",
+      "name": "Mysqlx_stmt_ensure_collection"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_execute_mysqlx",
+      "name": "Mysqlx_stmt_execute_mysqlx"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_execute_sql",
+      "name": "Mysqlx_stmt_execute_sql"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_execute_xplugin",
+      "name": "Mysqlx_stmt_execute_xplugin"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_get_collection_options",
+      "name": "Mysqlx_stmt_get_collection_options"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_kill_client",
+      "name": "Mysqlx_stmt_kill_client"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_list_clients",
+      "name": "Mysqlx_stmt_list_clients"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_list_notices",
+      "name": "Mysqlx_stmt_list_notices"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_list_objects",
+      "name": "Mysqlx_stmt_list_objects"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_modify_collection_options",
+      "name": "Mysqlx_stmt_modify_collection_options"
+    },
+    {
+      "id": "statvar_Mysqlx_stmt_ping",
+      "name": "Mysqlx_stmt_ping"
+    },
+    {
+      "id": "statvar_Mysqlx_worker_threads",
+      "name": "Mysqlx_worker_threads"
+    },
+    {
+      "id": "statvar_Mysqlx_worker_threads_active",
+      "name": "Mysqlx_worker_threads_active"
+    }
+  ],
+  "name": "x-plugin-status-variables",
+  "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+}

@@ -44122,4 +44122,794 @@
 |------|----|
 |dev.mysql.com|[sysvar_mysqlx_zstd_max_client_compression_level](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-options-system-variables.html#sysvar_mysqlx_zstd_max_client_compression_level)|
 
+## Mysqlx_aborted_clients
+|name|value|
+|----|-----|
+|Name|`Mysqlx_aborted_clients`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_aborted_clients](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_aborted_clients)|
+
+## Mysqlx_address
+|name|value|
+|----|-----|
+|Name|`Mysqlx_address`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_address](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_address)|
+
+## Mysqlx_bytes_received
+|name|value|
+|----|-----|
+|Name|`Mysqlx_bytes_received`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_bytes_received](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_bytes_received)|
+
+## Mysqlx_bytes_received_compressed_payload
+|name|value|
+|----|-----|
+|Name|`Mysqlx_bytes_received_compressed_payload`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_bytes_received_compressed_payload](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_bytes_received_compressed_payload)|
+
+## Mysqlx_bytes_received_uncompressed_frame
+|name|value|
+|----|-----|
+|Name|`Mysqlx_bytes_received_uncompressed_frame`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_bytes_received_uncompressed_frame](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_bytes_received_uncompressed_frame)|
+
+## Mysqlx_bytes_sent
+|name|value|
+|----|-----|
+|Name|`Mysqlx_bytes_sent`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_bytes_sent](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_bytes_sent)|
+
+## Mysqlx_bytes_sent_compressed_payload
+|name|value|
+|----|-----|
+|Name|`Mysqlx_bytes_sent_compressed_payload`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_bytes_sent_compressed_payload](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_bytes_sent_compressed_payload)|
+
+## Mysqlx_bytes_sent_uncompressed_frame
+|name|value|
+|----|-----|
+|Name|`Mysqlx_bytes_sent_uncompressed_frame`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_bytes_sent_uncompressed_frame](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_bytes_sent_uncompressed_frame)|
+
+## Mysqlx_compression_algorithm
+|name|value|
+|----|-----|
+|Name|`Mysqlx_compression_algorithm`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_compression_algorithm](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_compression_algorithm)|
+
+## Mysqlx_compression_level
+|name|value|
+|----|-----|
+|Name|`Mysqlx_compression_level`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_compression_level](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_compression_level)|
+
+## Mysqlx_connection_accept_errors
+|name|value|
+|----|-----|
+|Name|`Mysqlx_connection_accept_errors`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_connection_accept_errors](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_connection_accept_errors)|
+
+## Mysqlx_connection_errors
+|name|value|
+|----|-----|
+|Name|`Mysqlx_connection_errors`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_connection_errors](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_connection_errors)|
+
+## Mysqlx_connections_accepted
+|name|value|
+|----|-----|
+|Name|`Mysqlx_connections_accepted`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_connections_accepted](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_connections_accepted)|
+
+## Mysqlx_connections_closed
+|name|value|
+|----|-----|
+|Name|`Mysqlx_connections_closed`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_connections_closed](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_connections_closed)|
+
+## Mysqlx_connections_rejected
+|name|value|
+|----|-----|
+|Name|`Mysqlx_connections_rejected`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_connections_rejected](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_connections_rejected)|
+
+## Mysqlx_crud_create_view
+|name|value|
+|----|-----|
+|Name|`Mysqlx_crud_create_view`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_crud_create_view](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_crud_create_view)|
+
+## Mysqlx_crud_delete
+|name|value|
+|----|-----|
+|Name|`Mysqlx_crud_delete`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_crud_delete](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_crud_delete)|
+
+## Mysqlx_crud_drop_view
+|name|value|
+|----|-----|
+|Name|`Mysqlx_crud_drop_view`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_crud_drop_view](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_crud_drop_view)|
+
+## Mysqlx_crud_find
+|name|value|
+|----|-----|
+|Name|`Mysqlx_crud_find`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_crud_find](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_crud_find)|
+
+## Mysqlx_crud_insert
+|name|value|
+|----|-----|
+|Name|`Mysqlx_crud_insert`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_crud_insert](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_crud_insert)|
+
+## Mysqlx_crud_modify_view
+|name|value|
+|----|-----|
+|Name|`Mysqlx_crud_modify_view`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_crud_modify_view](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_crud_modify_view)|
+
+## Mysqlx_crud_update
+|name|value|
+|----|-----|
+|Name|`Mysqlx_crud_update`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_crud_update](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_crud_update)|
+
+## Mysqlx_cursor_close
+|name|value|
+|----|-----|
+|Name|`Mysqlx_cursor_close`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_cursor_close](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_cursor_close)|
+
+## Mysqlx_cursor_fetch
+|name|value|
+|----|-----|
+|Name|`Mysqlx_cursor_fetch`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_cursor_fetch](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_cursor_fetch)|
+
+## Mysqlx_cursor_open
+|name|value|
+|----|-----|
+|Name|`Mysqlx_cursor_open`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_cursor_open](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_cursor_open)|
+
+## Mysqlx_errors_sent
+|name|value|
+|----|-----|
+|Name|`Mysqlx_errors_sent`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_errors_sent](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_errors_sent)|
+
+## Mysqlx_errors_unknown_message_type
+|name|value|
+|----|-----|
+|Name|`Mysqlx_errors_unknown_message_type`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_errors_unknown_message_type](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_errors_unknown_message_type)|
+
+## Mysqlx_expect_close
+|name|value|
+|----|-----|
+|Name|`Mysqlx_expect_close`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_expect_close](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_expect_close)|
+
+## Mysqlx_expect_open
+|name|value|
+|----|-----|
+|Name|`Mysqlx_expect_open`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_expect_open](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_expect_open)|
+
+## Mysqlx_init_error
+|name|value|
+|----|-----|
+|Name|`Mysqlx_init_error`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_init_error](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_init_error)|
+
+## Mysqlx_messages_sent
+|name|value|
+|----|-----|
+|Name|`Mysqlx_messages_sent`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_messages_sent](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_messages_sent)|
+
+## Mysqlx_notice_global_sent
+|name|value|
+|----|-----|
+|Name|`Mysqlx_notice_global_sent`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_notice_global_sent](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_notice_global_sent)|
+
+## Mysqlx_notice_other_sent
+|name|value|
+|----|-----|
+|Name|`Mysqlx_notice_other_sent`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_notice_other_sent](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_notice_other_sent)|
+
+## Mysqlx_notice_warning_sent
+|name|value|
+|----|-----|
+|Name|`Mysqlx_notice_warning_sent`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_notice_warning_sent](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_notice_warning_sent)|
+
+## Mysqlx_notified_by_group_replication
+|name|value|
+|----|-----|
+|Name|`Mysqlx_notified_by_group_replication`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_notified_by_group_replication](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_notified_by_group_replication)|
+
+## Mysqlx_port
+|name|value|
+|----|-----|
+|Name|`Mysqlx_port`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_port](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_port)|
+
+## Mysqlx_prep_deallocate
+|name|value|
+|----|-----|
+|Name|`Mysqlx_prep_deallocate`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_prep_deallocate](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_prep_deallocate)|
+
+## Mysqlx_prep_execute
+|name|value|
+|----|-----|
+|Name|`Mysqlx_prep_execute`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_prep_execute](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_prep_execute)|
+
+## Mysqlx_prep_prepare
+|name|value|
+|----|-----|
+|Name|`Mysqlx_prep_prepare`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_prep_prepare](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_prep_prepare)|
+
+## Mysqlx_rows_sent
+|name|value|
+|----|-----|
+|Name|`Mysqlx_rows_sent`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_rows_sent](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_rows_sent)|
+
+## Mysqlx_sessions
+|name|value|
+|----|-----|
+|Name|`Mysqlx_sessions`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_sessions](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_sessions)|
+
+## Mysqlx_sessions_accepted
+|name|value|
+|----|-----|
+|Name|`Mysqlx_sessions_accepted`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_sessions_accepted](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_sessions_accepted)|
+
+## Mysqlx_sessions_closed
+|name|value|
+|----|-----|
+|Name|`Mysqlx_sessions_closed`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_sessions_closed](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_sessions_closed)|
+
+## Mysqlx_sessions_fatal_error
+|name|value|
+|----|-----|
+|Name|`Mysqlx_sessions_fatal_error`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_sessions_fatal_error](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_sessions_fatal_error)|
+
+## Mysqlx_sessions_killed
+|name|value|
+|----|-----|
+|Name|`Mysqlx_sessions_killed`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_sessions_killed](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_sessions_killed)|
+
+## Mysqlx_sessions_rejected
+|name|value|
+|----|-----|
+|Name|`Mysqlx_sessions_rejected`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_sessions_rejected](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_sessions_rejected)|
+
+## Mysqlx_socket
+|name|value|
+|----|-----|
+|Name|`Mysqlx_socket`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_socket](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_socket)|
+
+## Mysqlx_ssl_accept_renegotiates
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_accept_renegotiates`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_accept_renegotiates](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_accept_renegotiates)|
+
+## Mysqlx_ssl_accepts
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_accepts`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_accepts](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_accepts)|
+
+## Mysqlx_ssl_active
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_active`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_active](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_active)|
+
+## Mysqlx_ssl_cipher
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_cipher`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_cipher](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_cipher)|
+
+## Mysqlx_ssl_cipher_list
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_cipher_list`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_cipher_list](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_cipher_list)|
+
+## Mysqlx_ssl_ctx_verify_depth
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_ctx_verify_depth`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_ctx_verify_depth](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_ctx_verify_depth)|
+
+## Mysqlx_ssl_ctx_verify_mode
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_ctx_verify_mode`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_ctx_verify_mode](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_ctx_verify_mode)|
+
+## Mysqlx_ssl_finished_accepts
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_finished_accepts`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_finished_accepts](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_finished_accepts)|
+
+## Mysqlx_ssl_server_not_after
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_server_not_after`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_server_not_after](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_server_not_after)|
+
+## Mysqlx_ssl_server_not_before
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_server_not_before`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_server_not_before](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_server_not_before)|
+
+## Mysqlx_ssl_verify_depth
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_verify_depth`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_verify_depth](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_verify_depth)|
+
+## Mysqlx_ssl_verify_mode
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_verify_mode`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_verify_mode](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_verify_mode)|
+
+## Mysqlx_ssl_version
+|name|value|
+|----|-----|
+|Name|`Mysqlx_ssl_version`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_ssl_version](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_ssl_version)|
+
+## Mysqlx_stmt_create_collection
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_create_collection`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_create_collection](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_create_collection)|
+
+## Mysqlx_stmt_create_collection_index
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_create_collection_index`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_create_collection_index](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_create_collection_index)|
+
+## Mysqlx_stmt_disable_notices
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_disable_notices`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_disable_notices](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_disable_notices)|
+
+## Mysqlx_stmt_drop_collection
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_drop_collection`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_drop_collection](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_drop_collection)|
+
+## Mysqlx_stmt_drop_collection_index
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_drop_collection_index`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_drop_collection_index](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_drop_collection_index)|
+
+## Mysqlx_stmt_enable_notices
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_enable_notices`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_enable_notices](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_enable_notices)|
+
+## Mysqlx_stmt_ensure_collection
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_ensure_collection`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_ensure_collection](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_ensure_collection)|
+
+## Mysqlx_stmt_execute_mysqlx
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_execute_mysqlx`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_execute_mysqlx](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_execute_mysqlx)|
+
+## Mysqlx_stmt_execute_sql
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_execute_sql`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_execute_sql](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_execute_sql)|
+
+## Mysqlx_stmt_execute_xplugin
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_execute_xplugin`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_execute_xplugin](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_execute_xplugin)|
+
+## Mysqlx_stmt_get_collection_options
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_get_collection_options`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_get_collection_options](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_get_collection_options)|
+
+## Mysqlx_stmt_kill_client
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_kill_client`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_kill_client](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_kill_client)|
+
+## Mysqlx_stmt_list_clients
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_list_clients`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_list_clients](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_list_clients)|
+
+## Mysqlx_stmt_list_notices
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_list_notices`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_list_notices](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_list_notices)|
+
+## Mysqlx_stmt_list_objects
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_list_objects`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_list_objects](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_list_objects)|
+
+## Mysqlx_stmt_modify_collection_options
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_modify_collection_options`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_modify_collection_options](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_modify_collection_options)|
+
+## Mysqlx_stmt_ping
+|name|value|
+|----|-----|
+|Name|`Mysqlx_stmt_ping`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_stmt_ping](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_stmt_ping)|
+
+## Mysqlx_worker_threads
+|name|value|
+|----|-----|
+|Name|`Mysqlx_worker_threads`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_worker_threads](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_worker_threads)|
+
+## Mysqlx_worker_threads_active
+|name|value|
+|----|-----|
+|Name|`Mysqlx_worker_threads_active`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Mysqlx_worker_threads_active](https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html#statvar_Mysqlx_worker_threads_active)|
+
 

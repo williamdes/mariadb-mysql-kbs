@@ -52203,6 +52203,954 @@ $data = array (
         ),
       ),
     ),
+    'Mysqlx_aborted_clients' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_aborted_clients',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_address' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_address',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_bytes_received' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_bytes_received',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_bytes_received_compressed_payload' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_bytes_received_compressed_payload',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_bytes_received_uncompressed_frame' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_bytes_received_uncompressed_frame',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_bytes_sent' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_bytes_sent',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_bytes_sent_compressed_payload' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_bytes_sent_compressed_payload',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_bytes_sent_uncompressed_frame' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_bytes_sent_uncompressed_frame',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_compression_algorithm' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_compression_algorithm',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_compression_level' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_compression_level',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_connection_accept_errors' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_connection_accept_errors',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_connection_errors' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_connection_errors',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_connections_accepted' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_connections_accepted',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_connections_closed' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_connections_closed',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_connections_rejected' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_connections_rejected',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_crud_create_view' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_crud_create_view',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_crud_delete' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_crud_delete',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_crud_drop_view' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_crud_drop_view',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_crud_find' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_crud_find',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_crud_insert' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_crud_insert',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_crud_modify_view' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_crud_modify_view',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_crud_update' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_crud_update',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_cursor_close' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_cursor_close',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_cursor_fetch' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_cursor_fetch',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_cursor_open' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_cursor_open',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_errors_sent' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_errors_sent',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_errors_unknown_message_type' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_errors_unknown_message_type',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_expect_close' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_expect_close',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_expect_open' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_expect_open',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_init_error' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_init_error',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_messages_sent' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_messages_sent',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_notice_global_sent' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_notice_global_sent',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_notice_other_sent' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_notice_other_sent',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_notice_warning_sent' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_notice_warning_sent',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_notified_by_group_replication' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_notified_by_group_replication',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_port' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_port',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_prep_deallocate' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_prep_deallocate',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_prep_execute' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_prep_execute',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_prep_prepare' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_prep_prepare',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_rows_sent' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_rows_sent',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_sessions' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_sessions',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_sessions_accepted' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_sessions_accepted',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_sessions_closed' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_sessions_closed',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_sessions_fatal_error' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_sessions_fatal_error',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_sessions_killed' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_sessions_killed',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_sessions_rejected' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_sessions_rejected',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_socket' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_socket',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_accept_renegotiates' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_accept_renegotiates',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_accepts' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_accepts',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_active' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_active',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_cipher' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_cipher',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_cipher_list' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_cipher_list',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_ctx_verify_depth' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_ctx_verify_depth',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_ctx_verify_mode' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_ctx_verify_mode',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_finished_accepts' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_finished_accepts',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_server_not_after' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_server_not_after',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_server_not_before' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_server_not_before',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_verify_depth' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_verify_depth',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_verify_mode' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_verify_mode',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_ssl_version' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_ssl_version',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_create_collection' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_create_collection',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_create_collection_index' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_create_collection_index',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_disable_notices' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_disable_notices',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_drop_collection' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_drop_collection',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_drop_collection_index' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_drop_collection_index',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_enable_notices' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_enable_notices',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_ensure_collection' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_ensure_collection',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_execute_mysqlx' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_execute_mysqlx',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_execute_sql' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_execute_sql',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_execute_xplugin' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_execute_xplugin',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_get_collection_options' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_get_collection_options',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_kill_client' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_kill_client',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_list_clients' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_list_clients',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_list_notices' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_list_notices',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_list_objects' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_list_objects',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_modify_collection_options' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_modify_collection_options',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_stmt_ping' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_stmt_ping',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_worker_threads' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_worker_threads',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Mysqlx_worker_threads_active' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Mysqlx_worker_threads_active',
+          'u' => 73,
+          't' => 1,
+        ),
+      ),
+    ),
   ),
   'version' => 2,
   'urls' => 
@@ -52280,6 +53228,7 @@ $data = array (
     70 => 'https://dev.mysql.com/doc/refman/8.0/en/replication-options-gtids.html',
     71 => 'https://dev.mysql.com/doc/refman/8.0/en/version-tokens-reference.html',
     72 => 'https://dev.mysql.com/doc/refman/8.0/en/x-plugin-options-system-variables.html',
+    73 => 'https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html',
   ),
   'types' => 
   array (

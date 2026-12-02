@@ -53544,6 +53544,717 @@
                     "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-options-system-variables.html"
                 }
             ]
+        },
+        "Mysqlx_aborted_clients": {
+            "name": "Mysqlx_aborted_clients",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_aborted_clients",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_address": {
+            "name": "Mysqlx_address",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_address",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_bytes_received": {
+            "name": "Mysqlx_bytes_received",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_bytes_received",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_bytes_received_compressed_payload": {
+            "name": "Mysqlx_bytes_received_compressed_payload",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_bytes_received_compressed_payload",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_bytes_received_uncompressed_frame": {
+            "name": "Mysqlx_bytes_received_uncompressed_frame",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_bytes_received_uncompressed_frame",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_bytes_sent": {
+            "name": "Mysqlx_bytes_sent",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_bytes_sent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_bytes_sent_compressed_payload": {
+            "name": "Mysqlx_bytes_sent_compressed_payload",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_bytes_sent_compressed_payload",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_bytes_sent_uncompressed_frame": {
+            "name": "Mysqlx_bytes_sent_uncompressed_frame",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_bytes_sent_uncompressed_frame",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_compression_algorithm": {
+            "name": "Mysqlx_compression_algorithm",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_compression_algorithm",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_compression_level": {
+            "name": "Mysqlx_compression_level",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_compression_level",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_connection_accept_errors": {
+            "name": "Mysqlx_connection_accept_errors",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_connection_accept_errors",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_connection_errors": {
+            "name": "Mysqlx_connection_errors",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_connection_errors",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_connections_accepted": {
+            "name": "Mysqlx_connections_accepted",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_connections_accepted",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_connections_closed": {
+            "name": "Mysqlx_connections_closed",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_connections_closed",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_connections_rejected": {
+            "name": "Mysqlx_connections_rejected",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_connections_rejected",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_crud_create_view": {
+            "name": "Mysqlx_crud_create_view",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_crud_create_view",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_crud_delete": {
+            "name": "Mysqlx_crud_delete",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_crud_delete",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_crud_drop_view": {
+            "name": "Mysqlx_crud_drop_view",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_crud_drop_view",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_crud_find": {
+            "name": "Mysqlx_crud_find",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_crud_find",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_crud_insert": {
+            "name": "Mysqlx_crud_insert",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_crud_insert",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_crud_modify_view": {
+            "name": "Mysqlx_crud_modify_view",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_crud_modify_view",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_crud_update": {
+            "name": "Mysqlx_crud_update",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_crud_update",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_cursor_close": {
+            "name": "Mysqlx_cursor_close",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_cursor_close",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_cursor_fetch": {
+            "name": "Mysqlx_cursor_fetch",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_cursor_fetch",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_cursor_open": {
+            "name": "Mysqlx_cursor_open",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_cursor_open",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_errors_sent": {
+            "name": "Mysqlx_errors_sent",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_errors_sent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_errors_unknown_message_type": {
+            "name": "Mysqlx_errors_unknown_message_type",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_errors_unknown_message_type",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_expect_close": {
+            "name": "Mysqlx_expect_close",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_expect_close",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_expect_open": {
+            "name": "Mysqlx_expect_open",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_expect_open",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_init_error": {
+            "name": "Mysqlx_init_error",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_init_error",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_messages_sent": {
+            "name": "Mysqlx_messages_sent",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_messages_sent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_notice_global_sent": {
+            "name": "Mysqlx_notice_global_sent",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_notice_global_sent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_notice_other_sent": {
+            "name": "Mysqlx_notice_other_sent",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_notice_other_sent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_notice_warning_sent": {
+            "name": "Mysqlx_notice_warning_sent",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_notice_warning_sent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_notified_by_group_replication": {
+            "name": "Mysqlx_notified_by_group_replication",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_notified_by_group_replication",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_port": {
+            "name": "Mysqlx_port",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_port",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_prep_deallocate": {
+            "name": "Mysqlx_prep_deallocate",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_prep_deallocate",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_prep_execute": {
+            "name": "Mysqlx_prep_execute",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_prep_execute",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_prep_prepare": {
+            "name": "Mysqlx_prep_prepare",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_prep_prepare",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_rows_sent": {
+            "name": "Mysqlx_rows_sent",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_rows_sent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_sessions": {
+            "name": "Mysqlx_sessions",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_sessions",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_sessions_accepted": {
+            "name": "Mysqlx_sessions_accepted",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_sessions_accepted",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_sessions_closed": {
+            "name": "Mysqlx_sessions_closed",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_sessions_closed",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_sessions_fatal_error": {
+            "name": "Mysqlx_sessions_fatal_error",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_sessions_fatal_error",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_sessions_killed": {
+            "name": "Mysqlx_sessions_killed",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_sessions_killed",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_sessions_rejected": {
+            "name": "Mysqlx_sessions_rejected",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_sessions_rejected",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_socket": {
+            "name": "Mysqlx_socket",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_socket",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_accept_renegotiates": {
+            "name": "Mysqlx_ssl_accept_renegotiates",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_accept_renegotiates",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_accepts": {
+            "name": "Mysqlx_ssl_accepts",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_accepts",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_active": {
+            "name": "Mysqlx_ssl_active",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_active",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_cipher": {
+            "name": "Mysqlx_ssl_cipher",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_cipher",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_cipher_list": {
+            "name": "Mysqlx_ssl_cipher_list",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_cipher_list",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_ctx_verify_depth": {
+            "name": "Mysqlx_ssl_ctx_verify_depth",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_ctx_verify_depth",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_ctx_verify_mode": {
+            "name": "Mysqlx_ssl_ctx_verify_mode",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_ctx_verify_mode",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_finished_accepts": {
+            "name": "Mysqlx_ssl_finished_accepts",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_finished_accepts",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_server_not_after": {
+            "name": "Mysqlx_ssl_server_not_after",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_server_not_after",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_server_not_before": {
+            "name": "Mysqlx_ssl_server_not_before",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_server_not_before",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_verify_depth": {
+            "name": "Mysqlx_ssl_verify_depth",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_verify_depth",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_verify_mode": {
+            "name": "Mysqlx_ssl_verify_mode",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_verify_mode",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_ssl_version": {
+            "name": "Mysqlx_ssl_version",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_ssl_version",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_create_collection": {
+            "name": "Mysqlx_stmt_create_collection",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_create_collection",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_create_collection_index": {
+            "name": "Mysqlx_stmt_create_collection_index",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_create_collection_index",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_disable_notices": {
+            "name": "Mysqlx_stmt_disable_notices",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_disable_notices",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_drop_collection": {
+            "name": "Mysqlx_stmt_drop_collection",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_drop_collection",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_drop_collection_index": {
+            "name": "Mysqlx_stmt_drop_collection_index",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_drop_collection_index",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_enable_notices": {
+            "name": "Mysqlx_stmt_enable_notices",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_enable_notices",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_ensure_collection": {
+            "name": "Mysqlx_stmt_ensure_collection",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_ensure_collection",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_execute_mysqlx": {
+            "name": "Mysqlx_stmt_execute_mysqlx",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_execute_mysqlx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_execute_sql": {
+            "name": "Mysqlx_stmt_execute_sql",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_execute_sql",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_execute_xplugin": {
+            "name": "Mysqlx_stmt_execute_xplugin",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_execute_xplugin",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_get_collection_options": {
+            "name": "Mysqlx_stmt_get_collection_options",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_get_collection_options",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_kill_client": {
+            "name": "Mysqlx_stmt_kill_client",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_kill_client",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_list_clients": {
+            "name": "Mysqlx_stmt_list_clients",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_list_clients",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_list_notices": {
+            "name": "Mysqlx_stmt_list_notices",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_list_notices",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_list_objects": {
+            "name": "Mysqlx_stmt_list_objects",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_list_objects",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_modify_collection_options": {
+            "name": "Mysqlx_stmt_modify_collection_options",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_modify_collection_options",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_stmt_ping": {
+            "name": "Mysqlx_stmt_ping",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_stmt_ping",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_worker_threads": {
+            "name": "Mysqlx_worker_threads",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_worker_threads",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
+        },
+        "Mysqlx_worker_threads_active": {
+            "name": "Mysqlx_worker_threads_active",
+            "ids": [
+                {
+                    "anchor": "statvar_Mysqlx_worker_threads_active",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/x-plugin-status-variables.html"
+                }
+            ]
         }
     },
     "version": 1

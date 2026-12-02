@@ -18308,6 +18308,7 @@
 |source|anchor name|
 |------|----|
 |mariadb.com|[lower_case_table_names](https://mariadb.com/docs/server/server-management/variables-and-modes/server-system-variables#lower_case_table_names)|
+|dev.mysql.com|[sysvar_lower_case_table_names](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_lower_case_table_names)|
 |dev.mysql.com|[sysvar_lower_case_table_names](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_lower_case_table_names)|
 |dev.mysql.com|[sysvar_lower_case_table_names](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_lower_case_table_names)|
 
@@ -19302,6 +19303,7 @@
 |source|anchor name|
 |------|----|
 |mariadb.com|[port](https://mariadb.com/docs/server/server-management/variables-and-modes/server-system-variables#port)|
+|dev.mysql.com|[sysvar_port](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_port)|
 |dev.mysql.com|[option_mysqld_port](https://dev.mysql.com/doc/refman/8.0/en/server-options.html#option_mysqld_port)|
 |dev.mysql.com|[sysvar_port](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_port)|
 |dev.mysql.com|[sysvar_port](https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_port)|
@@ -34153,6 +34155,993 @@
 |------|----|
 |docs.aws.amazon.com|[](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraMySQL.Reference.GlobalStatusVars.html#)|
 
+## group_replication_advertise_recovery_endpoints
+|name|value|
+|----|-----|
+|Name|`group_replication_advertise_recovery_endpoints`|
+|Command line|`--group-replication-advertise-recovery-endpoints=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`DEFAULT`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_advertise_recovery_endpoints](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_advertise_recovery_endpoints)|
+
+## group_replication_allow_local_lower_version_join
+|name|value|
+|----|-----|
+|Name|`group_replication_allow_local_lower_version_join`|
+|Command line|`--group-replication-allow-local-lower-version-join[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_allow_local_lower_version_join](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_allow_local_lower_version_join)|
+
+## group_replication_auto_increment_increment
+|name|value|
+|----|-----|
+|Name|`group_replication_auto_increment_increment`|
+|Command line|`--group-replication-auto-increment-increment=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`7`|
+|Dynamic|`true`|
+|Range|from: `1` to: `65535`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_auto_increment_increment](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_auto_increment_increment)|
+
+## group_replication_autorejoin_tries
+|name|value|
+|----|-----|
+|Name|`group_replication_autorejoin_tries`|
+|Command line|`--group-replication-autorejoin-tries=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`3`|
+|Dynamic|`true`|
+|Range|from: `0` to: `2016`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_autorejoin_tries](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_autorejoin_tries)|
+
+## group_replication_bootstrap_group
+|name|value|
+|----|-----|
+|Name|`group_replication_bootstrap_group`|
+|Command line|`--group-replication-bootstrap-group[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_bootstrap_group](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_bootstrap_group)|
+
+## group_replication_clone_threshold
+|name|value|
+|----|-----|
+|Name|`group_replication_clone_threshold`|
+|Command line|`--group-replication-clone-threshold=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`9223372036854775807`|
+|Dynamic|`true`|
+|Range|from: `1` to: `9223372036854775807`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_clone_threshold](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_clone_threshold)|
+
+## group_replication_communication_debug_options
+|name|value|
+|----|-----|
+|Name|`group_replication_communication_debug_options`|
+|Command line|`--group-replication-communication-debug-options=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`GCS_DEBUG_NONE`|
+|Dynamic|`true`|
+|Valid value(s)|`GCS_DEBUG_NONE`, `GCS_DEBUG_BASIC`, `GCS_DEBUG_TRACE`, `XCOM_DEBUG_BASIC`, `XCOM_DEBUG_TRACE`, `GCS_DEBUG_ALL`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_communication_debug_options](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_communication_debug_options)|
+
+## group_replication_communication_max_message_size
+|name|value|
+|----|-----|
+|Name|`group_replication_communication_max_message_size`|
+|Command line|`--group-replication-communication-max-message-size=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`10485760`|
+|Dynamic|`true`|
+|Range|from: `0` to: `1073741824`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_communication_max_message_size](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_communication_max_message_size)|
+
+## group_replication_communication_stack
+|name|value|
+|----|-----|
+|Name|`group_replication_communication_stack`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`XCOM`|
+|Dynamic|`true`|
+|Valid value(s)|`XCOM`, `MYSQL`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_communication_stack](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_communication_stack)|
+
+## group_replication_components_stop_timeout
+|name|value|
+|----|-----|
+|Name|`group_replication_components_stop_timeout`|
+|Command line|`--group-replication-components-stop-timeout=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`300`|
+|Dynamic|`true`|
+|Range|from: `2` to: `31536000`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_components_stop_timeout](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_components_stop_timeout)|
+
+## group_replication_compression_threshold
+|name|value|
+|----|-----|
+|Name|`group_replication_compression_threshold`|
+|Command line|`--group-replication-compression-threshold=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`1000000`|
+|Dynamic|`true`|
+|Range|from: `0` to: `4294967295`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_compression_threshold](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_compression_threshold)|
+
+## group_replication_consistency
+|name|value|
+|----|-----|
+|Name|`group_replication_consistency`|
+|Command line|`--group-replication-consistency=value`|
+|Type of variable|`enumeration`|
+|Scope|`global`, `session`|
+|Default value|`EVENTUAL`|
+|Dynamic|`true`|
+|Valid value(s)|`EVENTUAL`, `BEFORE_ON_PRIMARY_FAILOVER`, `BEFORE`, `AFTER`, `BEFORE_AND_AFTER`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_consistency](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_consistency)|
+
+## group_replication_enforce_update_everywhere_checks
+|name|value|
+|----|-----|
+|Name|`group_replication_enforce_update_everywhere_checks`|
+|Command line|`--group-replication-enforce-update-everywhere-checks[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_enforce_update_everywhere_checks](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_enforce_update_everywhere_checks)|
+
+## group_replication_exit_state_action
+|name|value|
+|----|-----|
+|Name|`group_replication_exit_state_action`|
+|Command line|`--group-replication-exit-state-action=value`|
+|Type of variable|`enumeration`|
+|Scope|`global`|
+|Default value|`READ_ONLY`|
+|Dynamic|`true`|
+|Valid value(s)|`ABORT_SERVER`, `OFFLINE_MODE`, `READ_ONLY`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_exit_state_action](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_exit_state_action)|
+
+## group_replication_flow_control_applier_threshold
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_applier_threshold`|
+|Command line|`--group-replication-flow-control-applier-threshold=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`25000`|
+|Dynamic|`true`|
+|Range|from: `0` to: `2147483647`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_applier_threshold](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_applier_threshold)|
+
+## group_replication_flow_control_certifier_threshold
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_certifier_threshold`|
+|Command line|`--group-replication-flow-control-certifier-threshold=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`25000`|
+|Dynamic|`true`|
+|Range|from: `0` to: `2147483647`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_certifier_threshold](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_certifier_threshold)|
+
+## group_replication_flow_control_hold_percent
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_hold_percent`|
+|Command line|`--group-replication-flow-control-hold-percent=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`10`|
+|Dynamic|`true`|
+|Range|from: `0` to: `100`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_hold_percent](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_hold_percent)|
+
+## group_replication_flow_control_max_quota
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_max_quota`|
+|Command line|`--group-replication-flow-control-max-quota=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`0`|
+|Dynamic|`true`|
+|Range|from: `0` to: `2147483647`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_max_quota](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_max_quota)|
+
+## group_replication_flow_control_member_quota_percent
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_member_quota_percent`|
+|Command line|`--group-replication-flow-control-member-quota-percent=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`0`|
+|Dynamic|`true`|
+|Range|from: `0` to: `100`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_member_quota_percent](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_member_quota_percent)|
+
+## group_replication_flow_control_min_quota
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_min_quota`|
+|Command line|`--group-replication-flow-control-min-quota=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`0`|
+|Dynamic|`true`|
+|Range|from: `0` to: `2147483647`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_min_quota](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_min_quota)|
+
+## group_replication_flow_control_min_recovery_quota
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_min_recovery_quota`|
+|Command line|`--group-replication-flow-control-min-recovery-quota=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`0`|
+|Dynamic|`true`|
+|Range|from: `0` to: `2147483647`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_min_recovery_quota](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_min_recovery_quota)|
+
+## group_replication_flow_control_mode
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_mode`|
+|Command line|`--group-replication-flow-control-mode=value`|
+|Type of variable|`enumeration`|
+|Scope|`global`|
+|Default value|`QUOTA`|
+|Dynamic|`true`|
+|Valid value(s)|`DISABLED`, `QUOTA`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_mode](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_mode)|
+
+## group_replication_flow_control_period
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_period`|
+|Command line|`--group-replication-flow-control-period=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`1`|
+|Dynamic|`true`|
+|Range|from: `1` to: `60`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_period](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_period)|
+
+## group_replication_flow_control_release_percent
+|name|value|
+|----|-----|
+|Name|`group_replication_flow_control_release_percent`|
+|Command line|`--group-replication-flow-control-release-percent=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`50`|
+|Dynamic|`true`|
+|Range|from: `0` to: `1000`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_flow_control_release_percent](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_flow_control_release_percent)|
+
+## group_replication_force_members
+|name|value|
+|----|-----|
+|Name|`group_replication_force_members`|
+|Command line|`--group-replication-force-members=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_force_members](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_force_members)|
+
+## group_replication_group_name
+|name|value|
+|----|-----|
+|Name|`group_replication_group_name`|
+|Command line|`--group-replication-group-name=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_group_name](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_group_name)|
+
+## group_replication_group_seeds
+|name|value|
+|----|-----|
+|Name|`group_replication_group_seeds`|
+|Command line|`--group-replication-group-seeds=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_group_seeds](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_group_seeds)|
+
+## group_replication_gtid_assignment_block_size
+|name|value|
+|----|-----|
+|Name|`group_replication_gtid_assignment_block_size`|
+|Command line|`--group-replication-gtid-assignment-block-size=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`1000000`|
+|Dynamic|`true`|
+|Range|from: `1`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_gtid_assignment_block_size](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_gtid_assignment_block_size)|
+
+## group_replication_ip_allowlist
+|name|value|
+|----|-----|
+|Name|`group_replication_ip_allowlist`|
+|Command line|`--group-replication-ip-allowlist=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`AUTOMATIC`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_ip_allowlist](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_ip_allowlist)|
+
+## group_replication_ip_whitelist
+|name|value|
+|----|-----|
+|Name|`group_replication_ip_whitelist`|
+|Command line|`--group-replication-ip-whitelist=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`AUTOMATIC`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_ip_whitelist](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_ip_whitelist)|
+
+## group_replication_local_address
+|name|value|
+|----|-----|
+|Name|`group_replication_local_address`|
+|Command line|`--group-replication-local-address=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_local_address](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_local_address)|
+
+## group_replication_member_expel_timeout
+|name|value|
+|----|-----|
+|Name|`group_replication_member_expel_timeout`|
+|Command line|`--group-replication-member-expel-timeout=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`5`|
+|Dynamic|`true`|
+|Range|from: `0` to: `3600`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_member_expel_timeout](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_member_expel_timeout)|
+
+## group_replication_member_weight
+|name|value|
+|----|-----|
+|Name|`group_replication_member_weight`|
+|Command line|`--group-replication-member-weight=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`50`|
+|Dynamic|`true`|
+|Range|from: `0` to: `100`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_member_weight](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_member_weight)|
+
+## group_replication_message_cache_size
+|name|value|
+|----|-----|
+|Name|`group_replication_message_cache_size`|
+|Command line|`--group-replication-message-cache-size=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`1073741824 (1 GB)`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_message_cache_size](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_message_cache_size)|
+
+## group_replication_paxos_single_leader
+|name|value|
+|----|-----|
+|Name|`group_replication_paxos_single_leader`|
+|Command line|`--group-replication-paxos-single-leader[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_paxos_single_leader](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_paxos_single_leader)|
+
+## group_replication_poll_spin_loops
+|name|value|
+|----|-----|
+|Name|`group_replication_poll_spin_loops`|
+|Command line|`--group-replication-poll-spin-loops=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`0`|
+|Dynamic|`true`|
+|Range|from: `0`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_poll_spin_loops](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_poll_spin_loops)|
+
+## group_replication_recovery_complete_at
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_complete_at`|
+|Command line|`--group-replication-recovery-complete-at=value`|
+|Type of variable|`enumeration`|
+|Scope|`global`|
+|Default value|`TRANSACTIONS_APPLIED`|
+|Dynamic|`true`|
+|Valid value(s)|`TRANSACTIONS_CERTIFIED`, `TRANSACTIONS_APPLIED`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_complete_at](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_complete_at)|
+
+## group_replication_recovery_compression_algorithms
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_compression_algorithms`|
+|Command line|`--group-replication-recovery-compression-algorithms=value`|
+|Type of variable|`set`|
+|Scope|`global`|
+|Default value|`uncompressed`|
+|Dynamic|`true`|
+|Valid value(s)|`zlib`, `zstd`, `uncompressed`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_compression_algorithms](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_compression_algorithms)|
+
+## group_replication_recovery_get_public_key
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_get_public_key`|
+|Command line|`--group-replication-recovery-get-public-key[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_get_public_key](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_get_public_key)|
+
+## group_replication_recovery_public_key_path
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_public_key_path`|
+|Command line|`--group-replication-recovery-public-key-path=file_name`|
+|Type of variable|`file name`|
+|Scope|`global`|
+|Default value|`empty string`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_public_key_path](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_public_key_path)|
+
+## group_replication_recovery_reconnect_interval
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_reconnect_interval`|
+|Command line|`--group-replication-recovery-reconnect-interval=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`60`|
+|Dynamic|`true`|
+|Range|from: `0` to: `31536000`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_reconnect_interval](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_reconnect_interval)|
+
+## group_replication_recovery_retry_count
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_retry_count`|
+|Command line|`--group-replication-recovery-retry-count=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`10`|
+|Dynamic|`true`|
+|Range|from: `0` to: `31536000`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_retry_count](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_retry_count)|
+
+## group_replication_recovery_ssl_ca
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_ca`|
+|Command line|`--group-replication-recovery-ssl-ca=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_ca](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_ca)|
+
+## group_replication_recovery_ssl_capath
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_capath`|
+|Command line|`--group-replication-recovery-ssl-capath=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_capath](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_capath)|
+
+## group_replication_recovery_ssl_cert
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_cert`|
+|Command line|`--group-replication-recovery-ssl-cert=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_cert](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_cert)|
+
+## group_replication_recovery_ssl_cipher
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_cipher`|
+|Command line|`--group-replication-recovery-ssl-cipher=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_cipher](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_cipher)|
+
+## group_replication_recovery_ssl_crl
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_crl`|
+|Command line|`--group-replication-recovery-ssl-crl=value`|
+|Type of variable|`file name`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_crl](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_crl)|
+
+## group_replication_recovery_ssl_crlpath
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_crlpath`|
+|Command line|`--group-replication-recovery-ssl-crlpath=value`|
+|Type of variable|`directory name`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_crlpath](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_crlpath)|
+
+## group_replication_recovery_ssl_key
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_key`|
+|Command line|`--group-replication-recovery-ssl-key=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_key](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_key)|
+
+## group_replication_recovery_ssl_verify_server_cert
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_ssl_verify_server_cert`|
+|Command line|`--group-replication-recovery-ssl-verify-server-cert[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_ssl_verify_server_cert](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_ssl_verify_server_cert)|
+
+## group_replication_recovery_tls_ciphersuites
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_tls_ciphersuites`|
+|Command line|`--group-replication-recovery-tls-ciphersuites=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`NULL`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_tls_ciphersuites](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_tls_ciphersuites)|
+
+## group_replication_recovery_tls_version
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_tls_version`|
+|Command line|`--group-replication-recovery-tls-version=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`TLSv1.2,TLSv1.3`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_tls_version](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_tls_version)|
+
+## group_replication_recovery_use_ssl
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_use_ssl`|
+|Command line|`--group-replication-recovery-use-ssl[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_use_ssl](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_use_ssl)|
+
+## group_replication_recovery_zstd_compression_level
+|name|value|
+|----|-----|
+|Name|`group_replication_recovery_zstd_compression_level`|
+|Command line|`--group-replication-recovery-zstd-compression-level=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`3`|
+|Dynamic|`true`|
+|Range|from: `1` to: `22`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_recovery_zstd_compression_level](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_recovery_zstd_compression_level)|
+
+## group_replication_single_primary_mode
+|name|value|
+|----|-----|
+|Name|`group_replication_single_primary_mode`|
+|Command line|`--group-replication-single-primary-mode[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`ON`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_single_primary_mode](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_single_primary_mode)|
+
+## group_replication_ssl_mode
+|name|value|
+|----|-----|
+|Name|`group_replication_ssl_mode`|
+|Command line|`--group-replication-ssl-mode=value`|
+|Type of variable|`enumeration`|
+|Scope|`global`|
+|Default value|`DISABLED`|
+|Dynamic|`true`|
+|Valid value(s)|`DISABLED`, `REQUIRED`, `VERIFY_CA`, `VERIFY_IDENTITY`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_ssl_mode](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_ssl_mode)|
+
+## group_replication_start_on_boot
+|name|value|
+|----|-----|
+|Name|`group_replication_start_on_boot`|
+|Command line|`--group-replication-start-on-boot[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`|
+|Default value|`ON`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_start_on_boot](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_start_on_boot)|
+
+## group_replication_tls_source
+|name|value|
+|----|-----|
+|Name|`group_replication_tls_source`|
+|Command line|`--group-replication-tls-source=value`|
+|Type of variable|`enumeration`|
+|Scope|`global`|
+|Default value|`mysql_main`|
+|Dynamic|`true`|
+|Valid value(s)|`mysql_main`, `mysql_admin`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_tls_source](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_tls_source)|
+
+## group_replication_transaction_size_limit
+|name|value|
+|----|-----|
+|Name|`group_replication_transaction_size_limit`|
+|Command line|`--group-replication-transaction-size-limit=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`150000000`|
+|Dynamic|`true`|
+|Range|from: `0` to: `2147483647`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_transaction_size_limit](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_transaction_size_limit)|
+
+## group_replication_unreachable_majority_timeout
+|name|value|
+|----|-----|
+|Name|`group_replication_unreachable_majority_timeout`|
+|Command line|`--group-replication-unreachable-majority-timeout=#`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`0`|
+|Dynamic|`true`|
+|Range|from: `0` to: `31536000`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_unreachable_majority_timeout](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_unreachable_majority_timeout)|
+
+## group_replication_view_change_uuid
+|name|value|
+|----|-----|
+|Name|`group_replication_view_change_uuid`|
+|Command line|`--group-replication-view-change-uuid=value`|
+|Type of variable|`string`|
+|Scope|`global`|
+|Default value|`AUTOMATIC`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_group_replication_view_change_uuid](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_group_replication_view_change_uuid)|
+
+## default_table_encryption
+|name|value|
+|----|-----|
+|Name|`default_table_encryption`|
+|Command line|`--default-table-encryption[={OFF|ON}]`|
+|Type of variable|`boolean`|
+|Scope|`global`, `session`|
+|Default value|`OFF`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_default_table_encryption](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_default_table_encryption)|
+|dev.mysql.com|[sysvar_default_table_encryption](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_default_table_encryption)|
+
+## transaction_write_set_extraction
+|name|value|
+|----|-----|
+|Name|`transaction_write_set_extraction`|
+|Command line|`--transaction-write-set-extraction[=value]`|
+|Type of variable|`enumeration`|
+|Scope|`global`, `session`|
+|Default value|`0`|
+|Dynamic|`true`|
+|Valid value(s)|`OFF`, `MURMUR32`, `XXHASH64`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_transaction_write_set_extraction](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_transaction_write_set_extraction)|
+|dev.mysql.com|[sysvar_transaction_write_set_extraction](https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html#sysvar_transaction_write_set_extraction)|
+|dev.mysql.com|[sysvar_transaction_write_set_extraction](https://dev.mysql.com/doc/refman/5.7/en/replication-options-binary-log.html#sysvar_transaction_write_set_extraction)|
+
+## admin_port
+|name|value|
+|----|-----|
+|Name|`admin_port`|
+|Command line|`--admin-port=port_num`|
+|Type of variable|`integer`|
+|Scope|`global`|
+|Default value|`33062`|
+|Dynamic|`false`|
+|Range|from: `0` to: `65535`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[sysvar_admin_port](https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html#sysvar_admin_port)|
+|dev.mysql.com|[sysvar_admin_port](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_admin_port)|
+
 ## innodb
 |name|value|
 |----|-----|
@@ -38076,23 +39065,6 @@
 |------|----|
 |dev.mysql.com|[sysvar_source_verify_checksum](https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html#sysvar_source_verify_checksum)|
 
-## transaction_write_set_extraction
-|name|value|
-|----|-----|
-|Name|`transaction_write_set_extraction`|
-|Command line|`--transaction-write-set-extraction[=value]`|
-|Type of variable|`enumeration`|
-|Scope|`global`, `session`|
-|Default value|`0`|
-|Dynamic|`true`|
-|Valid value(s)|`OFF`, `MURMUR32`, `XXHASH64`|
-
-### Documentation(s)
-|source|anchor name|
-|------|----|
-|dev.mysql.com|[sysvar_transaction_write_set_extraction](https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html#sysvar_transaction_write_set_extraction)|
-|dev.mysql.com|[sysvar_transaction_write_set_extraction](https://dev.mysql.com/doc/refman/5.7/en/replication-options-binary-log.html#sysvar_transaction_write_set_extraction)|
-
 ## log_builtin_as_identified_by_password
 |name|value|
 |----|-----|
@@ -40769,22 +41741,6 @@
 |------|----|
 |dev.mysql.com|[sysvar_admin_address](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_admin_address)|
 
-## admin_port
-|name|value|
-|----|-----|
-|Name|`admin_port`|
-|Command line|`--admin-port=port_num`|
-|Type of variable|`integer`|
-|Scope|`global`|
-|Default value|`33062`|
-|Dynamic|`false`|
-|Range|from: `0` to: `65535`|
-
-### Documentation(s)
-|source|anchor name|
-|------|----|
-|dev.mysql.com|[sysvar_admin_port](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_admin_port)|
-
 ## admin_ssl_ca
 |name|value|
 |----|-----|
@@ -41198,21 +42154,6 @@
 |source|anchor name|
 |------|----|
 |dev.mysql.com|[sysvar_default_collation_for_utf8mb4](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_default_collation_for_utf8mb4)|
-
-## default_table_encryption
-|name|value|
-|----|-----|
-|Name|`default_table_encryption`|
-|Command line|`--default-table-encryption[={OFF|ON}]`|
-|Type of variable|`boolean`|
-|Scope|`global`, `session`|
-|Default value|`OFF`|
-|Dynamic|`true`|
-
-### Documentation(s)
-|source|anchor name|
-|------|----|
-|dev.mysql.com|[sysvar_default_table_encryption](https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html#sysvar_default_table_encryption)|
 
 ## disabled_storage_engines
 |name|value|

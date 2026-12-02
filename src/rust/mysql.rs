@@ -764,6 +764,11 @@ pub fn get_pages() -> Vec<PageProcess<'static>> {
             data_type: "variables",
         },
         PageProcess {
+            url: KB_URL.to_owned() + "group-replication-system-variables.html",
+            name: "group-replication-system-variables".to_string(),
+            data_type: "variables",
+        },
+        PageProcess {
             url: KB_URL.to_owned() + "innodb-parameters.html",
             name: "innodb-parameters".to_string(),
             data_type: "variables",

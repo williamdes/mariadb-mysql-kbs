@@ -1,0 +1,827 @@
+{
+  "data": [
+    {
+      "cli": "--group-replication-advertise-recovery-endpoints=value",
+      "default": "DEFAULT",
+      "dynamic": true,
+      "id": "sysvar_group_replication_advertise_recovery_endpoints",
+      "name": "group_replication_advertise_recovery_endpoints",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-allow-local-lower-version-join[={OFF|ON}]",
+      "default": "OFF",
+      "dynamic": true,
+      "id": "sysvar_group_replication_allow_local_lower_version_join",
+      "name": "group_replication_allow_local_lower_version_join",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-auto-increment-increment=#",
+      "default": "7",
+      "dynamic": true,
+      "id": "sysvar_group_replication_auto_increment_increment",
+      "name": "group_replication_auto_increment_increment",
+      "range": {
+        "from": 1,
+        "to": 65535
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-autorejoin-tries=#",
+      "default": "3",
+      "dynamic": true,
+      "id": "sysvar_group_replication_autorejoin_tries",
+      "name": "group_replication_autorejoin_tries",
+      "range": {
+        "from": 0,
+        "to": 2016
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-bootstrap-group[={OFF|ON}]",
+      "default": "OFF",
+      "dynamic": true,
+      "id": "sysvar_group_replication_bootstrap_group",
+      "name": "group_replication_bootstrap_group",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-clone-threshold=#",
+      "default": "9223372036854775807",
+      "dynamic": true,
+      "id": "sysvar_group_replication_clone_threshold",
+      "name": "group_replication_clone_threshold",
+      "range": {
+        "from": 1,
+        "to": 9223372036854775807
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-communication-debug-options=value",
+      "default": "GCS_DEBUG_NONE",
+      "dynamic": true,
+      "id": "sysvar_group_replication_communication_debug_options",
+      "name": "group_replication_communication_debug_options",
+      "scope": [
+        "global"
+      ],
+      "type": "string",
+      "validValues": [
+        "GCS_DEBUG_NONE",
+        "GCS_DEBUG_BASIC",
+        "GCS_DEBUG_TRACE",
+        "XCOM_DEBUG_BASIC",
+        "XCOM_DEBUG_TRACE",
+        "GCS_DEBUG_ALL"
+      ]
+    },
+    {
+      "cli": "--group-replication-communication-max-message-size=#",
+      "default": "10485760",
+      "dynamic": true,
+      "id": "sysvar_group_replication_communication_max_message_size",
+      "name": "group_replication_communication_max_message_size",
+      "range": {
+        "from": 0,
+        "to": 1073741824
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "default": "XCOM",
+      "dynamic": true,
+      "id": "sysvar_group_replication_communication_stack",
+      "name": "group_replication_communication_stack",
+      "scope": [
+        "global"
+      ],
+      "type": "string",
+      "validValues": [
+        "XCOM",
+        "MYSQL"
+      ]
+    },
+    {
+      "cli": "--group-replication-components-stop-timeout=#",
+      "default": "300",
+      "dynamic": true,
+      "id": "sysvar_group_replication_components_stop_timeout",
+      "name": "group_replication_components_stop_timeout",
+      "range": {
+        "from": 2,
+        "to": 31536000
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-compression-threshold=#",
+      "default": "1000000",
+      "dynamic": true,
+      "id": "sysvar_group_replication_compression_threshold",
+      "name": "group_replication_compression_threshold",
+      "range": {
+        "from": 0,
+        "to": 4294967295
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-consistency=value",
+      "default": "EVENTUAL",
+      "dynamic": true,
+      "id": "sysvar_group_replication_consistency",
+      "name": "group_replication_consistency",
+      "scope": [
+        "global",
+        "session"
+      ],
+      "type": "enumeration",
+      "validValues": [
+        "EVENTUAL",
+        "BEFORE_ON_PRIMARY_FAILOVER",
+        "BEFORE",
+        "AFTER",
+        "BEFORE_AND_AFTER"
+      ]
+    },
+    {
+      "cli": "--group-replication-enforce-update-everywhere-checks[={OFF|ON}]",
+      "default": "OFF",
+      "dynamic": true,
+      "id": "sysvar_group_replication_enforce_update_everywhere_checks",
+      "name": "group_replication_enforce_update_everywhere_checks",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-exit-state-action=value",
+      "default": "READ_ONLY",
+      "dynamic": true,
+      "id": "sysvar_group_replication_exit_state_action",
+      "name": "group_replication_exit_state_action",
+      "scope": [
+        "global"
+      ],
+      "type": "enumeration",
+      "validValues": [
+        "ABORT_SERVER",
+        "OFFLINE_MODE",
+        "READ_ONLY"
+      ]
+    },
+    {
+      "cli": "--group-replication-flow-control-applier-threshold=#",
+      "default": "25000",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_applier_threshold",
+      "name": "group_replication_flow_control_applier_threshold",
+      "range": {
+        "from": 0,
+        "to": 2147483647
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-certifier-threshold=#",
+      "default": "25000",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_certifier_threshold",
+      "name": "group_replication_flow_control_certifier_threshold",
+      "range": {
+        "from": 0,
+        "to": 2147483647
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-hold-percent=#",
+      "default": "10",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_hold_percent",
+      "name": "group_replication_flow_control_hold_percent",
+      "range": {
+        "from": 0,
+        "to": 100
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-max-quota=#",
+      "default": "0",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_max_quota",
+      "name": "group_replication_flow_control_max_quota",
+      "range": {
+        "from": 0,
+        "to": 2147483647
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-member-quota-percent=#",
+      "default": "0",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_member_quota_percent",
+      "name": "group_replication_flow_control_member_quota_percent",
+      "range": {
+        "from": 0,
+        "to": 100
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-min-quota=#",
+      "default": "0",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_min_quota",
+      "name": "group_replication_flow_control_min_quota",
+      "range": {
+        "from": 0,
+        "to": 2147483647
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-min-recovery-quota=#",
+      "default": "0",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_min_recovery_quota",
+      "name": "group_replication_flow_control_min_recovery_quota",
+      "range": {
+        "from": 0,
+        "to": 2147483647
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-mode=value",
+      "default": "QUOTA",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_mode",
+      "name": "group_replication_flow_control_mode",
+      "scope": [
+        "global"
+      ],
+      "type": "enumeration",
+      "validValues": [
+        "DISABLED",
+        "QUOTA"
+      ]
+    },
+    {
+      "cli": "--group-replication-flow-control-period=#",
+      "default": "1",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_period",
+      "name": "group_replication_flow_control_period",
+      "range": {
+        "from": 1,
+        "to": 60
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-flow-control-release-percent=#",
+      "default": "50",
+      "dynamic": true,
+      "id": "sysvar_group_replication_flow_control_release_percent",
+      "name": "group_replication_flow_control_release_percent",
+      "range": {
+        "from": 0,
+        "to": 1000
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-force-members=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_force_members",
+      "name": "group_replication_force_members",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-group-name=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_group_name",
+      "name": "group_replication_group_name",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-group-seeds=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_group_seeds",
+      "name": "group_replication_group_seeds",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-gtid-assignment-block-size=#",
+      "default": "1000000",
+      "dynamic": true,
+      "id": "sysvar_group_replication_gtid_assignment_block_size",
+      "name": "group_replication_gtid_assignment_block_size",
+      "range": {
+        "from": 1
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-ip-allowlist=value",
+      "default": "AUTOMATIC",
+      "dynamic": true,
+      "id": "sysvar_group_replication_ip_allowlist",
+      "name": "group_replication_ip_allowlist",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-ip-whitelist=value",
+      "default": "AUTOMATIC",
+      "dynamic": true,
+      "id": "sysvar_group_replication_ip_whitelist",
+      "name": "group_replication_ip_whitelist",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-local-address=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_local_address",
+      "name": "group_replication_local_address",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-member-expel-timeout=#",
+      "default": "5",
+      "dynamic": true,
+      "id": "sysvar_group_replication_member_expel_timeout",
+      "name": "group_replication_member_expel_timeout",
+      "range": {
+        "from": 0,
+        "to": 3600
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-member-weight=#",
+      "default": "50",
+      "dynamic": true,
+      "id": "sysvar_group_replication_member_weight",
+      "name": "group_replication_member_weight",
+      "range": {
+        "from": 0,
+        "to": 100
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-message-cache-size=#",
+      "default": "1073741824 (1 GB)",
+      "dynamic": true,
+      "id": "sysvar_group_replication_message_cache_size",
+      "name": "group_replication_message_cache_size",
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-paxos-single-leader[={OFF|ON}]",
+      "default": "OFF",
+      "dynamic": true,
+      "id": "sysvar_group_replication_paxos_single_leader",
+      "name": "group_replication_paxos_single_leader",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-poll-spin-loops=#",
+      "default": "0",
+      "dynamic": true,
+      "id": "sysvar_group_replication_poll_spin_loops",
+      "name": "group_replication_poll_spin_loops",
+      "range": {
+        "from": 0
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-recovery-complete-at=value",
+      "default": "TRANSACTIONS_APPLIED",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_complete_at",
+      "name": "group_replication_recovery_complete_at",
+      "scope": [
+        "global"
+      ],
+      "type": "enumeration",
+      "validValues": [
+        "TRANSACTIONS_CERTIFIED",
+        "TRANSACTIONS_APPLIED"
+      ]
+    },
+    {
+      "cli": "--group-replication-recovery-compression-algorithms=value",
+      "default": "uncompressed",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_compression_algorithms",
+      "name": "group_replication_recovery_compression_algorithms",
+      "scope": [
+        "global"
+      ],
+      "type": "set",
+      "validValues": [
+        "zlib",
+        "zstd",
+        "uncompressed"
+      ]
+    },
+    {
+      "cli": "--group-replication-recovery-get-public-key[={OFF|ON}]",
+      "default": "OFF",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_get_public_key",
+      "name": "group_replication_recovery_get_public_key",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-recovery-public-key-path=file_name",
+      "default": "empty string",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_public_key_path",
+      "name": "group_replication_recovery_public_key_path",
+      "scope": [
+        "global"
+      ],
+      "type": "file name"
+    },
+    {
+      "cli": "--group-replication-recovery-reconnect-interval=#",
+      "default": "60",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_reconnect_interval",
+      "name": "group_replication_recovery_reconnect_interval",
+      "range": {
+        "from": 0,
+        "to": 31536000
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-recovery-retry-count=#",
+      "default": "10",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_retry_count",
+      "name": "group_replication_recovery_retry_count",
+      "range": {
+        "from": 0,
+        "to": 31536000
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-ca=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_ca",
+      "name": "group_replication_recovery_ssl_ca",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-capath=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_capath",
+      "name": "group_replication_recovery_ssl_capath",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-cert=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_cert",
+      "name": "group_replication_recovery_ssl_cert",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-cipher=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_cipher",
+      "name": "group_replication_recovery_ssl_cipher",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-crl=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_crl",
+      "name": "group_replication_recovery_ssl_crl",
+      "scope": [
+        "global"
+      ],
+      "type": "file name"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-crlpath=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_crlpath",
+      "name": "group_replication_recovery_ssl_crlpath",
+      "scope": [
+        "global"
+      ],
+      "type": "directory name"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-key=value",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_key",
+      "name": "group_replication_recovery_ssl_key",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-recovery-ssl-verify-server-cert[={OFF|ON}]",
+      "default": "OFF",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_ssl_verify_server_cert",
+      "name": "group_replication_recovery_ssl_verify_server_cert",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-recovery-tls-ciphersuites=value",
+      "default": "NULL",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_tls_ciphersuites",
+      "name": "group_replication_recovery_tls_ciphersuites",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-recovery-tls-version=value",
+      "default": "TLSv1.2,TLSv1.3",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_tls_version",
+      "name": "group_replication_recovery_tls_version",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "cli": "--group-replication-recovery-use-ssl[={OFF|ON}]",
+      "default": "OFF",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_use_ssl",
+      "name": "group_replication_recovery_use_ssl",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-recovery-zstd-compression-level=#",
+      "default": "3",
+      "dynamic": true,
+      "id": "sysvar_group_replication_recovery_zstd_compression_level",
+      "name": "group_replication_recovery_zstd_compression_level",
+      "range": {
+        "from": 1,
+        "to": 22
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-single-primary-mode[={OFF|ON}]",
+      "default": "ON",
+      "dynamic": true,
+      "id": "sysvar_group_replication_single_primary_mode",
+      "name": "group_replication_single_primary_mode",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-ssl-mode=value",
+      "default": "DISABLED",
+      "dynamic": true,
+      "id": "sysvar_group_replication_ssl_mode",
+      "name": "group_replication_ssl_mode",
+      "scope": [
+        "global"
+      ],
+      "type": "enumeration",
+      "validValues": [
+        "DISABLED",
+        "REQUIRED",
+        "VERIFY_CA",
+        "VERIFY_IDENTITY"
+      ]
+    },
+    {
+      "cli": "--group-replication-start-on-boot[={OFF|ON}]",
+      "default": "ON",
+      "dynamic": true,
+      "id": "sysvar_group_replication_start_on_boot",
+      "name": "group_replication_start_on_boot",
+      "scope": [
+        "global"
+      ],
+      "type": "boolean"
+    },
+    {
+      "cli": "--group-replication-tls-source=value",
+      "default": "mysql_main",
+      "dynamic": true,
+      "id": "sysvar_group_replication_tls_source",
+      "name": "group_replication_tls_source",
+      "scope": [
+        "global"
+      ],
+      "type": "enumeration",
+      "validValues": [
+        "mysql_main",
+        "mysql_admin"
+      ]
+    },
+    {
+      "cli": "--group-replication-transaction-size-limit=#",
+      "default": "150000000",
+      "dynamic": true,
+      "id": "sysvar_group_replication_transaction_size_limit",
+      "name": "group_replication_transaction_size_limit",
+      "range": {
+        "from": 0,
+        "to": 2147483647
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-unreachable-majority-timeout=#",
+      "default": "0",
+      "dynamic": true,
+      "id": "sysvar_group_replication_unreachable_majority_timeout",
+      "name": "group_replication_unreachable_majority_timeout",
+      "range": {
+        "from": 0,
+        "to": 31536000
+      },
+      "scope": [
+        "global"
+      ],
+      "type": "integer"
+    },
+    {
+      "cli": "--group-replication-view-change-uuid=value",
+      "default": "AUTOMATIC",
+      "dynamic": true,
+      "id": "sysvar_group_replication_view_change_uuid",
+      "name": "group_replication_view_change_uuid",
+      "scope": [
+        "global"
+      ],
+      "type": "string"
+    },
+    {
+      "id": "sysvar_default_table_encryption",
+      "name": "default_table_encryption"
+    },
+    {
+      "id": "sysvar_lower_case_table_names",
+      "name": "lower_case_table_names"
+    },
+    {
+      "id": "sysvar_transaction_write_set_extraction",
+      "name": "transaction_write_set_extraction"
+    },
+    {
+      "id": "sysvar_port",
+      "name": "port"
+    },
+    {
+      "id": "sysvar_admin_port",
+      "name": "admin_port"
+    }
+  ],
+  "name": "group-replication-system-variables",
+  "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+}

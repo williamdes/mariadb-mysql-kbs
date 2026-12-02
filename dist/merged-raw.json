@@ -23066,6 +23066,10 @@
                 },
                 {
                     "anchor": "sysvar_lower_case_table_names",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                },
+                {
+                    "anchor": "sysvar_lower_case_table_names",
                     "url": "https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html"
                 },
                 {
@@ -24563,6 +24567,10 @@
                 {
                     "anchor": "port",
                     "url": "https://mariadb.com/docs/server/server-management/variables-and-modes/server-system-variables"
+                },
+                {
+                    "anchor": "sysvar_port",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
                 },
                 {
                     "anchor": "option_mysqld_port",
@@ -42394,6 +42402,1187 @@
                 }
             ]
         },
+        "group_replication_advertise_recovery_endpoints": {
+            "cli": "--group-replication-advertise-recovery-endpoints=value",
+            "default": "DEFAULT",
+            "dynamic": true,
+            "name": "group_replication_advertise_recovery_endpoints",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_advertise_recovery_endpoints",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_allow_local_lower_version_join": {
+            "cli": "--group-replication-allow-local-lower-version-join[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "group_replication_allow_local_lower_version_join",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_allow_local_lower_version_join",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_auto_increment_increment": {
+            "cli": "--group-replication-auto-increment-increment=#",
+            "default": "7",
+            "dynamic": true,
+            "name": "group_replication_auto_increment_increment",
+            "range": {
+                "from": 1,
+                "to": 65535
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_auto_increment_increment",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_autorejoin_tries": {
+            "cli": "--group-replication-autorejoin-tries=#",
+            "default": "3",
+            "dynamic": true,
+            "name": "group_replication_autorejoin_tries",
+            "range": {
+                "from": 0,
+                "to": 2016
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_autorejoin_tries",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_bootstrap_group": {
+            "cli": "--group-replication-bootstrap-group[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "group_replication_bootstrap_group",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_bootstrap_group",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_clone_threshold": {
+            "cli": "--group-replication-clone-threshold=#",
+            "default": "9223372036854775807",
+            "dynamic": true,
+            "name": "group_replication_clone_threshold",
+            "range": {
+                "from": 1,
+                "to": 9223372036854775807
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_clone_threshold",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_communication_debug_options": {
+            "cli": "--group-replication-communication-debug-options=value",
+            "default": "GCS_DEBUG_NONE",
+            "dynamic": true,
+            "name": "group_replication_communication_debug_options",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "validValues": [
+                "GCS_DEBUG_NONE",
+                "GCS_DEBUG_BASIC",
+                "GCS_DEBUG_TRACE",
+                "XCOM_DEBUG_BASIC",
+                "XCOM_DEBUG_TRACE",
+                "GCS_DEBUG_ALL"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_communication_debug_options",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_communication_max_message_size": {
+            "cli": "--group-replication-communication-max-message-size=#",
+            "default": "10485760",
+            "dynamic": true,
+            "name": "group_replication_communication_max_message_size",
+            "range": {
+                "from": 0,
+                "to": 1073741824
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_communication_max_message_size",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_communication_stack": {
+            "default": "XCOM",
+            "dynamic": true,
+            "name": "group_replication_communication_stack",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "validValues": [
+                "XCOM",
+                "MYSQL"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_communication_stack",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_components_stop_timeout": {
+            "cli": "--group-replication-components-stop-timeout=#",
+            "default": "300",
+            "dynamic": true,
+            "name": "group_replication_components_stop_timeout",
+            "range": {
+                "from": 2,
+                "to": 31536000
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_components_stop_timeout",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_compression_threshold": {
+            "cli": "--group-replication-compression-threshold=#",
+            "default": "1000000",
+            "dynamic": true,
+            "name": "group_replication_compression_threshold",
+            "range": {
+                "from": 0,
+                "to": 4294967295
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_compression_threshold",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_consistency": {
+            "cli": "--group-replication-consistency=value",
+            "default": "EVENTUAL",
+            "dynamic": true,
+            "name": "group_replication_consistency",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "EVENTUAL",
+                "BEFORE_ON_PRIMARY_FAILOVER",
+                "BEFORE",
+                "AFTER",
+                "BEFORE_AND_AFTER"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_consistency",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_enforce_update_everywhere_checks": {
+            "cli": "--group-replication-enforce-update-everywhere-checks[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "group_replication_enforce_update_everywhere_checks",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_enforce_update_everywhere_checks",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_exit_state_action": {
+            "cli": "--group-replication-exit-state-action=value",
+            "default": "READ_ONLY",
+            "dynamic": true,
+            "name": "group_replication_exit_state_action",
+            "scope": [
+                "global"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "ABORT_SERVER",
+                "OFFLINE_MODE",
+                "READ_ONLY"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_exit_state_action",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_applier_threshold": {
+            "cli": "--group-replication-flow-control-applier-threshold=#",
+            "default": "25000",
+            "dynamic": true,
+            "name": "group_replication_flow_control_applier_threshold",
+            "range": {
+                "from": 0,
+                "to": 2147483647
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_applier_threshold",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_certifier_threshold": {
+            "cli": "--group-replication-flow-control-certifier-threshold=#",
+            "default": "25000",
+            "dynamic": true,
+            "name": "group_replication_flow_control_certifier_threshold",
+            "range": {
+                "from": 0,
+                "to": 2147483647
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_certifier_threshold",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_hold_percent": {
+            "cli": "--group-replication-flow-control-hold-percent=#",
+            "default": "10",
+            "dynamic": true,
+            "name": "group_replication_flow_control_hold_percent",
+            "range": {
+                "from": 0,
+                "to": 100
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_hold_percent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_max_quota": {
+            "cli": "--group-replication-flow-control-max-quota=#",
+            "default": "0",
+            "dynamic": true,
+            "name": "group_replication_flow_control_max_quota",
+            "range": {
+                "from": 0,
+                "to": 2147483647
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_max_quota",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_member_quota_percent": {
+            "cli": "--group-replication-flow-control-member-quota-percent=#",
+            "default": "0",
+            "dynamic": true,
+            "name": "group_replication_flow_control_member_quota_percent",
+            "range": {
+                "from": 0,
+                "to": 100
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_member_quota_percent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_min_quota": {
+            "cli": "--group-replication-flow-control-min-quota=#",
+            "default": "0",
+            "dynamic": true,
+            "name": "group_replication_flow_control_min_quota",
+            "range": {
+                "from": 0,
+                "to": 2147483647
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_min_quota",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_min_recovery_quota": {
+            "cli": "--group-replication-flow-control-min-recovery-quota=#",
+            "default": "0",
+            "dynamic": true,
+            "name": "group_replication_flow_control_min_recovery_quota",
+            "range": {
+                "from": 0,
+                "to": 2147483647
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_min_recovery_quota",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_mode": {
+            "cli": "--group-replication-flow-control-mode=value",
+            "default": "QUOTA",
+            "dynamic": true,
+            "name": "group_replication_flow_control_mode",
+            "scope": [
+                "global"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "DISABLED",
+                "QUOTA"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_mode",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_period": {
+            "cli": "--group-replication-flow-control-period=#",
+            "default": "1",
+            "dynamic": true,
+            "name": "group_replication_flow_control_period",
+            "range": {
+                "from": 1,
+                "to": 60
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_period",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_flow_control_release_percent": {
+            "cli": "--group-replication-flow-control-release-percent=#",
+            "default": "50",
+            "dynamic": true,
+            "name": "group_replication_flow_control_release_percent",
+            "range": {
+                "from": 0,
+                "to": 1000
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_flow_control_release_percent",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_force_members": {
+            "cli": "--group-replication-force-members=value",
+            "dynamic": true,
+            "name": "group_replication_force_members",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_force_members",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_group_name": {
+            "cli": "--group-replication-group-name=value",
+            "dynamic": true,
+            "name": "group_replication_group_name",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_group_name",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_group_seeds": {
+            "cli": "--group-replication-group-seeds=value",
+            "dynamic": true,
+            "name": "group_replication_group_seeds",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_group_seeds",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_gtid_assignment_block_size": {
+            "cli": "--group-replication-gtid-assignment-block-size=#",
+            "default": "1000000",
+            "dynamic": true,
+            "name": "group_replication_gtid_assignment_block_size",
+            "range": {
+                "from": 1
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_gtid_assignment_block_size",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_ip_allowlist": {
+            "cli": "--group-replication-ip-allowlist=value",
+            "default": "AUTOMATIC",
+            "dynamic": true,
+            "name": "group_replication_ip_allowlist",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_ip_allowlist",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_ip_whitelist": {
+            "cli": "--group-replication-ip-whitelist=value",
+            "default": "AUTOMATIC",
+            "dynamic": true,
+            "name": "group_replication_ip_whitelist",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_ip_whitelist",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_local_address": {
+            "cli": "--group-replication-local-address=value",
+            "dynamic": true,
+            "name": "group_replication_local_address",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_local_address",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_member_expel_timeout": {
+            "cli": "--group-replication-member-expel-timeout=#",
+            "default": "5",
+            "dynamic": true,
+            "name": "group_replication_member_expel_timeout",
+            "range": {
+                "from": 0,
+                "to": 3600
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_member_expel_timeout",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_member_weight": {
+            "cli": "--group-replication-member-weight=#",
+            "default": "50",
+            "dynamic": true,
+            "name": "group_replication_member_weight",
+            "range": {
+                "from": 0,
+                "to": 100
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_member_weight",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_message_cache_size": {
+            "cli": "--group-replication-message-cache-size=#",
+            "default": "1073741824 (1 GB)",
+            "dynamic": true,
+            "name": "group_replication_message_cache_size",
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_message_cache_size",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_paxos_single_leader": {
+            "cli": "--group-replication-paxos-single-leader[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "group_replication_paxos_single_leader",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_paxos_single_leader",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_poll_spin_loops": {
+            "cli": "--group-replication-poll-spin-loops=#",
+            "default": "0",
+            "dynamic": true,
+            "name": "group_replication_poll_spin_loops",
+            "range": {
+                "from": 0
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_poll_spin_loops",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_complete_at": {
+            "cli": "--group-replication-recovery-complete-at=value",
+            "default": "TRANSACTIONS_APPLIED",
+            "dynamic": true,
+            "name": "group_replication_recovery_complete_at",
+            "scope": [
+                "global"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "TRANSACTIONS_CERTIFIED",
+                "TRANSACTIONS_APPLIED"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_complete_at",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_compression_algorithms": {
+            "cli": "--group-replication-recovery-compression-algorithms=value",
+            "default": "uncompressed",
+            "dynamic": true,
+            "name": "group_replication_recovery_compression_algorithms",
+            "scope": [
+                "global"
+            ],
+            "type": "set",
+            "validValues": [
+                "zlib",
+                "zstd",
+                "uncompressed"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_compression_algorithms",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_get_public_key": {
+            "cli": "--group-replication-recovery-get-public-key[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "group_replication_recovery_get_public_key",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_get_public_key",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_public_key_path": {
+            "cli": "--group-replication-recovery-public-key-path=file_name",
+            "default": "empty string",
+            "dynamic": true,
+            "name": "group_replication_recovery_public_key_path",
+            "scope": [
+                "global"
+            ],
+            "type": "file name",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_public_key_path",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_reconnect_interval": {
+            "cli": "--group-replication-recovery-reconnect-interval=#",
+            "default": "60",
+            "dynamic": true,
+            "name": "group_replication_recovery_reconnect_interval",
+            "range": {
+                "from": 0,
+                "to": 31536000
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_reconnect_interval",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_retry_count": {
+            "cli": "--group-replication-recovery-retry-count=#",
+            "default": "10",
+            "dynamic": true,
+            "name": "group_replication_recovery_retry_count",
+            "range": {
+                "from": 0,
+                "to": 31536000
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_retry_count",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_ca": {
+            "cli": "--group-replication-recovery-ssl-ca=value",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_ca",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_ca",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_capath": {
+            "cli": "--group-replication-recovery-ssl-capath=value",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_capath",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_capath",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_cert": {
+            "cli": "--group-replication-recovery-ssl-cert=value",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_cert",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_cert",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_cipher": {
+            "cli": "--group-replication-recovery-ssl-cipher=value",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_cipher",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_cipher",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_crl": {
+            "cli": "--group-replication-recovery-ssl-crl=value",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_crl",
+            "scope": [
+                "global"
+            ],
+            "type": "file name",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_crl",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_crlpath": {
+            "cli": "--group-replication-recovery-ssl-crlpath=value",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_crlpath",
+            "scope": [
+                "global"
+            ],
+            "type": "directory name",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_crlpath",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_key": {
+            "cli": "--group-replication-recovery-ssl-key=value",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_key",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_key",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_ssl_verify_server_cert": {
+            "cli": "--group-replication-recovery-ssl-verify-server-cert[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "group_replication_recovery_ssl_verify_server_cert",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_ssl_verify_server_cert",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_tls_ciphersuites": {
+            "cli": "--group-replication-recovery-tls-ciphersuites=value",
+            "default": "NULL",
+            "dynamic": true,
+            "name": "group_replication_recovery_tls_ciphersuites",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_tls_ciphersuites",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_tls_version": {
+            "cli": "--group-replication-recovery-tls-version=value",
+            "default": "TLSv1.2,TLSv1.3",
+            "dynamic": true,
+            "name": "group_replication_recovery_tls_version",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_tls_version",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_use_ssl": {
+            "cli": "--group-replication-recovery-use-ssl[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "group_replication_recovery_use_ssl",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_use_ssl",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_recovery_zstd_compression_level": {
+            "cli": "--group-replication-recovery-zstd-compression-level=#",
+            "default": "3",
+            "dynamic": true,
+            "name": "group_replication_recovery_zstd_compression_level",
+            "range": {
+                "from": 1,
+                "to": 22
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_recovery_zstd_compression_level",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_single_primary_mode": {
+            "cli": "--group-replication-single-primary-mode[={OFF|ON}]",
+            "default": "ON",
+            "dynamic": true,
+            "name": "group_replication_single_primary_mode",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_single_primary_mode",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_ssl_mode": {
+            "cli": "--group-replication-ssl-mode=value",
+            "default": "DISABLED",
+            "dynamic": true,
+            "name": "group_replication_ssl_mode",
+            "scope": [
+                "global"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "DISABLED",
+                "REQUIRED",
+                "VERIFY_CA",
+                "VERIFY_IDENTITY"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_ssl_mode",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_start_on_boot": {
+            "cli": "--group-replication-start-on-boot[={OFF|ON}]",
+            "default": "ON",
+            "dynamic": true,
+            "name": "group_replication_start_on_boot",
+            "scope": [
+                "global"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_start_on_boot",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_tls_source": {
+            "cli": "--group-replication-tls-source=value",
+            "default": "mysql_main",
+            "dynamic": true,
+            "name": "group_replication_tls_source",
+            "scope": [
+                "global"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "mysql_main",
+                "mysql_admin"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_tls_source",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_transaction_size_limit": {
+            "cli": "--group-replication-transaction-size-limit=#",
+            "default": "150000000",
+            "dynamic": true,
+            "name": "group_replication_transaction_size_limit",
+            "range": {
+                "from": 0,
+                "to": 2147483647
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_transaction_size_limit",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_unreachable_majority_timeout": {
+            "cli": "--group-replication-unreachable-majority-timeout=#",
+            "default": "0",
+            "dynamic": true,
+            "name": "group_replication_unreachable_majority_timeout",
+            "range": {
+                "from": 0,
+                "to": 31536000
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_unreachable_majority_timeout",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "group_replication_view_change_uuid": {
+            "cli": "--group-replication-view-change-uuid=value",
+            "default": "AUTOMATIC",
+            "dynamic": true,
+            "name": "group_replication_view_change_uuid",
+            "scope": [
+                "global"
+            ],
+            "type": "string",
+            "ids": [
+                {
+                    "anchor": "sysvar_group_replication_view_change_uuid",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                }
+            ]
+        },
+        "default_table_encryption": {
+            "cli": "--default-table-encryption[={OFF|ON}]",
+            "default": "OFF",
+            "dynamic": true,
+            "name": "default_table_encryption",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "boolean",
+            "ids": [
+                {
+                    "anchor": "sysvar_default_table_encryption",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                },
+                {
+                    "anchor": "sysvar_default_table_encryption",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html"
+                }
+            ]
+        },
+        "transaction_write_set_extraction": {
+            "cli": "--transaction-write-set-extraction[=value]",
+            "default": "0",
+            "dynamic": true,
+            "name": "transaction_write_set_extraction",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "enumeration",
+            "validValues": [
+                "OFF",
+                "MURMUR32",
+                "XXHASH64"
+            ],
+            "ids": [
+                {
+                    "anchor": "sysvar_transaction_write_set_extraction",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                },
+                {
+                    "anchor": "sysvar_transaction_write_set_extraction",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html"
+                },
+                {
+                    "anchor": "sysvar_transaction_write_set_extraction",
+                    "url": "https://dev.mysql.com/doc/refman/5.7/en/replication-options-binary-log.html"
+                }
+            ]
+        },
+        "admin_port": {
+            "cli": "--admin-port=port_num",
+            "default": "33062",
+            "dynamic": false,
+            "name": "admin_port",
+            "range": {
+                "from": 0,
+                "to": 65535
+            },
+            "scope": [
+                "global"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "sysvar_admin_port",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/group-replication-system-variables.html"
+                },
+                {
+                    "anchor": "sysvar_admin_port",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html"
+                }
+            ]
+        },
         "innodb": {
             "cli": "--innodb[=value]",
             "default": "ON",
@@ -46688,32 +47877,6 @@
                 }
             ]
         },
-        "transaction_write_set_extraction": {
-            "cli": "--transaction-write-set-extraction[=value]",
-            "default": "0",
-            "dynamic": true,
-            "name": "transaction_write_set_extraction",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "enumeration",
-            "validValues": [
-                "OFF",
-                "MURMUR32",
-                "XXHASH64"
-            ],
-            "ids": [
-                {
-                    "anchor": "sysvar_transaction_write_set_extraction",
-                    "url": "https://dev.mysql.com/doc/refman/8.0/en/replication-options-binary-log.html"
-                },
-                {
-                    "anchor": "sysvar_transaction_write_set_extraction",
-                    "url": "https://dev.mysql.com/doc/refman/5.7/en/replication-options-binary-log.html"
-                }
-            ]
-        },
         "log_builtin_as_identified_by_password": {
             "cli": "--log-builtin-as-identified-by-password[={OFF|ON}]",
             "default": "OFF",
@@ -49475,26 +50638,6 @@
                 }
             ]
         },
-        "admin_port": {
-            "cli": "--admin-port=port_num",
-            "default": "33062",
-            "dynamic": false,
-            "name": "admin_port",
-            "range": {
-                "from": 0,
-                "to": 65535
-            },
-            "scope": [
-                "global"
-            ],
-            "type": "integer",
-            "ids": [
-                {
-                    "anchor": "sysvar_admin_port",
-                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html"
-                }
-            ]
-        },
         "admin_ssl_ca": {
             "cli": "--admin-ssl-ca=file_name",
             "default": "NULL",
@@ -49976,23 +51119,6 @@
             "ids": [
                 {
                     "anchor": "sysvar_default_collation_for_utf8mb4",
-                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html"
-                }
-            ]
-        },
-        "default_table_encryption": {
-            "cli": "--default-table-encryption[={OFF|ON}]",
-            "default": "OFF",
-            "dynamic": true,
-            "name": "default_table_encryption",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "boolean",
-            "ids": [
-                {
-                    "anchor": "sysvar_default_table_encryption",
                     "url": "https://dev.mysql.com/doc/refman/8.0/en/server-system-variables.html"
                 }
             ]

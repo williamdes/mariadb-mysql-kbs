@@ -14,7 +14,9 @@ jobs:
         strategy:
             matrix:
                 # Source: https://endoflife.date/nodejs
-                node_version: ["22", "lts/*", "latest"]
+                # "latest" was dropped: it resolves to a prerelease (e.g. 27.0.0-alpha)
+                # that yarn's engines check rejects. lts/* tracks the active LTS.
+                node_version: ["22", "24", "26", "lts/*"]
                 os: [ubuntu-latest]
 
         steps:

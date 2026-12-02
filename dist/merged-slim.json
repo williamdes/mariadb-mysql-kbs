@@ -10638,13 +10638,9 @@
         },
         "Com_change_master": {
             "name": "Com_change_master",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
-                "40#com_change_master"
+                "40#com_change_master",
+                "41#statvar_Com_xxx"
             ]
         },
         "Com_show_binlog_status": {
@@ -10660,13 +10656,9 @@
         },
         "Com_show_master_status": {
             "name": "Com_show_master_status",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
-                "40#com_show_master_status"
+                "40#com_show_master_status",
+                "41#statvar_Com_xxx"
             ]
         },
         "Com_show_new_master": {
@@ -10682,46 +10674,30 @@
         },
         "Com_show_slave_hosts": {
             "name": "Com_show_slave_hosts",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
-                "40#com_show_slave_hosts"
+                "40#com_show_slave_hosts",
+                "41#statvar_Com_xxx"
             ]
         },
         "Com_show_slave_status": {
             "name": "Com_show_slave_status",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
-                "40#com_show_slave_status"
+                "40#com_show_slave_status",
+                "41#statvar_Com_xxx"
             ]
         },
         "Com_slave_start": {
             "name": "Com_slave_start",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
-                "40#com_slave_start"
+                "40#com_slave_start",
+                "41#statvar_Com_xxx"
             ]
         },
         "Com_slave_stop": {
             "name": "Com_slave_stop",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
-                "40#com_slave_stop"
+                "40#com_slave_stop",
+                "41#statvar_Com_xxx"
             ]
         },
         "Com_start_all_slaves": {
@@ -35681,6 +35657,252 @@
             "name": "Tls_library_version",
             "ids": [
                 "41#statvar_Tls_library_version"
+            ]
+        },
+        "Com_alter_instance": {
+            "name": "Com_alter_instance",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_alter_library": {
+            "name": "Com_alter_library",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_alter_resource_group": {
+            "name": "Com_alter_resource_group",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_alter_user_default_role": {
+            "name": "Com_alter_user_default_role",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_change_repl_filter": {
+            "name": "Com_change_repl_filter",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_change_replication_source": {
+            "name": "Com_change_replication_source",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_clone": {
+            "name": "Com_clone",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_create_library": {
+            "name": "Com_create_library",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_create_masking_policy": {
+            "name": "Com_create_masking_policy",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_create_resource_group": {
+            "name": "Com_create_resource_group",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_create_spatial_reference_system": {
+            "name": "Com_create_spatial_reference_system",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_drop_library": {
+            "name": "Com_drop_library",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_drop_masking_policy": {
+            "name": "Com_drop_masking_policy",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_drop_resource_group": {
+            "name": "Com_drop_resource_group",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_drop_spatial_reference_system": {
+            "name": "Com_drop_spatial_reference_system",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_explain_other": {
+            "name": "Com_explain_other",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_grant_roles": {
+            "name": "Com_grant_roles",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_group_replication_start": {
+            "name": "Com_group_replication_start",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_group_replication_stop": {
+            "name": "Com_group_replication_stop",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_import": {
+            "name": "Com_import",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_install_component": {
+            "name": "Com_install_component",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_lock_instance": {
+            "name": "Com_lock_instance",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_replica_start": {
+            "name": "Com_replica_start",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_replica_stop": {
+            "name": "Com_replica_stop",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_restart": {
+            "name": "Com_restart",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_revoke_roles": {
+            "name": "Com_revoke_roles",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_set_password": {
+            "name": "Com_set_password",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_set_resource_group": {
+            "name": "Com_set_resource_group",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_set_role": {
+            "name": "Com_set_role",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_binary_log_status": {
+            "name": "Com_show_binary_log_status",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_create_library": {
+            "name": "Com_show_create_library",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_create_masking_policy": {
+            "name": "Com_show_create_masking_policy",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_function_code": {
+            "name": "Com_show_function_code",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_library_status": {
+            "name": "Com_show_library_status",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_parse_tree": {
+            "name": "Com_show_parse_tree",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_procedure_code": {
+            "name": "Com_show_procedure_code",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_replica_status": {
+            "name": "Com_show_replica_status",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_replicas": {
+            "name": "Com_show_replicas",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_show_variables": {
+            "name": "Com_show_variables",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_uninstall_component": {
+            "name": "Com_uninstall_component",
+            "ids": [
+                "41#statvar_Com_xxx"
+            ]
+        },
+        "Com_unlock_instance": {
+            "name": "Com_unlock_instance",
+            "ids": [
+                "41#statvar_Com_xxx"
             ]
         },
         "group_replication_primary_member": {

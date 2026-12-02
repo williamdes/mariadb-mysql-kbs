@@ -11327,13 +11327,12 @@
 |name|value|
 |----|-----|
 |Name|`Com_change_master`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[com_change_master](https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables#com_change_master)|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
 
 ## Com_show_binlog_status
 |name|value|
@@ -11351,13 +11350,12 @@
 |name|value|
 |----|-----|
 |Name|`Com_show_master_status`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[com_show_master_status](https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables#com_show_master_status)|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
 
 ## Com_show_new_master
 |name|value|
@@ -11375,49 +11373,45 @@
 |name|value|
 |----|-----|
 |Name|`Com_show_slave_hosts`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[com_show_slave_hosts](https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables#com_show_slave_hosts)|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
 
 ## Com_show_slave_status
 |name|value|
 |----|-----|
 |Name|`Com_show_slave_status`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[com_show_slave_status](https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables#com_show_slave_status)|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
 
 ## Com_slave_start
 |name|value|
 |----|-----|
 |Name|`Com_slave_start`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[com_slave_start](https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables#com_slave_start)|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
 
 ## Com_slave_stop
 |name|value|
 |----|-----|
 |Name|`Com_slave_stop`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[com_slave_stop](https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables#com_slave_stop)|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
 
 ## Com_start_all_slaves
 |name|value|
@@ -40315,6 +40309,416 @@
 |source|anchor name|
 |------|----|
 |dev.mysql.com|[statvar_Tls_library_version](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Tls_library_version)|
+
+## Com_alter_instance
+|name|value|
+|----|-----|
+|Name|`Com_alter_instance`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_alter_library
+|name|value|
+|----|-----|
+|Name|`Com_alter_library`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_alter_resource_group
+|name|value|
+|----|-----|
+|Name|`Com_alter_resource_group`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_alter_user_default_role
+|name|value|
+|----|-----|
+|Name|`Com_alter_user_default_role`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_change_repl_filter
+|name|value|
+|----|-----|
+|Name|`Com_change_repl_filter`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_change_replication_source
+|name|value|
+|----|-----|
+|Name|`Com_change_replication_source`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_clone
+|name|value|
+|----|-----|
+|Name|`Com_clone`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_create_library
+|name|value|
+|----|-----|
+|Name|`Com_create_library`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_create_masking_policy
+|name|value|
+|----|-----|
+|Name|`Com_create_masking_policy`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_create_resource_group
+|name|value|
+|----|-----|
+|Name|`Com_create_resource_group`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_create_spatial_reference_system
+|name|value|
+|----|-----|
+|Name|`Com_create_spatial_reference_system`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_drop_library
+|name|value|
+|----|-----|
+|Name|`Com_drop_library`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_drop_masking_policy
+|name|value|
+|----|-----|
+|Name|`Com_drop_masking_policy`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_drop_resource_group
+|name|value|
+|----|-----|
+|Name|`Com_drop_resource_group`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_drop_spatial_reference_system
+|name|value|
+|----|-----|
+|Name|`Com_drop_spatial_reference_system`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_explain_other
+|name|value|
+|----|-----|
+|Name|`Com_explain_other`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_grant_roles
+|name|value|
+|----|-----|
+|Name|`Com_grant_roles`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_group_replication_start
+|name|value|
+|----|-----|
+|Name|`Com_group_replication_start`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_group_replication_stop
+|name|value|
+|----|-----|
+|Name|`Com_group_replication_stop`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_import
+|name|value|
+|----|-----|
+|Name|`Com_import`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_install_component
+|name|value|
+|----|-----|
+|Name|`Com_install_component`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_lock_instance
+|name|value|
+|----|-----|
+|Name|`Com_lock_instance`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_replica_start
+|name|value|
+|----|-----|
+|Name|`Com_replica_start`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_replica_stop
+|name|value|
+|----|-----|
+|Name|`Com_replica_stop`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_restart
+|name|value|
+|----|-----|
+|Name|`Com_restart`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_revoke_roles
+|name|value|
+|----|-----|
+|Name|`Com_revoke_roles`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_set_password
+|name|value|
+|----|-----|
+|Name|`Com_set_password`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_set_resource_group
+|name|value|
+|----|-----|
+|Name|`Com_set_resource_group`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_set_role
+|name|value|
+|----|-----|
+|Name|`Com_set_role`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_binary_log_status
+|name|value|
+|----|-----|
+|Name|`Com_show_binary_log_status`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_create_library
+|name|value|
+|----|-----|
+|Name|`Com_show_create_library`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_create_masking_policy
+|name|value|
+|----|-----|
+|Name|`Com_show_create_masking_policy`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_function_code
+|name|value|
+|----|-----|
+|Name|`Com_show_function_code`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_library_status
+|name|value|
+|----|-----|
+|Name|`Com_show_library_status`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_parse_tree
+|name|value|
+|----|-----|
+|Name|`Com_show_parse_tree`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_procedure_code
+|name|value|
+|----|-----|
+|Name|`Com_show_procedure_code`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_replica_status
+|name|value|
+|----|-----|
+|Name|`Com_show_replica_status`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_replicas
+|name|value|
+|----|-----|
+|Name|`Com_show_replicas`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_show_variables
+|name|value|
+|----|-----|
+|Name|`Com_show_variables`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_uninstall_component
+|name|value|
+|----|-----|
+|Name|`Com_uninstall_component`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
+
+## Com_unlock_instance
+|name|value|
+|----|-----|
+|Name|`Com_unlock_instance`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Com_xxx](https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html#statvar_Com_xxx)|
 
 ## group_replication_primary_member
 |name|value|

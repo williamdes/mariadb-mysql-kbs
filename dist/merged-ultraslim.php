@@ -11862,7 +11862,6 @@ $data = array (
     ),
     'Com_change_master' => 
     array (
-      't' => 3,
       'a' => 
       array (
         0 => 
@@ -11870,6 +11869,12 @@ $data = array (
           'a' => 'com_change_master',
           'u' => 40,
           't' => 2,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
         ),
       ),
     ),
@@ -11888,7 +11893,6 @@ $data = array (
     ),
     'Com_show_master_status' => 
     array (
-      't' => 3,
       'a' => 
       array (
         0 => 
@@ -11896,6 +11900,12 @@ $data = array (
           'a' => 'com_show_master_status',
           'u' => 40,
           't' => 2,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
         ),
       ),
     ),
@@ -11914,7 +11924,6 @@ $data = array (
     ),
     'Com_show_slave_hosts' => 
     array (
-      't' => 3,
       'a' => 
       array (
         0 => 
@@ -11923,11 +11932,16 @@ $data = array (
           'u' => 40,
           't' => 2,
         ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
       ),
     ),
     'Com_show_slave_status' => 
     array (
-      't' => 3,
       'a' => 
       array (
         0 => 
@@ -11936,11 +11950,16 @@ $data = array (
           'u' => 40,
           't' => 2,
         ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
       ),
     ),
     'Com_slave_start' => 
     array (
-      't' => 3,
       'a' => 
       array (
         0 => 
@@ -11949,11 +11968,16 @@ $data = array (
           'u' => 40,
           't' => 2,
         ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
       ),
     ),
     'Com_slave_stop' => 
     array (
-      't' => 3,
       'a' => 
       array (
         0 => 
@@ -11961,6 +11985,12 @@ $data = array (
           'a' => 'com_slave_stop',
           'u' => 40,
           't' => 2,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
         ),
       ),
     ),
@@ -48322,6 +48352,498 @@ $data = array (
         0 => 
         array (
           'a' => 'statvar_Tls_library_version',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_alter_instance' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_alter_library' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_alter_resource_group' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_alter_user_default_role' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_change_repl_filter' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_change_replication_source' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_clone' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_create_library' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_create_masking_policy' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_create_resource_group' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_create_spatial_reference_system' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_drop_library' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_drop_masking_policy' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_drop_resource_group' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_drop_spatial_reference_system' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_explain_other' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_grant_roles' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_group_replication_start' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_group_replication_stop' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_import' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_install_component' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_lock_instance' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_replica_start' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_replica_stop' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_restart' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_revoke_roles' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_set_password' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_set_resource_group' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_set_role' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_binary_log_status' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_create_library' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_create_masking_policy' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_function_code' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_library_status' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_parse_tree' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_procedure_code' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_replica_status' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_replicas' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_variables' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_uninstall_component' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 41,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_unlock_instance' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
           'u' => 41,
           't' => 1,
         ),

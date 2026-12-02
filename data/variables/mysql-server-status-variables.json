@@ -1054,7 +1054,19 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_alter_instance"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_alter_library"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_alter_procedure"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_alter_resource_group"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1075,6 +1087,10 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_alter_user"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_alter_user_default_role"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1114,11 +1130,27 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_change_master"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_change_repl_filter"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_change_replication_source"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_check"
     },
     {
       "id": "statvar_Com_xxx",
       "name": "Com_checksum"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_clone"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1146,6 +1178,14 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_create_library"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_create_masking_policy"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_create_package"
     },
     {
@@ -1158,6 +1198,10 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_create_resource_group"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_create_role"
     },
     {
@@ -1167,6 +1211,10 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_create_server"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_create_spatial_reference_system"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1226,6 +1274,14 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_drop_library"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_drop_masking_policy"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_drop_package"
     },
     {
@@ -1238,6 +1294,10 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_drop_resource_group"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_drop_role"
     },
     {
@@ -1247,6 +1307,10 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_drop_server"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_drop_spatial_reference_system"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1282,6 +1346,10 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_explain_other"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_flush"
     },
     {
@@ -1295,6 +1363,18 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_grant_role"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_grant_roles"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_group_replication_start"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_group_replication_stop"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1314,11 +1394,19 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_import"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_insert"
     },
     {
       "id": "statvar_Com_xxx",
       "name": "Com_insert_select"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_install_component"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1339,6 +1427,10 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_load_master_table"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_lock_instance"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1394,11 +1486,23 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_replica_start"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_replica_stop"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_reset"
     },
     {
       "id": "statvar_Com_xxx",
       "name": "Com_resignal"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_restart"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1415,6 +1519,10 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_revoke_grant"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_revoke_roles"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1438,7 +1546,23 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_set_password"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_set_resource_group"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_set_role"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_show_authors"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_binary_log_status"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1479,6 +1603,14 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_show_create_func"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_create_library"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_create_masking_policy"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1538,6 +1670,10 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_show_function_code"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_show_function_status"
     },
     {
@@ -1558,6 +1694,14 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_show_library_status"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_master_status"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_show_open_tables"
     },
     {
@@ -1570,11 +1714,19 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_show_parse_tree"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_show_plugins"
     },
     {
       "id": "statvar_Com_xxx",
       "name": "Com_show_privileges"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_procedure_code"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1595,6 +1747,22 @@
     {
       "id": "statvar_Com_xxx",
       "name": "Com_show_relaylog_events"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_replica_status"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_replicas"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_slave_hosts"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_show_slave_status"
     },
     {
       "id": "statvar_Com_xxx",
@@ -1630,6 +1798,10 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_show_variables"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_show_warnings"
     },
     {
@@ -1642,6 +1814,14 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_slave_start"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_slave_stop"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_stmt_reprepare"
     },
     {
@@ -1650,7 +1830,15 @@
     },
     {
       "id": "statvar_Com_xxx",
+      "name": "Com_uninstall_component"
+    },
+    {
+      "id": "statvar_Com_xxx",
       "name": "Com_uninstall_plugin"
+    },
+    {
+      "id": "statvar_Com_xxx",
+      "name": "Com_unlock_instance"
     },
     {
       "id": "statvar_Com_xxx",

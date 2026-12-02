@@ -13560,15 +13560,14 @@
         },
         "Com_change_master": {
             "name": "Com_change_master",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
                 {
                     "anchor": "com_change_master",
                     "url": "https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables"
+                },
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
                 }
             ]
         },
@@ -13588,15 +13587,14 @@
         },
         "Com_show_master_status": {
             "name": "Com_show_master_status",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
                 {
                     "anchor": "com_show_master_status",
                     "url": "https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables"
+                },
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
                 }
             ]
         },
@@ -13616,57 +13614,53 @@
         },
         "Com_show_slave_hosts": {
             "name": "Com_show_slave_hosts",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
                 {
                     "anchor": "com_show_slave_hosts",
                     "url": "https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables"
+                },
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
                 }
             ]
         },
         "Com_show_slave_status": {
             "name": "Com_show_slave_status",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
                 {
                     "anchor": "com_show_slave_status",
                     "url": "https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables"
+                },
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
                 }
             ]
         },
         "Com_slave_start": {
             "name": "Com_slave_start",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
                 {
                     "anchor": "com_slave_start",
                     "url": "https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables"
+                },
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
                 }
             ]
         },
         "Com_slave_stop": {
             "name": "Com_slave_stop",
-            "scope": [
-                "global",
-                "session"
-            ],
-            "type": "integer",
             "ids": [
                 {
                     "anchor": "com_slave_stop",
                     "url": "https://mariadb.com/docs/server/ha-and-performance/standard-replication/replication-and-binary-log-status-variables"
+                },
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
                 }
             ]
         },
@@ -49059,6 +49053,375 @@
             "ids": [
                 {
                     "anchor": "statvar_Tls_library_version",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_alter_instance": {
+            "name": "Com_alter_instance",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_alter_library": {
+            "name": "Com_alter_library",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_alter_resource_group": {
+            "name": "Com_alter_resource_group",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_alter_user_default_role": {
+            "name": "Com_alter_user_default_role",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_change_repl_filter": {
+            "name": "Com_change_repl_filter",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_change_replication_source": {
+            "name": "Com_change_replication_source",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_clone": {
+            "name": "Com_clone",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_create_library": {
+            "name": "Com_create_library",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_create_masking_policy": {
+            "name": "Com_create_masking_policy",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_create_resource_group": {
+            "name": "Com_create_resource_group",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_create_spatial_reference_system": {
+            "name": "Com_create_spatial_reference_system",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_drop_library": {
+            "name": "Com_drop_library",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_drop_masking_policy": {
+            "name": "Com_drop_masking_policy",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_drop_resource_group": {
+            "name": "Com_drop_resource_group",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_drop_spatial_reference_system": {
+            "name": "Com_drop_spatial_reference_system",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_explain_other": {
+            "name": "Com_explain_other",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_grant_roles": {
+            "name": "Com_grant_roles",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_group_replication_start": {
+            "name": "Com_group_replication_start",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_group_replication_stop": {
+            "name": "Com_group_replication_stop",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_import": {
+            "name": "Com_import",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_install_component": {
+            "name": "Com_install_component",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_lock_instance": {
+            "name": "Com_lock_instance",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_replica_start": {
+            "name": "Com_replica_start",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_replica_stop": {
+            "name": "Com_replica_stop",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_restart": {
+            "name": "Com_restart",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_revoke_roles": {
+            "name": "Com_revoke_roles",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_set_password": {
+            "name": "Com_set_password",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_set_resource_group": {
+            "name": "Com_set_resource_group",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_set_role": {
+            "name": "Com_set_role",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_binary_log_status": {
+            "name": "Com_show_binary_log_status",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_create_library": {
+            "name": "Com_show_create_library",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_create_masking_policy": {
+            "name": "Com_show_create_masking_policy",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_function_code": {
+            "name": "Com_show_function_code",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_library_status": {
+            "name": "Com_show_library_status",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_parse_tree": {
+            "name": "Com_show_parse_tree",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_procedure_code": {
+            "name": "Com_show_procedure_code",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_replica_status": {
+            "name": "Com_show_replica_status",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_replicas": {
+            "name": "Com_show_replicas",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_show_variables": {
+            "name": "Com_show_variables",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_uninstall_component": {
+            "name": "Com_uninstall_component",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
+                }
+            ]
+        },
+        "Com_unlock_instance": {
+            "name": "Com_unlock_instance",
+            "ids": [
+                {
+                    "anchor": "statvar_Com_xxx",
                     "url": "https://dev.mysql.com/doc/refman/8.0/en/server-status-variables.html"
                 }
             ]

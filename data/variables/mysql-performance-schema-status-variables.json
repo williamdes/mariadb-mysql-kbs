@@ -1,0 +1,130 @@
+{
+  "data": [
+    {
+      "id": "statvar_Performance_schema_accounts_lost",
+      "name": "Performance_schema_accounts_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_cond_classes_lost",
+      "name": "Performance_schema_cond_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_cond_instances_lost",
+      "name": "Performance_schema_cond_instances_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_digest_lost",
+      "name": "Performance_schema_digest_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_file_classes_lost",
+      "name": "Performance_schema_file_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_file_handles_lost",
+      "name": "Performance_schema_file_handles_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_file_instances_lost",
+      "name": "Performance_schema_file_instances_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_hosts_lost",
+      "name": "Performance_schema_hosts_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_index_stat_lost",
+      "name": "Performance_schema_index_stat_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_locker_lost",
+      "name": "Performance_schema_locker_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_memory_classes_lost",
+      "name": "Performance_schema_memory_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_metadata_lock_lost",
+      "name": "Performance_schema_metadata_lock_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_mutex_classes_lost",
+      "name": "Performance_schema_mutex_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_mutex_instances_lost",
+      "name": "Performance_schema_mutex_instances_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_nested_statement_lost",
+      "name": "Performance_schema_nested_statement_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_prepared_statements_lost",
+      "name": "Performance_schema_prepared_statements_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_program_lost",
+      "name": "Performance_schema_program_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_rwlock_classes_lost",
+      "name": "Performance_schema_rwlock_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_rwlock_instances_lost",
+      "name": "Performance_schema_rwlock_instances_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_session_connect_attrs_longest_seen",
+      "name": "Performance_schema_session_connect_attrs_longest_seen"
+    },
+    {
+      "id": "statvar_Performance_schema_session_connect_attrs_lost",
+      "name": "Performance_schema_session_connect_attrs_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_socket_classes_lost",
+      "name": "Performance_schema_socket_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_socket_instances_lost",
+      "name": "Performance_schema_socket_instances_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_stage_classes_lost",
+      "name": "Performance_schema_stage_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_statement_classes_lost",
+      "name": "Performance_schema_statement_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_table_handles_lost",
+      "name": "Performance_schema_table_handles_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_table_instances_lost",
+      "name": "Performance_schema_table_instances_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_table_lock_stat_lost",
+      "name": "Performance_schema_table_lock_stat_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_thread_classes_lost",
+      "name": "Performance_schema_thread_classes_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_thread_instances_lost",
+      "name": "Performance_schema_thread_instances_lost"
+    },
+    {
+      "id": "statvar_Performance_schema_users_lost",
+      "name": "Performance_schema_users_lost"
+    }
+  ],
+  "name": "performance-schema-status-variables",
+  "url": "https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html"
+}

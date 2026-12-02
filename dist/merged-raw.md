@@ -8390,361 +8390,331 @@
 |name|value|
 |----|-----|
 |Name|`Performance_schema_accounts_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_accounts_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_accounts_lost)|
+|dev.mysql.com|[statvar_Performance_schema_accounts_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_accounts_lost)|
 
 ## Performance_schema_cond_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_cond_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_cond_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_cond_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_cond_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_cond_classes_lost)|
 
 ## Performance_schema_cond_instances_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_cond_instances_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_cond_instances_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_cond_instances_lost)|
+|dev.mysql.com|[statvar_Performance_schema_cond_instances_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_cond_instances_lost)|
 
 ## Performance_schema_digest_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_digest_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_digest_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_digest_lost)|
+|dev.mysql.com|[statvar_Performance_schema_digest_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_digest_lost)|
 
 ## Performance_schema_file_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_file_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_file_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_file_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_file_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_file_classes_lost)|
 
 ## Performance_schema_file_handles_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_file_handles_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_file_handles_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_file_handles_lost)|
+|dev.mysql.com|[statvar_Performance_schema_file_handles_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_file_handles_lost)|
 
 ## Performance_schema_file_instances_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_file_instances_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_file_instances_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_file_instances_lost)|
+|dev.mysql.com|[statvar_Performance_schema_file_instances_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_file_instances_lost)|
 
 ## Performance_schema_hosts_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_hosts_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_hosts_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_hosts_lost)|
+|dev.mysql.com|[statvar_Performance_schema_hosts_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_hosts_lost)|
 
 ## Performance_schema_index_stat_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_index_stat_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_index_stat_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_index_stat_lost)|
+|dev.mysql.com|[statvar_Performance_schema_index_stat_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_index_stat_lost)|
 
 ## Performance_schema_locker_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_locker_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_locker_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_locker_lost)|
+|dev.mysql.com|[statvar_Performance_schema_locker_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_locker_lost)|
 
 ## Performance_schema_memory_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_memory_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_memory_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_memory_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_memory_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_memory_classes_lost)|
 
 ## Performance_schema_metadata_lock_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_metadata_lock_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_metadata_lock_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_metadata_lock_lost)|
+|dev.mysql.com|[statvar_Performance_schema_metadata_lock_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_metadata_lock_lost)|
 
 ## Performance_schema_mutex_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_mutex_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_mutex_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_mutex_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_mutex_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_mutex_classes_lost)|
 
 ## Performance_schema_mutex_instances_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_mutex_instances_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_mutex_instances_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_mutex_instances_lost)|
+|dev.mysql.com|[statvar_Performance_schema_mutex_instances_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_mutex_instances_lost)|
 
 ## Performance_schema_nested_statement_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_nested_statement_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_nested_statement_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_nested_statement_lost)|
+|dev.mysql.com|[statvar_Performance_schema_nested_statement_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_nested_statement_lost)|
 
 ## Performance_schema_prepared_statements_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_prepared_statements_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_prepared_statements_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_prepared_statements_lost)|
+|dev.mysql.com|[statvar_Performance_schema_prepared_statements_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_prepared_statements_lost)|
 
 ## Performance_schema_program_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_program_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_program_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_program_lost)|
+|dev.mysql.com|[statvar_Performance_schema_program_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_program_lost)|
 
 ## Performance_schema_rwlock_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_rwlock_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_rwlock_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_rwlock_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_rwlock_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_rwlock_classes_lost)|
 
 ## Performance_schema_rwlock_instances_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_rwlock_instances_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_rwlock_instances_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_rwlock_instances_lost)|
+|dev.mysql.com|[statvar_Performance_schema_rwlock_instances_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_rwlock_instances_lost)|
 
 ## Performance_schema_session_connect_attrs_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_session_connect_attrs_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_session_connect_attrs_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_session_connect_attrs_lost)|
+|dev.mysql.com|[statvar_Performance_schema_session_connect_attrs_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_session_connect_attrs_lost)|
 
 ## Performance_schema_socket_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_socket_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_socket_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_socket_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_socket_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_socket_classes_lost)|
 
 ## Performance_schema_socket_instances_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_socket_instances_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_socket_instances_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_socket_instances_lost)|
+|dev.mysql.com|[statvar_Performance_schema_socket_instances_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_socket_instances_lost)|
 
 ## Performance_schema_stage_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_stage_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_stage_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_stage_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_stage_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_stage_classes_lost)|
 
 ## Performance_schema_statement_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_statement_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_statement_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_statement_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_statement_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_statement_classes_lost)|
 
 ## Performance_schema_table_handles_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_table_handles_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_table_handles_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_table_handles_lost)|
+|dev.mysql.com|[statvar_Performance_schema_table_handles_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_table_handles_lost)|
 
 ## Performance_schema_table_instances_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_table_instances_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_table_instances_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_table_instances_lost)|
+|dev.mysql.com|[statvar_Performance_schema_table_instances_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_table_instances_lost)|
 
 ## Performance_schema_table_lock_stat_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_table_lock_stat_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_table_lock_stat_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_table_lock_stat_lost)|
+|dev.mysql.com|[statvar_Performance_schema_table_lock_stat_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_table_lock_stat_lost)|
 
 ## Performance_schema_thread_classes_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_thread_classes_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_thread_classes_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_thread_classes_lost)|
+|dev.mysql.com|[statvar_Performance_schema_thread_classes_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_thread_classes_lost)|
 
 ## Performance_schema_thread_instances_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_thread_instances_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_thread_instances_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_thread_instances_lost)|
+|dev.mysql.com|[statvar_Performance_schema_thread_instances_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_thread_instances_lost)|
 
 ## Performance_schema_users_lost
 |name|value|
 |----|-----|
 |Name|`Performance_schema_users_lost`|
-|Type of variable|`integer`|
-|Scope|`global`, `session`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
 |mariadb.com|[performance_schema_users_lost](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-status-variables#performance_schema_users_lost)|
+|dev.mysql.com|[statvar_Performance_schema_users_lost](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_users_lost)|
 
 ## performance_schema
 |name|value|
@@ -38174,6 +38144,16 @@
 |source|anchor name|
 |------|----|
 |dev.mysql.com|[statvar_Ndb_system_name](https://dev.mysql.com/doc/refman/5.7/en/mysql-cluster-options-variables.html#statvar_Ndb_system_name)|
+
+## Performance_schema_session_connect_attrs_longest_seen
+|name|value|
+|----|-----|
+|Name|`Performance_schema_session_connect_attrs_longest_seen`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|dev.mysql.com|[statvar_Performance_schema_session_connect_attrs_longest_seen](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-status-variables.html#statvar_Performance_schema_session_connect_attrs_longest_seen)|
 
 ## performance_schema_error_size
 |name|value|

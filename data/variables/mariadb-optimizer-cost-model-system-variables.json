@@ -1,0 +1,120 @@
+{
+  "data": [
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_disk_read_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_index_block_copy_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_key_compare_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_key_copy_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_key_lookup_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_key_next_find_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_disk_read_ratio",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_row_copy_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_row_lookup_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_row_next_find_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_rowid_compare_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_rowid_copy_cost",
+      "scope": [
+        "global"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_scan_setup_cost",
+      "scope": [
+        "global",
+        "session"
+      ]
+    },
+    {
+      "dynamic": true,
+      "id": "description-of-the-different-cost-variables",
+      "name": "optimizer_where_cost",
+      "scope": [
+        "global",
+        "session"
+      ]
+    }
+  ],
+  "name": "optimizer-cost-model-system-variables",
+  "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+}

@@ -345,8 +345,8 @@
       "cli": "--performance-schema-max-prepared-statement-instances=#",
       "default": "-1",
       "dynamic": false,
-      "id": "performance_schema_max_prepared_statement_instances",
-      "name": "performance_schema_max_prepared_statement_instances",
+      "id": "performance_schema_max_prepared_statements_instances",
+      "name": "performance_schema_max_prepared_statements_instances",
       "range": {
         "from": -1,
         "to": 1048576

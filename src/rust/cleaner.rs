@@ -55,6 +55,8 @@ pub fn clean_type(type_str: String) -> Option<String> {
             return Some("integer".to_string());
         } else if type_str.contains("numeric (64-bit unsigned integer)")
             || type_str.contains("numeric (32-bit unsigned integer)")
+            // e.g. "numeric (double)" as documented for log_slow_always_query_time
+            || type_str.contains("numeric (double)")
         {
             return Some("numeric".to_string());
         } else if type_str.contains("enum") {
@@ -431,6 +433,12 @@ mod tests {
         // wsrep_black_box_size documents "Data Type: Numeric (bytes)"
         let type_str = clean_type("numeric (bytes)".to_string());
         assert_eq!(type_str, Some("byte".to_string()));
+    }
+
+    #[test]
+    fn clean_type_numeric_double() {
+        // log_slow_always_query_time documents "Data Type: numeric (double)"
+        assert_eq!(clean_type("numeric (double)".to_string()), Some("numeric".to_string()));
     }
 
     #[test]

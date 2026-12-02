@@ -90,7 +90,7 @@
       "default": "ON",
       "dynamic": true,
       "id": "wsrep_certify_nonpk",
-      "name": "wsrep_certify_nonPK",
+      "name": "wsrep_certify_nonpk",
       "scope": [
         "global"
       ],
@@ -122,7 +122,7 @@
       "default": "OFF",
       "dynamic": true,
       "id": "wsrep_convert_lock_to_trx",
-      "name": "wsrep_convert_LOCK_to_trx",
+      "name": "wsrep_convert_lock_to_trx",
       "scope": [
         "global"
       ],
@@ -427,7 +427,7 @@
       "default": "TOI",
       "dynamic": true,
       "id": "wsrep_osu_method",
-      "name": "wsrep_OSU_method",
+      "name": "wsrep_osu_method",
       "scope": [
         "global",
         "session"
@@ -543,7 +543,7 @@
       "default": "ON",
       "dynamic": true,
       "id": "wsrep_slave_fk_checks",
-      "name": "wsrep_slave_FK_checks",
+      "name": "wsrep_slave_fk_checks",
       "scope": [
         "global"
       ],
@@ -573,7 +573,7 @@
       "default": "OFF",
       "dynamic": true,
       "id": "wsrep_slave_uk_checks",
-      "name": "wsrep_slave_UK_checks",
+      "name": "wsrep_slave_uk_checks",
       "scope": [
         "global"
       ],

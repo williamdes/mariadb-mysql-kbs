@@ -2252,10 +2252,10 @@
 |------|----|
 |mariadb.com|[wsrep_certification_rules](https://mariadb.com/docs/galera-cluster/reference/galera-cluster-system-variables#wsrep_certification_rules)|
 
-## wsrep_certify_nonPK
+## wsrep_certify_nonpk
 |name|value|
 |----|-----|
-|Name|`wsrep_certify_nonPK`|
+|Name|`wsrep_certify_nonpk`|
 |Command line|`--wsrep-certify-nonPK[={0|1}]`|
 |Type of variable|`boolean`|
 |Scope|`global`|
@@ -2296,10 +2296,10 @@
 |------|----|
 |mariadb.com|[wsrep_cluster_name](https://mariadb.com/docs/galera-cluster/reference/galera-cluster-system-variables#wsrep_cluster_name)|
 
-## wsrep_convert_LOCK_to_trx
+## wsrep_convert_lock_to_trx
 |name|value|
 |----|-----|
-|Name|`wsrep_convert_LOCK_to_trx`|
+|Name|`wsrep_convert_lock_to_trx`|
 |Command line|`--wsrep-convert-LOCK-to-trx[={0|1}]`|
 |Type of variable|`boolean`|
 |Scope|`global`|
@@ -2648,10 +2648,10 @@
 |------|----|
 |mariadb.com|[wsrep_on](https://mariadb.com/docs/galera-cluster/reference/galera-cluster-system-variables#wsrep_on)|
 
-## wsrep_OSU_method
+## wsrep_osu_method
 |name|value|
 |----|-----|
-|Name|`wsrep_OSU_method`|
+|Name|`wsrep_osu_method`|
 |Command line|`--wsrep-OSU-method[=value]`|
 |Type of variable|`enumeration`|
 |Scope|`global`, `session`|
@@ -2785,10 +2785,10 @@
 |------|----|
 |mariadb.com|[wsrep_retry_autocommit](https://mariadb.com/docs/galera-cluster/reference/galera-cluster-system-variables#wsrep_retry_autocommit)|
 
-## wsrep_slave_FK_checks
+## wsrep_slave_fk_checks
 |name|value|
 |----|-----|
-|Name|`wsrep_slave_FK_checks`|
+|Name|`wsrep_slave_fk_checks`|
 |Command line|`--wsrep-slave-FK-checks[={0|1}]`|
 |Type of variable|`boolean`|
 |Scope|`global`|
@@ -2817,10 +2817,10 @@
 |------|----|
 |mariadb.com|[wsrep_slave_threads](https://mariadb.com/docs/galera-cluster/reference/galera-cluster-system-variables#wsrep_slave_threads)|
 
-## wsrep_slave_UK_checks
+## wsrep_slave_uk_checks
 |name|value|
 |----|-----|
-|Name|`wsrep_slave_UK_checks`|
+|Name|`wsrep_slave_uk_checks`|
 |Command line|`--wsrep-slave-UK-checks[={0|1}]`|
 |Type of variable|`boolean`|
 |Scope|`global`|
@@ -3454,6 +3454,22 @@
 |source|anchor name|
 |------|----|
 |mariadb.com|[handlersocket_wrlock_timeout](https://mariadb.com/docs/server/reference/sql-structure/nosql/handlersocket/handlersocket-configuration-options#handlersocket_wrlock_timeout)|
+
+## log_slow_always_query_time
+|name|value|
+|----|-----|
+|Name|`log_slow_always_query_time`|
+|Command line|`--log-slow-always-query-time=num`|
+|Type of variable|`integer`|
+|Scope|`global`, `session`|
+|Default value|`31536000.000000`|
+|Dynamic|`true`|
+|Range|from: `0` to: `31536000`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[log_slow_always_query_time](https://mariadb.com/docs/server/server-management/server-monitoring-logs/slow-query-log/log_slow_always_query_time-system-variable#log_slow_always_query_time)|
 
 ## server_audit_events
 |name|value|
@@ -8168,6 +8184,174 @@
 |------|----|
 |mariadb.com|[optimizer_adjust_secondary_key_costs](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizations/optimizer_adjust_secondary_key_costs#optimizer_adjust_secondary_key_costs)|
 
+## optimizer_disk_read_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_disk_read_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_index_block_copy_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_index_block_copy_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_key_compare_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_key_compare_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_key_copy_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_key_copy_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_key_lookup_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_key_lookup_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_key_next_find_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_key_next_find_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_disk_read_ratio
+|name|value|
+|----|-----|
+|Name|`optimizer_disk_read_ratio`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_row_copy_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_row_copy_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_row_lookup_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_row_lookup_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_row_next_find_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_row_next_find_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_rowid_compare_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_rowid_compare_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_rowid_copy_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_rowid_copy_cost`|
+|Scope|`global`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_scan_setup_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_scan_setup_cost`|
+|Scope|`global`, `session`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
+## optimizer_where_cost
+|name|value|
+|----|-----|
+|Name|`optimizer_where_cost`|
+|Scope|`global`, `session`|
+|Dynamic|`true`|
+
+### Documentation(s)
+|source|anchor name|
+|------|----|
+|mariadb.com|[description-of-the-different-cost-variables](https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0#description-of-the-different-cost-variables)|
+
 ## oqgraph_allow_create_integer_latch
 |name|value|
 |----|-----|
@@ -9144,21 +9328,21 @@
 |mariadb.com|[performance_schema_max_mutex_instances](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-system-variables#performance_schema_max_mutex_instances)|
 |dev.mysql.com|[sysvar_performance_schema_max_mutex_instances](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-system-variables.html#sysvar_performance_schema_max_mutex_instances)|
 
-## performance_schema_max_prepared_statement_instances
+## performance_schema_max_prepared_statements_instances
 |name|value|
 |----|-----|
-|Name|`performance_schema_max_prepared_statement_instances`|
-|Command line|`--performance-schema-max-prepared-statement-instances=#`|
+|Name|`performance_schema_max_prepared_statements_instances`|
 |Type of variable|`integer`|
 |Scope|`global`|
-|Default value|`-1`|
+|Default value|`-1 (signifies autoscaling; do not assign this literal value)`|
 |Dynamic|`false`|
-|Range|from: `-1` to: `1048576`|
+|Range|from: `-1`|
 
 ### Documentation(s)
 |source|anchor name|
 |------|----|
-|mariadb.com|[performance_schema_max_prepared_statement_instances](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-system-variables#performance_schema_max_prepared_statement_instances)|
+|mariadb.com|[performance_schema_max_prepared_statements_instances](https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-system-variables#performance_schema_max_prepared_statements_instances)|
+|dev.mysql.com|[sysvar_performance_schema_max_prepared_statements_instances](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-system-variables.html#sysvar_performance_schema_max_prepared_statements_instances)|
 
 ## performance_schema_max_program_instances
 |name|value|
@@ -38294,22 +38478,6 @@
 |source|anchor name|
 |------|----|
 |dev.mysql.com|[sysvar_performance_schema_max_digest_sample_age](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-system-variables.html#sysvar_performance_schema_max_digest_sample_age)|
-
-## performance_schema_max_prepared_statements_instances
-|name|value|
-|----|-----|
-|Name|`performance_schema_max_prepared_statements_instances`|
-|Command line|`--performance-schema-max-prepared-statements-instances=#`|
-|Type of variable|`integer`|
-|Scope|`global`|
-|Default value|`-1 (signifies autoscaling; do not assign this literal value)`|
-|Dynamic|`false`|
-|Range|from: `-1` to: `4194304`|
-
-### Documentation(s)
-|source|anchor name|
-|------|----|
-|dev.mysql.com|[sysvar_performance_schema_max_prepared_statements_instances](https://dev.mysql.com/doc/refman/8.0/en/performance-schema-system-variables.html#sysvar_performance_schema_max_prepared_statements_instances)|
 
 ## performance_schema_show_processlist
 |name|value|

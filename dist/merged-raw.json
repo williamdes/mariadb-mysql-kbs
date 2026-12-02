@@ -2499,11 +2499,11 @@
                 }
             ]
         },
-        "wsrep_certify_nonPK": {
+        "wsrep_certify_nonpk": {
             "cli": "--wsrep-certify-nonPK[={0|1}]",
             "default": "ON",
             "dynamic": true,
-            "name": "wsrep_certify_nonPK",
+            "name": "wsrep_certify_nonpk",
             "scope": [
                 "global"
             ],
@@ -2546,11 +2546,11 @@
                 }
             ]
         },
-        "wsrep_convert_LOCK_to_trx": {
+        "wsrep_convert_lock_to_trx": {
             "cli": "--wsrep-convert-LOCK-to-trx[={0|1}]",
             "default": "OFF",
             "dynamic": true,
-            "name": "wsrep_convert_LOCK_to_trx",
+            "name": "wsrep_convert_lock_to_trx",
             "scope": [
                 "global"
             ],
@@ -2966,11 +2966,11 @@
                 }
             ]
         },
-        "wsrep_OSU_method": {
+        "wsrep_osu_method": {
             "cli": "--wsrep-OSU-method[=value]",
             "default": "TOI",
             "dynamic": true,
-            "name": "wsrep_OSU_method",
+            "name": "wsrep_osu_method",
             "scope": [
                 "global",
                 "session"
@@ -3127,11 +3127,11 @@
                 }
             ]
         },
-        "wsrep_slave_FK_checks": {
+        "wsrep_slave_fk_checks": {
             "cli": "--wsrep-slave-FK-checks[={0|1}]",
             "default": "ON",
             "dynamic": true,
-            "name": "wsrep_slave_FK_checks",
+            "name": "wsrep_slave_fk_checks",
             "scope": [
                 "global"
             ],
@@ -3167,11 +3167,11 @@
                 }
             ]
         },
-        "wsrep_slave_UK_checks": {
+        "wsrep_slave_uk_checks": {
             "cli": "--wsrep-slave-UK-checks[={0|1}]",
             "default": "OFF",
             "dynamic": true,
-            "name": "wsrep_slave_UK_checks",
+            "name": "wsrep_slave_uk_checks",
             "scope": [
                 "global"
             ],
@@ -3903,6 +3903,27 @@
                 {
                     "anchor": "handlersocket_wrlock_timeout",
                     "url": "https://mariadb.com/docs/server/reference/sql-structure/nosql/handlersocket/handlersocket-configuration-options"
+                }
+            ]
+        },
+        "log_slow_always_query_time": {
+            "cli": "--log-slow-always-query-time=num",
+            "default": "31536000.000000",
+            "dynamic": true,
+            "name": "log_slow_always_query_time",
+            "range": {
+                "from": 0,
+                "to": 31536000
+            },
+            "scope": [
+                "global",
+                "session"
+            ],
+            "type": "integer",
+            "ids": [
+                {
+                    "anchor": "log_slow_always_query_time",
+                    "url": "https://mariadb.com/docs/server/server-management/server-monitoring-logs/slow-query-log/log_slow_always_query_time-system-variable"
                 }
             ]
         },
@@ -9534,6 +9555,190 @@
                 }
             ]
         },
+        "optimizer_disk_read_cost": {
+            "dynamic": true,
+            "name": "optimizer_disk_read_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_index_block_copy_cost": {
+            "dynamic": true,
+            "name": "optimizer_index_block_copy_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_key_compare_cost": {
+            "dynamic": true,
+            "name": "optimizer_key_compare_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_key_copy_cost": {
+            "dynamic": true,
+            "name": "optimizer_key_copy_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_key_lookup_cost": {
+            "dynamic": true,
+            "name": "optimizer_key_lookup_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_key_next_find_cost": {
+            "dynamic": true,
+            "name": "optimizer_key_next_find_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_disk_read_ratio": {
+            "dynamic": true,
+            "name": "optimizer_disk_read_ratio",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_row_copy_cost": {
+            "dynamic": true,
+            "name": "optimizer_row_copy_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_row_lookup_cost": {
+            "dynamic": true,
+            "name": "optimizer_row_lookup_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_row_next_find_cost": {
+            "dynamic": true,
+            "name": "optimizer_row_next_find_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_rowid_compare_cost": {
+            "dynamic": true,
+            "name": "optimizer_rowid_compare_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_rowid_copy_cost": {
+            "dynamic": true,
+            "name": "optimizer_rowid_copy_cost",
+            "scope": [
+                "global"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_scan_setup_cost": {
+            "dynamic": true,
+            "name": "optimizer_scan_setup_cost",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
+        "optimizer_where_cost": {
+            "dynamic": true,
+            "name": "optimizer_where_cost",
+            "scope": [
+                "global",
+                "session"
+            ],
+            "ids": [
+                {
+                    "anchor": "description-of-the-different-cost-variables",
+                    "url": "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0"
+                }
+            ]
+        },
         "oqgraph_allow_create_integer_latch": {
             "default": "0",
             "dynamic": true,
@@ -10711,14 +10916,12 @@
                 }
             ]
         },
-        "performance_schema_max_prepared_statement_instances": {
-            "cli": "--performance-schema-max-prepared-statement-instances=#",
-            "default": "-1",
+        "performance_schema_max_prepared_statements_instances": {
+            "default": "-1 (signifies autoscaling; do not assign this literal value)",
             "dynamic": false,
-            "name": "performance_schema_max_prepared_statement_instances",
+            "name": "performance_schema_max_prepared_statements_instances",
             "range": {
-                "from": -1,
-                "to": 1048576
+                "from": -1
             },
             "scope": [
                 "global"
@@ -10726,8 +10929,12 @@
             "type": "integer",
             "ids": [
                 {
-                    "anchor": "performance_schema_max_prepared_statement_instances",
+                    "anchor": "performance_schema_max_prepared_statements_instances",
                     "url": "https://mariadb.com/docs/server/reference/system-tables/performance-schema/performance-schema-system-variables"
+                },
+                {
+                    "anchor": "sysvar_performance_schema_max_prepared_statements_instances",
+                    "url": "https://dev.mysql.com/doc/refman/8.0/en/performance-schema-system-variables.html"
                 }
             ]
         },
@@ -46979,26 +47186,6 @@
             "ids": [
                 {
                     "anchor": "sysvar_performance_schema_max_digest_sample_age",
-                    "url": "https://dev.mysql.com/doc/refman/8.0/en/performance-schema-system-variables.html"
-                }
-            ]
-        },
-        "performance_schema_max_prepared_statements_instances": {
-            "cli": "--performance-schema-max-prepared-statements-instances=#",
-            "default": "-1 (signifies autoscaling; do not assign this literal value)",
-            "dynamic": false,
-            "name": "performance_schema_max_prepared_statements_instances",
-            "range": {
-                "from": -1,
-                "to": 4194304
-            },
-            "scope": [
-                "global"
-            ],
-            "type": "integer",
-            "ids": [
-                {
-                    "anchor": "sysvar_performance_schema_max_prepared_statements_instances",
                     "url": "https://dev.mysql.com/doc/refman/8.0/en/performance-schema-system-variables.html"
                 }
             ]

@@ -1,7 +1,7 @@
 use select::{
     document::Document,
     node::Node,
-    predicate::{Class, Name, Predicate},
+    predicate::{Attr, Class, Name, Predicate},
 };
 
 use crate::{
@@ -249,6 +249,14 @@ const PAGES: &[Page] = &[
     Page {
         url: "ha-and-performance/optimization-and-tuning/query-optimizations/optimizer_adjust_secondary_key_costs",
         name: "optimizer-adjust-secondary-key-costs",
+    },
+    Page {
+        url: "server-management/server-monitoring-logs/slow-query-log/log_slow_always_query_time-system-variable",
+        name: "log-slow-always-query-time",
+    },
+    Page {
+        url: "ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0",
+        name: "optimizer-cost-model-system-variables",
     },
 ];
 
@@ -753,8 +761,11 @@ fn process_block(header_node: Node) -> KbParsedEntry {
 
 pub fn extract_mariadb_from_text(qr: QueryResponse) -> Vec<KbParsedEntry> {
     let document = Document::from(qr.body.as_str());
+    // Status variables keep the capitalisation `SHOW GLOBAL STATUS` reports
+    // (e.g. Ssl_accept_renegotiates); system variables do not.
+    let is_status_page = qr.url.contains("status-variables");
 
-    document
+    let mut entries: Vec<KbParsedEntry> = document
         .find(Class("anchored_heading").or(Class("heading")))
         .filter(|elem| elem.is(Name("h3")) || elem.is(Name("h4")))
         .filter(|elem| elem.attr("id").is_some())
@@ -762,6 +773,23 @@ pub fn extract_mariadb_from_text(qr: QueryResponse) -> Vec<KbParsedEntry> {
         .filter(|elem| elem.text().trim() != "SELECT" && elem.attr("id").unwrap() != "select")
         .filter(|elem| elem.text().trim() != "system-variables" && elem.attr("id").unwrap() != "system-variables")
         .map(|header_node| process_block(header_node))
+        // MariaDB system-variable names are case-insensitive and a running server
+        // exposes them fully lowercased, but the docs stylise some headings
+        // (wsrep_certify_nonPK, wsrep_OSU_method, …). `name` is the canonical key
+        // (matched case-sensitively by Search::getVariable and
+        // check-server-variables), so reuse the already-lowercase anchor id when
+        // only the casing differs.
+        .map(|mut entry| {
+            if !is_status_page {
+                if let (Some(name), Some(id)) = (entry.name.as_mut(), entry.id.as_ref()) {
+                    let has_inner_upper = name.char_indices().any(|(i, c)| i > 0 && c.is_uppercase());
+                    if has_inner_upper && name.to_lowercase() == id.as_str() {
+                        *name = id.clone();
+                    }
+                }
+            }
+            entry
+        })
         .filter(|entry| {
             entry.r#type.is_some()
                 || entry.default.is_some()
@@ -769,7 +797,139 @@ pub fn extract_mariadb_from_text(qr: QueryResponse) -> Vec<KbParsedEntry> {
                 || entry.has_description
                 || entry.is_removed
         })
-        .collect()
+        .collect();
+
+    // Dedicated GitBook "one variable per page" reference pages (e.g.
+    // log_slow_always_query_time) have an <h1> + property <ul> but no
+    // <h3>/<h4 id="..."> anchor, so the loop above yields nothing.
+    if entries.is_empty() {
+        entries.extend(extract_dedicated_variable_page(&document, &qr.url));
+    }
+
+    // Tables styled as GitBook ARIA grids (e.g. the 11.0 optimizer cost model)
+    // are not anchored headings, so the loop above never sees them.
+    entries.extend(extract_aria_variable_table(&document));
+
+    entries
+}
+
+/// Fallback for GitBook "one variable per page" reference pages whose variable
+/// has no heading anchor (e.g. log_slow_always_query_time): an `<h1>` plus a
+/// property `<ul>`. The name comes from the URL slug; the property list is run
+/// through the existing `process_ul` so `type` is set from the `Data Type:` row.
+fn extract_dedicated_variable_page(document: &Document, url: &str) -> Vec<KbParsedEntry> {
+    let slug = url.trim_end_matches('/').rsplit('/').next().unwrap_or_default();
+    let Some(name) = slug
+        .strip_suffix("-system-variable")
+        .or_else(|| slug.strip_suffix("-status-variable"))
+    else {
+        return Vec::new();
+    };
+    if name.is_empty() {
+        return Vec::new();
+    }
+
+    // Require a real property list: the first <ul> containing a `Data Type:`
+    // (or `Command line:`) row. Site navigation <ul>s never match.
+    let Some(ul) = document.find(Name("ul")).find(|ul| {
+        ul.find(Name("li")).any(|li| {
+            let text = li.text();
+            let text = text.trim();
+            text.starts_with("Data Type:") || text.starts_with("Command line:")
+        })
+    }) else {
+        return Vec::new();
+    };
+
+    let entry = process_ul(
+        KbParsedEntry {
+            is_removed: false,
+            has_description: false,
+            cli: None,
+            default: None,
+            dynamic: None,
+            id: Some(name.to_string()),
+            name: Some(name.to_string()),
+            scope: None,
+            r#type: None,
+            valid_values: None,
+            range: None,
+        },
+        ul,
+    );
+
+    if entry.r#type.is_some()
+        || entry.default.is_some()
+        || entry.dynamic.is_some()
+        || entry.has_description
+        || entry.is_removed
+    {
+        vec![entry]
+    } else {
+        Vec::new()
+    }
+}
+
+/// Some GitBook pages document a whole family of variables in one ARIA "grid
+/// table" (`div[role=table]`/`[role=row]`/`[role=cell]`, not a real `<table>`)
+/// instead of one anchored `<h4>` + "Properties" `<ul>` per variable. The
+/// MariaDB 11.0 optimizer cost-model page is such a page: its columns are
+/// `Variable | Type | Description`, where "Type" is the *scope* (`Engine` =
+/// GLOBAL, `Session` = GLOBAL + SESSION), not the SQL data type.
+fn extract_aria_variable_table(document: &Document) -> Vec<KbParsedEntry> {
+    let mut entries = Vec::new();
+
+    for table in document.find(Attr("role", "table")) {
+        let headers: Vec<String> = table
+            .find(Attr("role", "columnheader"))
+            .map(|n| n.text().trim().to_lowercase())
+            .collect();
+        if headers.len() != 3 || headers[0] != "variable" || headers[1] != "type" || headers[2] != "description" {
+            continue;
+        }
+
+        for row in table.find(Attr("role", "row")) {
+            // Header rows consist of `columnheader` children; data rows are
+            // exactly three `cell` children.
+            let cells: Vec<Node> = row.children().filter(|n| n.is(Attr("role", "cell"))).collect();
+            if cells.len() != 3 {
+                continue;
+            }
+
+            let name = cells[0].text().trim().to_lowercase();
+            if !name.starts_with("optimizer_") {
+                continue;
+            }
+            let kind = cells[1].text().trim().to_lowercase();
+            let description = cells[2].text().trim().to_string();
+            if description.is_empty() {
+                continue;
+            }
+
+            entries.push(KbParsedEntry {
+                has_description: true,
+                is_removed: false,
+                cli: None,
+                default: None,
+                // The page states every cost can be changed dynamically.
+                dynamic: Some(true),
+                // Table rows have no id of their own; anchor them at the
+                // table's section heading so the generated #fragment resolves.
+                id: Some("description-of-the-different-cost-variables".to_string()),
+                name: Some(name),
+                scope: Some(if kind == "session" {
+                    vec!["global".to_string(), "session".to_string()]
+                } else {
+                    vec!["global".to_string()]
+                }),
+                r#type: None,
+                valid_values: None,
+                range: None,
+            });
+        }
+    }
+
+    entries
 }
 
 #[cfg(test)]
@@ -786,6 +946,86 @@ mod tests {
         let test_dir = env::current_dir().unwrap();
         fs::read_to_string(test_dir.to_str().unwrap().to_owned() + "/src/rust/data/" + file_name)
             .expect("Should have been able to read the test data file")
+    }
+
+    #[test]
+    fn extract_dedicated_page_without_heading() {
+        // log_slow_always_query_time has an <h1> + property <ul> but no
+        // heading anchor; the name must come from the URL slug.
+        let html = r#"<div class="contents"><ul class="gb-block-list">
+          <li><p>Description: Forces queries to be logged.</p></li>
+          <li><p>Command line: <code>--log-slow-always-query-time=num</code></p></li>
+          <li><p>Scope: Global, Session</p></li>
+          <li><p>Dynamic: Yes</p></li>
+          <li><p>Data Type: <code>numeric (double)</code></p></li>
+          <li><p>Default Value: <code>31536000.000000</code></p></li>
+          <li><p>Range: <code>0</code> to <code>31536000</code></p></li>
+          <li><p>Introduced: MariaDB 11.7</p></li>
+        </ul></div>"#;
+        let entries = extract_mariadb_from_text(QueryResponse {
+            body: html.to_string(),
+            url: "https://mariadb.com/docs/server/server-management/server-monitoring-logs/slow-query-log/log_slow_always_query_time-system-variable".to_string(),
+        });
+        assert_eq!(entries.len(), 1);
+        assert_eq!(entries[0].name.as_deref(), Some("log_slow_always_query_time"));
+        assert_eq!(entries[0].id.as_deref(), Some("log_slow_always_query_time"));
+        assert_eq!(entries[0].r#type.as_deref(), Some("integer"));
+        assert_eq!(entries[0].cli.as_deref(), Some("--log-slow-always-query-time=num"));
+        assert_eq!(entries[0].default.as_deref(), Some("31536000.000000"));
+    }
+
+    #[test]
+    fn extract_optimizer_cost_model_grid_table() {
+        let html = r#"<h2 id="description-of-the-different-cost-variables">Cost vars</h2>
+        <div role="table">
+          <div role="rowgroup"><div role="row">
+            <div role="columnheader">Variable</div>
+            <div role="columnheader">Type</div>
+            <div role="columnheader">Description</div>
+          </div></div>
+          <div role="rowgroup">
+            <div role="row">
+              <div role="cell"><p>OPTIMIZER_DISK_READ_COST</p></div>
+              <div role="cell"><p>Engine</p></div>
+              <div role="cell"><p>Time in microseconds to read a 4K block.</p></div>
+            </div>
+            <div role="row">
+              <div role="cell"><p>optimizer_where_cost</p></div>
+              <div role="cell"><p>Session</p></div>
+              <div role="cell"><p>Cost of evaluating a WHERE clause.</p></div>
+            </div>
+          </div>
+        </div>"#;
+        let entries = extract_mariadb_from_text(QueryResponse {
+            body: html.to_string(),
+            url: "https://mariadb.com/docs/server/ha-and-performance/optimization-and-tuning/query-optimizer/the-optimizer-cost-model-from-mariadb-11-0".to_string(),
+        });
+        assert_eq!(entries.len(), 2);
+        let disk = entries
+            .iter()
+            .find(|e| e.name.as_deref() == Some("optimizer_disk_read_cost"))
+            .unwrap();
+        assert_eq!(disk.scope, Some(vec!["global".to_string()]));
+        assert_eq!(disk.dynamic, Some(true));
+        let r#where = entries
+            .iter()
+            .find(|e| e.name.as_deref() == Some("optimizer_where_cost"))
+            .unwrap();
+        assert_eq!(r#where.scope, Some(vec!["global".to_string(), "session".to_string()]));
+    }
+
+    #[test]
+    fn system_variable_name_casing_is_canonicalised() {
+        // The docs stylise wsrep_OSU_method but the server/key is lowercase.
+        let html = r#"<h4 id="wsrep_osu_method" class="heading">
+          <code>wsrep_OSU_method</code></h4>
+        <ul><li><p>Data Type: enum</p></li><li><p>Default Value: TOI</p></li></ul>"#;
+        let entries = extract_mariadb_from_text(QueryResponse {
+            body: html.to_string(),
+            url: "https://mariadb.com/docs/galera-cluster/reference/galera-cluster-system-variables".to_string(),
+        });
+        assert_eq!(entries.len(), 1);
+        assert_eq!(entries[0].name.as_deref(), Some("wsrep_osu_method"));
     }
 
     #[test]

@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "cli": "--log-slow-always-query-time=num",
+      "default": "31536000.000000",
+      "dynamic": true,
+      "id": "log_slow_always_query_time",
+      "name": "log_slow_always_query_time",
+      "range": {
+        "from": 0,
+        "to": 31536000
+      },
+      "scope": [
+        "global",
+        "session"
+      ],
+      "type": "integer"
+    }
+  ],
+  "name": "log-slow-always-query-time",
+  "url": "https://mariadb.com/docs/server/server-management/server-monitoring-logs/slow-query-log/log_slow_always_query_time-system-variable"
+}

@@ -337,9 +337,9 @@
       "scope": [
         "global"
       ],
-      "type": "enumeration",
       "validValues": [
         "APPLIER_SKIP_FK_CHECKS_IN_IST",
+        "BF_ABORT_MARIABACKUP",
         "BINLOG_ROW_FORMAT_ONLY",
         "DISALLOW_LOCAL_GTID",
         "REQUIRED_PRIMARY_KEY",
@@ -639,10 +639,9 @@
       "type": "string",
       "validValues": [
         "rsync",
+        "rsync_wan",
         "mysqldump",
-        "xtrabackup",
-        "xtrabackup-v2",
-        "mariadb-backup"
+        "mariabackup"
       ]
     },
     {

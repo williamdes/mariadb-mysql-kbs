@@ -344,18 +344,6 @@ $data = array (
         ),
       ),
     ),
-    'aria_recover' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'aria_recover',
-          'u' => 1,
-          't' => 2,
-        ),
-      ),
-    ),
     'aria_recover_options' => 
     array (
       'd' => true,
@@ -1202,6 +1190,45 @@ $data = array (
         array (
           'a' => 'disks',
           'u' => 9,
+          't' => 2,
+        ),
+      ),
+    ),
+    'feedback_debug_first_interval' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'feedback_debug_first_interval',
+          'u' => 10,
+          't' => 2,
+        ),
+      ),
+    ),
+    'feedback_debug_interval' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'feedback_debug_interval',
+          'u' => 10,
+          't' => 2,
+        ),
+      ),
+    ),
+    'feedback_debug_startup_interval' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'feedback_debug_startup_interval',
+          'u' => 10,
           't' => 2,
         ),
       ),
@@ -2550,7 +2577,6 @@ $data = array (
     'wsrep_mode' => 
     array (
       'd' => true,
-      't' => 5,
       'a' => 
       array (
         0 => 
@@ -4383,18 +4409,6 @@ $data = array (
         ),
       ),
     ),
-    'myisam_max_extra_sort_file_size' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'myisam_max_extra_sort_file_size',
-          'u' => 26,
-          't' => 2,
-        ),
-      ),
-    ),
     'myisam_max_sort_file_size' => 
     array (
       'd' => true,
@@ -5108,32 +5122,6 @@ $data = array (
         ),
       ),
     ),
-    'Rocksdb_l0_num_files_stall_micros' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_l0_num_files_stall_micros',
-          'u' => 30,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Rocksdb_l0_slowdown_micros' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_l0_slowdown_micros',
-          'u' => 30,
-          't' => 2,
-        ),
-      ),
-    ),
     'Rocksdb_manual_compactions_processed' => 
     array (
       't' => 3,
@@ -5155,19 +5143,6 @@ $data = array (
         0 => 
         array (
           'a' => 'rocksdb_manual_compactions_running',
-          'u' => 30,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Rocksdb_memtable_compaction_micros' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_memtable_compaction_micros',
           'u' => 30,
           't' => 2,
         ),
@@ -6115,34 +6090,6 @@ $data = array (
         ),
       ),
     ),
-    'rocksdb_background_sync' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_background_sync',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
-    'rocksdb_base_background_compactions' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_base_background_compactions',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
     'rocksdb_blind_delete_primary_key' => 
     array (
       'd' => true,
@@ -6474,20 +6421,6 @@ $data = array (
         0 => 
         array (
           'a' => 'rocksdb_compaction_sequential_deletes_window',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
-    'rocksdb_concurrent_prepare' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_concurrent_prepare',
           'u' => 31,
           't' => 2,
         ),
@@ -6871,20 +6804,6 @@ $data = array (
         ),
       ),
     ),
-    'rocksdb_flush_memtable_on_analyze' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_flush_memtable_on_analyze',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
     'rocksdb_force_compute_memtable_stats' => 
     array (
       'd' => true,
@@ -6978,6 +6897,20 @@ $data = array (
         0 => 
         array (
           'a' => 'rocksdb_hash_index_allow_collision',
+          'u' => 31,
+          't' => 2,
+        ),
+      ),
+    ),
+    'rocksdb_ignore_datadic_errors' => 
+    array (
+      'd' => false,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'rocksdb_ignore_datadic_errors',
           'u' => 31,
           't' => 2,
         ),
@@ -7188,34 +7121,6 @@ $data = array (
         0 => 
         array (
           'a' => 'rocksdb_master_skip_tx_api',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
-    'rocksdb_max_background_compactions' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_max_background_compactions',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
-    'rocksdb_max_background_flushes' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_max_background_flushes',
           'u' => 31,
           't' => 2,
         ),
@@ -7538,20 +7443,6 @@ $data = array (
         0 => 
         array (
           'a' => 'rocksdb_rate_limiter_bytes_per_sec',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
-    'rocksdb_read_free_rpl_tables' => 
-    array (
-      'd' => true,
-      't' => 1,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_read_free_rpl_tables',
           'u' => 31,
           't' => 2,
         ),
@@ -7958,20 +7849,6 @@ $data = array (
         0 => 
         array (
           'a' => 'rocksdb_use_direct_reads',
-          'u' => 31,
-          't' => 2,
-        ),
-      ),
-    ),
-    'rocksdb_use_direct_writes' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rocksdb_use_direct_writes',
           'u' => 31,
           't' => 2,
         ),
@@ -10616,7 +10493,7 @@ $data = array (
     'binlog_storage_engine' => 
     array (
       'd' => false,
-      't' => 5,
+      't' => 1,
       'a' => 
       array (
         0 => 
@@ -10729,7 +10606,7 @@ $data = array (
     ),
     'innodb_binlog_state_interval' => 
     array (
-      'd' => true,
+      'd' => false,
       't' => 3,
       'a' => 
       array (
@@ -12285,37 +12162,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_show_master_status' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_master_status',
-          'u' => 46,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_show_new_master' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_new_master',
-          'u' => 46,
-          't' => 2,
-        ),
-      ),
-    ),
     'Com_show_slave_hosts' => 
     array (
       'a' => 
@@ -12341,42 +12187,6 @@ $data = array (
         0 => 
         array (
           'a' => 'com_show_slave_status',
-          'u' => 46,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_slave_start' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_slave_start',
-          'u' => 46,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_slave_stop' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_slave_stop',
           'u' => 46,
           't' => 2,
         ),
@@ -14149,30 +13959,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_backup_table' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_backup_table',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
     'Com_begin' => 
     array (
       'a' => 
@@ -15589,78 +15375,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_load_master_data' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_load_master_data',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_load_master_table' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_load_master_table',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_multi' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_multi',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
     'Com_lock_tables' => 
     array (
       'a' => 
@@ -15997,30 +15711,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_restore_table' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_restore_table',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
     'Com_revoke' => 
     array (
       'a' => 
@@ -16069,27 +15759,16 @@ $data = array (
         ),
       ),
     ),
-    'Com_revoke_grant' => 
+    'Com_revoke_role' => 
     array (
+      't' => 3,
       'a' => 
       array (
         0 => 
         array (
-          'a' => 'com_revoke_grant',
+          'a' => 'com_revoke_role',
           'u' => 52,
           't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
         ),
       ),
     ),
@@ -16333,30 +16012,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_show_client_statistics' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_client_statistics',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
     'Com_show_collations' => 
     array (
       'a' => 
@@ -16364,30 +16019,6 @@ $data = array (
         0 => 
         array (
           'a' => 'com_show_collations',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_show_column_types' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_column_types',
           'u' => 52,
           't' => 2,
         ),
@@ -16933,30 +16564,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_show_index_statistics' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_index_statistics',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
     'Com_show_open_tables' => 
     array (
       'a' => 
@@ -17245,30 +16852,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_show_table_statistics' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_table_statistics',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
     'Com_show_table_status' => 
     array (
       'a' => 
@@ -17341,13 +16924,13 @@ $data = array (
         ),
       ),
     ),
-    'Com_show_user_statistics' => 
+    'Com_show_variables' => 
     array (
       'a' => 
       array (
         0 => 
         array (
-          'a' => 'com_show_user_statistics',
+          'a' => 'com_show_variables',
           'u' => 52,
           't' => 2,
         ),
@@ -17355,36 +16938,6 @@ $data = array (
         array (
           'a' => 'statvar_Com_xxx',
           'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Com_show_variable' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_variable',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 48,
           't' => 1,
         ),
       ),
@@ -18465,6 +18018,19 @@ $data = array (
         ),
       ),
     ),
+    'Feature_vector_index' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'feature_vector_index',
+          'u' => 52,
+          't' => 2,
+        ),
+      ),
+    ),
     'Feature_window_functions' => 
     array (
       't' => 3,
@@ -18488,30 +18054,6 @@ $data = array (
           'a' => 'feature_xml',
           'u' => 52,
           't' => 2,
-        ),
-      ),
-    ),
-    'Flush_commands' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'flush_commands',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Flush_commands',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Flush_commands',
-          'u' => 48,
-          't' => 1,
         ),
       ),
     ),
@@ -20584,50 +20126,6 @@ $data = array (
         ),
       ),
     ),
-    'Com_revoke_role' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_revoke_role',
-          'u' => 52,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Com_show_variables' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'com_show_variables',
-          'u' => 52,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Com_xxx',
-          'u' => 47,
-          't' => 1,
-        ),
-      ),
-    ),
-    'Feature_vector_index' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'feature_vector_index',
-          'u' => 52,
-          't' => 2,
-        ),
-      ),
-    ),
     'allow_suspicious_udfs' => 
     array (
       't' => 2,
@@ -21409,6 +20907,34 @@ $data = array (
         ),
       ),
     ),
+    'debug_binlog_fsync_sleep' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'debug_binlog_fsync_sleep',
+          'u' => 54,
+          't' => 2,
+        ),
+      ),
+    ),
+    'debug_mutex_deadlock_detector' => 
+    array (
+      'd' => false,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'debug_mutex_deadlock_detector',
+          'u' => 54,
+          't' => 2,
+        ),
+      ),
+    ),
     'debug_no_thread_alarm' => 
     array (
       'd' => false,
@@ -21512,19 +21038,6 @@ $data = array (
           'a' => 'sysvar_default_storage_engine',
           'u' => 28,
           't' => 1,
-        ),
-      ),
-    ),
-    'default_table_type' => 
-    array (
-      'd' => true,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'default_table_type',
-          'u' => 54,
-          't' => 2,
         ),
       ),
     ),
@@ -21736,6 +21249,20 @@ $data = array (
         ),
       ),
     ),
+    'drop_before_create_or_replace' => 
+    array (
+      'd' => true,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'drop_before_create_or_replace',
+          'u' => 54,
+          't' => 2,
+        ),
+      ),
+    ),
     'encrypt_tmp_disk_tables' => 
     array (
       'd' => true,
@@ -21764,20 +21291,6 @@ $data = array (
         ),
       ),
     ),
-    'encryption_algorithm' => 
-    array (
-      'd' => false,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'encryption_algorithm',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'enforce_storage_engine' => 
     array (
       'd' => true,
@@ -21787,20 +21300,6 @@ $data = array (
         0 => 
         array (
           'a' => 'enforce_storage_engine',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
-    'engine_condition_pushdown' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'engine_condition_pushdown',
           'u' => 54,
           't' => 2,
         ),
@@ -22282,19 +21781,6 @@ $data = array (
         ),
       ),
     ),
-    'have_csv' => 
-    array (
-      'd' => false,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'have_csv',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'have_dynamic_loading' => 
     array (
       'a' => 
@@ -22340,32 +21826,6 @@ $data = array (
           'a' => 'sysvar_have_geometry',
           'u' => 28,
           't' => 1,
-        ),
-      ),
-    ),
-    'have_ndbcluster' => 
-    array (
-      'd' => false,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'have_ndbcluster',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
-    'have_partitioning' => 
-    array (
-      'd' => false,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'have_partitioning',
-          'u' => 54,
-          't' => 2,
         ),
       ),
     ),
@@ -23149,20 +22609,6 @@ $data = array (
         ),
       ),
     ),
-    'log' => 
-    array (
-      'd' => true,
-      't' => 1,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'log',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'log_disabled_statements' => 
     array (
       'd' => false,
@@ -23352,20 +22798,6 @@ $data = array (
         0 => 
         array (
           'a' => 'log_slow_min_examined_row_limit',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
-    'log_slow_queries' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'log_slow_queries',
           'u' => 54,
           't' => 2,
         ),
@@ -23862,20 +23294,6 @@ $data = array (
         ),
       ),
     ),
-    'max_long_data_size' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'max_long_data_size',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'max_open_cursors' => 
     array (
       'd' => true,
@@ -24237,26 +23655,6 @@ $data = array (
           'a' => 'mrr_buffer_size',
           'u' => 54,
           't' => 2,
-        ),
-      ),
-    ),
-    'multi_range_count' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'multi_range_count',
-          'u' => 54,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_multi_range_count',
-          'u' => 28,
-          't' => 1,
         ),
       ),
     ),
@@ -24766,6 +24164,20 @@ $data = array (
         0 => 
         array (
           'a' => 'optimizer_use_condition_selectivity',
+          'u' => 54,
+          't' => 2,
+        ),
+      ),
+    ),
+    'path' => 
+    array (
+      'd' => true,
+      't' => 1,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'path',
           'u' => 54,
           't' => 2,
         ),
@@ -25455,32 +24867,6 @@ $data = array (
         ),
       ),
     ),
-    'rpl_recovery_rank' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'rpl_recovery_rank',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
-    'safe_show_database' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'safe_show_database',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'secure_auth' => 
     array (
       'd' => true,
@@ -26042,20 +25428,6 @@ $data = array (
         ),
       ),
     ),
-    'sql_big_tables' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'sql_big_tables',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'sql_buffer_result' => 
     array (
       'd' => true,
@@ -26119,44 +25491,6 @@ $data = array (
           'a' => 'sysvar_sql_log_off',
           'u' => 28,
           't' => 1,
-        ),
-      ),
-    ),
-    'sql_log_update' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'sql_log_update',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
-    'sql_low_priority_updates' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'sql_low_priority_updates',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
-    'sql_max_join_size' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'sql_max_join_size',
-          'u' => 54,
-          't' => 2,
         ),
       ),
     ),
@@ -26460,20 +25794,6 @@ $data = array (
         ),
       ),
     ),
-    'table_lock_wait_timeout' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'table_lock_wait_timeout',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'table_open_cache' => 
     array (
       'd' => true,
@@ -26620,20 +25940,6 @@ $data = array (
         ),
       ),
     ),
-    'thread_concurrency' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'thread_concurrency',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'thread_stack' => 
     array (
       'd' => false,
@@ -26704,20 +26010,6 @@ $data = array (
         ),
       ),
     ),
-    'timed_mutexes' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'timed_mutexes',
-          'u' => 54,
-          't' => 2,
-        ),
-      ),
-    ),
     'timestamp' => 
     array (
       'd' => true,
@@ -26760,6 +26052,8 @@ $data = array (
     ),
     'tmp_memory_table_size' => 
     array (
+      'd' => true,
+      't' => 3,
       'a' => 
       array (
         0 => 
@@ -28862,20 +28156,6 @@ $data = array (
         0 => 
         array (
           'a' => 'spider_sync_sql_mode',
-          'u' => 59,
-          't' => 2,
-        ),
-      ),
-    ),
-    'spider_sync_time_zone' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'spider_sync_time_zone',
           'u' => 59,
           't' => 2,
         ),
@@ -33576,20 +32856,6 @@ $data = array (
         ),
       ),
     ),
-    'system_versioning_innodb_algorithm_simple' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'system_versioning_innodb_algorithm_simple',
-          'u' => 69,
-          't' => 2,
-        ),
-      ),
-    ),
     'system_versioning_insert_history' => 
     array (
       'd' => true,
@@ -33600,19 +32866,6 @@ $data = array (
         array (
           'a' => 'system_versioning_insert_history',
           'u' => 69,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_adaptive_hash_cells' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_adaptive_hash_cells',
-          'u' => 70,
           't' => 2,
         ),
       ),
@@ -33630,19 +32883,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_adaptive_hash_heap_buffers' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_adaptive_hash_heap_buffers',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_adaptive_hash_non_hash_searches' => 
     array (
       't' => 3,
@@ -33651,6 +32891,32 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_adaptive_hash_non_hash_searches',
+          'u' => 70,
+          't' => 2,
+        ),
+      ),
+    ),
+    'Innodb_adaptive_hash_pages_added' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'innodb_adaptive_hash_pages_added',
+          'u' => 70,
+          't' => 2,
+        ),
+      ),
+    ),
+    'Innodb_adaptive_hash_rows_added' => 
+    array (
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'innodb_adaptive_hash_rows_added',
           'u' => 70,
           't' => 2,
         ),
@@ -34353,19 +33619,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_buffered_aio_submitted' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_buffered_aio_submitted',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_bulk_operations' => 
     array (
       't' => 3,
@@ -34400,32 +33653,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_checkpoint_max_age',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_checkpoint_target_age' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_checkpoint_target_age',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_current_row_locks' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_current_row_locks',
           'u' => 70,
           't' => 2,
         ),
@@ -34723,14 +33950,14 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_dict_tables' => 
+    'Innodb_encryption_key_rotation_list_length' => 
     array (
       't' => 3,
       'a' => 
       array (
         0 => 
         array (
-          'a' => 'innodb_dict_tables',
+          'a' => 'innodb_encryption_key_rotation_list_length',
           'u' => 70,
           't' => 2,
         ),
@@ -34889,30 +34116,6 @@ $data = array (
           'a' => 'innodb_encryption_rotation_pages_read_from_disk',
           'u' => 70,
           't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_have_atomic_builtins' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_have_atomic_builtins',
-          'u' => 70,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'statvar_Innodb_have_atomic_builtins',
-          'u' => 47,
-          't' => 1,
-        ),
-        2 => 
-        array (
-          'a' => 'statvar_Innodb_have_atomic_builtins',
-          'u' => 48,
-          't' => 1,
         ),
       ),
     ),
@@ -35274,32 +34477,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_master_thread_1_second_loops' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_master_thread_1_second_loops',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_master_thread_10_second_loops' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_master_thread_10_second_loops',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_master_thread_active_loops' => 
     array (
       't' => 3,
@@ -35313,19 +34490,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_master_thread_background_loops' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_master_thread_background_loops',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_master_thread_idle_loops' => 
     array (
       't' => 3,
@@ -35334,32 +34498,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_master_thread_idle_loops',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_master_thread_main_flush_loops' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_master_thread_main_flush_loops',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_master_thread_sleeps' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_master_thread_sleeps',
           'u' => 70,
           't' => 2,
         ),
@@ -35399,58 +34537,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_mem_dictionary',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_mem_total' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_mem_total',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_mutex_os_waits' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_mutex_os_waits',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_mutex_spin_rounds' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_mutex_spin_rounds',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_mutex_spin_waits' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_mutex_spin_waits',
           'u' => 70,
           't' => 2,
         ),
@@ -35519,19 +34605,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_num_page_compressed_trim_op_saved' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_num_page_compressed_trim_op_saved',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_num_pages_decrypted' => 
     array (
       't' => 3,
@@ -35592,32 +34665,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_num_pages_page_decompressed',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_num_pages_page_encryption_error' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_num_pages_page_encryption_error',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_oldest_view_low_limit_trx_id' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_oldest_view_low_limit_trx_id',
           'u' => 70,
           't' => 2,
         ),
@@ -35770,97 +34817,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_page_compression_trim_sect512' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_compression_trim_sect512',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_page_compression_trim_sect1024' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_compression_trim_sect1024',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_page_compression_trim_sect2048' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_compression_trim_sect2048',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_page_compression_trim_sect4096' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_compression_trim_sect4096',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_page_compression_trim_sect8192' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_compression_trim_sect8192',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_page_compression_trim_sect16384' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_compression_trim_sect16384',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_page_compression_trim_sect32768' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_compression_trim_sect32768',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_page_size' => 
     array (
       'a' => 
@@ -35933,19 +34889,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_pages0_read' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_pages0_read',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_pages_written' => 
     array (
       'a' => 
@@ -35970,45 +34913,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_purge_trx_id' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_purge_trx_id',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_purge_undo_no' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_purge_undo_no',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_read_views_memory' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_read_views_memory',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_row_lock_current_waits' => 
     array (
       'a' => 
@@ -36030,19 +34934,6 @@ $data = array (
           'a' => 'statvar_Innodb_row_lock_current_waits',
           'u' => 48,
           't' => 1,
-        ),
-      ),
-    ),
-    'Innodb_row_lock_numbers' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_row_lock_numbers',
-          'u' => 70,
-          't' => 2,
         ),
       ),
     ),
@@ -36238,136 +35129,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_s_lock_os_waits' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_s_lock_os_waits',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_s_lock_spin_rounds' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_s_lock_spin_rounds',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_s_lock_spin_waits' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_s_lock_spin_waits',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_scrub_background_page_reorganizations' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_background_page_reorganizations',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_scrub_background_page_split_failures_missing_index' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_background_page_split_failures_missing_index',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_scrub_background_page_split_failures_out_of_filespace' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_background_page_split_failures_out_of_filespace',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_scrub_background_page_split_failures_underflow' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_background_page_split_failures_underflow',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_scrub_background_page_split_failures_unknown' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_background_page_split_failures_unknown',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_scrub_background_page_splits' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_background_page_splits',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_scrub_log' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_log',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
     'Innodb_secondary_index_triggered_cluster_reads' => 
     array (
       't' => 3,
@@ -36503,58 +35264,6 @@ $data = array (
         ),
       ),
     ),
-    'Innodb_x_lock_os_waits' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_x_lock_os_waits',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_x_lock_spin_rounds' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_x_lock_spin_rounds',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'Innodb_x_lock_spin_waits' => 
-    array (
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_x_lock_spin_waits',
-          'u' => 70,
-          't' => 2,
-        ),
-      ),
-    ),
-    'have_innodb' => 
-    array (
-      'd' => false,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'have_innodb',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'ignore_builtin_innodb' => 
     array (
       'd' => false,
@@ -36564,20 +35273,6 @@ $data = array (
         0 => 
         array (
           'a' => 'ignore_builtin_innodb',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_adaptive_checkpoint' => 
-    array (
-      'd' => true,
-      't' => 1,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_adaptive_checkpoint',
           'u' => 71,
           't' => 2,
         ),
@@ -36623,20 +35318,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_adaptive_flushing_method' => 
-    array (
-      'd' => true,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_adaptive_flushing_method',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_adaptive_hash_index' => 
     array (
       'd' => true,
@@ -36670,20 +35351,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_adaptive_hash_index_partitions' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_adaptive_hash_index_partitions',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_adaptive_hash_index_parts' => 
     array (
       'd' => false,
@@ -36704,40 +35371,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_adaptive_max_sleep_delay' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_adaptive_max_sleep_delay',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_adaptive_max_sleep_delay',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_additional_mem_pool_size' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_additional_mem_pool_size',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_alter_copy_bulk' => 
     array (
       'd' => true,
@@ -36747,118 +35380,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_alter_copy_bulk',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_api_bk_commit_interval' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_api_bk_commit_interval',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_api_bk_commit_interval',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_api_disable_rowlock' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_api_disable_rowlock',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_api_disable_rowlock',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_api_enable_binlog' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_api_enable_binlog',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_api_enable_binlog',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_api_enable_mdl' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_api_enable_mdl',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_api_enable_mdl',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_api_trx_level' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_api_trx_level',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_api_trx_level',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_auto_lru_dump' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_auto_lru_dump',
           'u' => 71,
           't' => 2,
         ),
@@ -36904,76 +35425,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_background_scrub_data_check_interval' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_background_scrub_data_check_interval',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_background_scrub_data_compressed' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_background_scrub_data_compressed',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_background_scrub_data_interval' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_background_scrub_data_interval',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_background_scrub_data_uncompressed' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_background_scrub_data_uncompressed',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_blocking_buffer_pool_restore' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_blocking_buffer_pool_restore',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_buf_dump_status_frequency' => 
     array (
       'd' => true,
@@ -36983,6 +35434,20 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_buf_dump_status_frequency',
+          'u' => 71,
+          't' => 2,
+        ),
+      ),
+    ),
+    'innodb_buf_flush_list_now' => 
+    array (
+      'd' => true,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'innodb_buf_flush_list_now',
           'u' => 71,
           't' => 2,
         ),
@@ -37099,26 +35564,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_buffer_pool_instances' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_buffer_pool_instances',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_buffer_pool_instances',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
     'innodb_buffer_pool_load_abort' => 
     array (
       'd' => true,
@@ -37188,62 +35633,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_buffer_pool_load_pages_abort',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_buffer_pool_populate' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_buffer_pool_populate',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_buffer_pool_restore_at_startup' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_buffer_pool_restore_at_startup',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_buffer_pool_shm_checksum' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_buffer_pool_shm_checksum',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_buffer_pool_shm_key' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_buffer_pool_shm_key',
           'u' => 71,
           't' => 2,
         ),
@@ -37371,20 +35760,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_checkpoint_age_target' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_checkpoint_age_target',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_checksum_algorithm' => 
     array (
       'd' => true,
@@ -37405,34 +35780,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_checksums' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_checksums',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_cleaner_lsn_age_factor' => 
-    array (
-      'd' => true,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_cleaner_lsn_age_factor',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_cmp_per_index_enabled' => 
     array (
       'd' => true,
@@ -37448,26 +35795,6 @@ $data = array (
         1 => 
         array (
           'a' => 'sysvar_innodb_cmp_per_index_enabled',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_commit_concurrency' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_commit_concurrency',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_commit_concurrency',
           'u' => 72,
           't' => 1,
         ),
@@ -37561,40 +35888,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_concurrency_tickets' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_concurrency_tickets',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_concurrency_tickets',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_corrupt_table_action' => 
-    array (
-      'd' => true,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_corrupt_table_action',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_data_file_buffering' => 
     array (
       'd' => true,
@@ -37625,6 +35918,20 @@ $data = array (
           'a' => 'sysvar_innodb_data_file_path',
           'u' => 72,
           't' => 1,
+        ),
+      ),
+    ),
+    'innodb_data_file_size_debug' => 
+    array (
+      'd' => false,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'innodb_data_file_size_debug',
+          'u' => 71,
+          't' => 2,
         ),
       ),
     ),
@@ -37691,20 +35998,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_deadlock_report',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_default_page_encryption_key' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_default_page_encryption_key',
           'u' => 71,
           't' => 2,
         ),
@@ -37828,20 +36121,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_dict_size_limit' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_dict_size_limit',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_disable_sort_file_cache' => 
     array (
       'd' => true,
@@ -37894,43 +36173,15 @@ $data = array (
         ),
       ),
     ),
-    'innodb_doublewrite_file' => 
-    array (
-      'd' => false,
-      't' => 8,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_doublewrite_file',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_empty_free_list_algorithm' => 
+    'innodb_enable_xap_unlock_unmodified_for_primary_debug' => 
     array (
       'd' => true,
-      't' => 5,
+      't' => 2,
       'a' => 
       array (
         0 => 
         array (
-          'a' => 'innodb_empty_free_list_algorithm',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_enable_unsafe_group_commit' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_enable_unsafe_group_commit',
+          'a' => 'innodb_enable_xap_unlock_unmodified_for_primary_debug',
           'u' => 71,
           't' => 2,
         ),
@@ -38020,35 +36271,7 @@ $data = array (
         ),
       ),
     ),
-    'innodb_extra_rsegments' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_extra_rsegments',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_extra_undoslots' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_extra_undoslots',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_fake_changes' => 
+    'innodb_evict_tables_on_commit_debug' => 
     array (
       'd' => true,
       't' => 2,
@@ -38056,21 +36279,7 @@ $data = array (
       array (
         0 => 
         array (
-          'a' => 'innodb_fake_changes',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_fast_checksum' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_fast_checksum',
+          'a' => 'innodb_evict_tables_on_commit_debug',
           'u' => 71,
           't' => 2,
         ),
@@ -38110,45 +36319,23 @@ $data = array (
         ),
       ),
     ),
-    'innodb_file_format' => 
+    'innodb_fil_make_page_dirty_debug' => 
     array (
       'd' => true,
-      't' => 1,
+      't' => 3,
       'a' => 
       array (
         0 => 
         array (
-          'a' => 'innodb_file_format',
+          'a' => 'innodb_fil_make_page_dirty_debug',
           'u' => 71,
           't' => 2,
         ),
-      ),
-    ),
-    'innodb_file_format_check' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
+        1 => 
         array (
-          'a' => 'innodb_file_format_check',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_file_format_max' => 
-    array (
-      'd' => true,
-      't' => 1,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_file_format_max',
-          'u' => 71,
-          't' => 2,
+          'a' => 'sysvar_innodb_fil_make_page_dirty_debug',
+          'u' => 72,
+          't' => 1,
         ),
       ),
     ),
@@ -38258,20 +36445,6 @@ $data = array (
           'a' => 'sysvar_innodb_flush_method',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_flush_neighbor_pages' => 
-    array (
-      'd' => true,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_flush_neighbor_pages',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -38385,20 +36558,6 @@ $data = array (
           'a' => 'sysvar_innodb_force_recovery',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_foreground_preflush' => 
-    array (
-      'd' => true,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_foreground_preflush',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -38642,68 +36801,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_ibuf_accel_rate' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_ibuf_accel_rate',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_ibuf_active_contract' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_ibuf_active_contract',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_ibuf_max_size' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_ibuf_max_size',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_idle_flush_pct' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_idle_flush_pct',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_idle_flush_pct',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
     'innodb_immediate_scrub_data_uncompressed' => 
     array (
       'd' => true,
@@ -38713,20 +36810,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_immediate_scrub_data_uncompressed',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_import_table_from_xtrabackup' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_import_table_from_xtrabackup',
           'u' => 71,
           't' => 2,
         ),
@@ -38755,20 +36838,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_instant_alter_column_allowed',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_instrument_semaphores' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_instrument_semaphores',
           'u' => 71,
           't' => 2,
         ),
@@ -38814,7 +36883,7 @@ $data = array (
         ),
       ),
     ),
-    'innodb_kill_idle_transaction' => 
+    'innodb_limit_optimistic_insert_debug' => 
     array (
       'd' => true,
       't' => 3,
@@ -38822,51 +36891,15 @@ $data = array (
       array (
         0 => 
         array (
-          'a' => 'innodb_kill_idle_transaction',
+          'a' => 'innodb_limit_optimistic_insert_debug',
           'u' => 71,
           't' => 2,
         ),
-      ),
-    ),
-    'innodb_large_prefix' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
+        1 => 
         array (
-          'a' => 'innodb_large_prefix',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_lazy_drop_table' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_lazy_drop_table',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_lock_schedule_algorithm' => 
-    array (
-      'd' => false,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_lock_schedule_algorithm',
-          'u' => 71,
-          't' => 2,
+          'a' => 'sysvar_innodb_limit_optimistic_insert_debug',
+          'u' => 72,
+          't' => 1,
         ),
       ),
     ),
@@ -38890,62 +36923,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_locking_fake_changes' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_locking_fake_changes',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_locks_unsafe_for_binlog' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_locks_unsafe_for_binlog',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_log_arch_dir' => 
-    array (
-      'd' => false,
-      't' => 1,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_arch_dir',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_log_arch_expire_sec' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_arch_expire_sec',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_log_archive' => 
     array (
       'd' => true,
@@ -38955,20 +36932,6 @@ $data = array (
         0 => 
         array (
           'a' => 'innodb_log_archive',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_log_block_size' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_block_size',
           'u' => 71,
           't' => 2,
         ),
@@ -39008,60 +36971,6 @@ $data = array (
         1 => 
         array (
           'a' => 'sysvar_innodb_log_checkpoint_now',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_log_checksum_algorithm' => 
-    array (
-      'd' => true,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_checksum_algorithm',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_log_checksums' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_checksums',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_log_checksums',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_log_compressed_pages' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_compressed_pages',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_log_compressed_pages',
           'u' => 72,
           't' => 1,
         ),
@@ -39129,26 +37038,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_log_files_in_group' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_files_in_group',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_log_files_in_group',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
     'innodb_log_group_home_dir' => 
     array (
       'd' => false,
@@ -39166,20 +37055,6 @@ $data = array (
           'a' => 'sysvar_innodb_log_group_home_dir',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_log_optimize_ddl' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_log_optimize_ddl',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -39273,34 +37148,6 @@ $data = array (
           'a' => 'sysvar_innodb_lru_scan_depth',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_max_bitmap_file_size' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_max_bitmap_file_size',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_max_changed_pages' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_max_changed_pages',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -39418,7 +37265,7 @@ $data = array (
         ),
       ),
     ),
-    'innodb_merge_sort_block_size' => 
+    'innodb_merge_threshold_set_all_debug' => 
     array (
       'd' => true,
       't' => 3,
@@ -39426,35 +37273,15 @@ $data = array (
       array (
         0 => 
         array (
-          'a' => 'innodb_merge_sort_block_size',
+          'a' => 'innodb_merge_threshold_set_all_debug',
           'u' => 71,
           't' => 2,
         ),
-      ),
-    ),
-    'innodb_mirrored_log_groups' => 
-    array (
-      'a' => 
-      array (
-        0 => 
+        1 => 
         array (
-          'a' => 'innodb_mirrored_log_groups',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_mtflush_threads' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_mtflush_threads',
-          'u' => 71,
-          't' => 2,
+          'a' => 'sysvar_innodb_merge_threshold_set_all_debug',
+          'u' => 72,
+          't' => 1,
         ),
       ),
     ),
@@ -39655,26 +37482,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_page_cleaners' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_page_cleaners',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_page_cleaners',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
     'innodb_page_size' => 
     array (
       'd' => false,
@@ -39692,18 +37499,6 @@ $data = array (
           'a' => 'sysvar_innodb_page_size',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_pass_corrupt_table' => 
-    array (
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_pass_corrupt_table',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -39820,20 +37615,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_read_ahead' => 
-    array (
-      'd' => true,
-      't' => 5,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_read_ahead',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_read_ahead_threshold' => 
     array (
       'd' => true,
@@ -39908,54 +37689,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_recovery_stats' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_recovery_stats',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_recovery_update_relay_log' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_recovery_update_relay_log',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_replication_delay' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_replication_delay',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_replication_delay',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
     'innodb_rollback_on_timeout' => 
     array (
       'd' => false,
@@ -39976,7 +37709,7 @@ $data = array (
         ),
       ),
     ),
-    'innodb_rollback_segments' => 
+    'innodb_saved_page_number_debug' => 
     array (
       'd' => true,
       't' => 3,
@@ -39984,127 +37717,15 @@ $data = array (
       array (
         0 => 
         array (
-          'a' => 'innodb_rollback_segments',
+          'a' => 'innodb_saved_page_number_debug',
           'u' => 71,
           't' => 2,
         ),
         1 => 
         array (
-          'a' => 'sysvar_innodb_rollback_segments',
+          'a' => 'sysvar_innodb_saved_page_number_debug',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_safe_truncate' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_safe_truncate',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_scrub_log' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_log',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_scrub_log_interval' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_log_interval',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_scrub_log_speed' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_scrub_log_speed',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_sched_priority_cleaner' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_sched_priority_cleaner',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_show_locks_held' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_show_locks_held',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_show_verbose_locks' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_show_verbose_locks',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_simulate_comp_failures' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_simulate_comp_failures',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -40179,20 +37800,6 @@ $data = array (
           'a' => 'sysvar_innodb_stats_auto_recalc',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_stats_auto_update' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_stats_auto_update',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -40310,20 +37917,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_stats_sample_pages' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_stats_sample_pages',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_stats_traditional' => 
     array (
       'd' => true,
@@ -40355,20 +37948,6 @@ $data = array (
           'a' => 'sysvar_innodb_stats_transient_sample_pages',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_stats_update_need_lock' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_stats_update_need_lock',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -40427,40 +38006,6 @@ $data = array (
         1 => 
         array (
           'a' => 'sysvar_innodb_strict_mode',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_support_xa' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_support_xa',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_sync_array_size' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_sync_array_size',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_sync_array_size',
           'u' => 72,
           't' => 1,
         ),
@@ -40534,60 +38079,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_thread_concurrency' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_thread_concurrency',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_thread_concurrency',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
-    'innodb_thread_concurrency_timer_based' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_thread_concurrency_timer_based',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_thread_sleep_delay' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_thread_sleep_delay',
-          'u' => 71,
-          't' => 2,
-        ),
-        1 => 
-        array (
-          'a' => 'sysvar_innodb_thread_sleep_delay',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
     'innodb_temp_data_file_path' => 
     array (
       'd' => false,
@@ -40627,34 +38118,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_track_changed_pages' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_track_changed_pages',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_track_redo_log_now' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_track_redo_log_now',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_truncate_temporary_tablespace_now' => 
     array (
       'd' => true,
@@ -40666,6 +38129,26 @@ $data = array (
           'a' => 'innodb_truncate_temporary_tablespace_now',
           'u' => 71,
           't' => 2,
+        ),
+      ),
+    ),
+    'innodb_trx_purge_view_update_only_debug' => 
+    array (
+      'd' => true,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'innodb_trx_purge_view_update_only_debug',
+          'u' => 71,
+          't' => 2,
+        ),
+        1 => 
+        array (
+          'a' => 'sysvar_innodb_trx_purge_view_update_only_debug',
+          'u' => 72,
+          't' => 1,
         ),
       ),
     ),
@@ -40708,20 +38191,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_undo_logs' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_undo_logs',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_undo_tablespaces' => 
     array (
       't' => 3,
@@ -40755,48 +38224,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_use_fallocate' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_fallocate',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_use_global_flush_log_at_trx_commit' => 
-    array (
-      'd' => true,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_global_flush_log_at_trx_commit',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_use_mtflush' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_mtflush',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
     'innodb_use_native_aio' => 
     array (
       'd' => false,
@@ -40814,76 +38241,6 @@ $data = array (
           'a' => 'sysvar_innodb_use_native_aio',
           'u' => 72,
           't' => 1,
-        ),
-      ),
-    ),
-    'innodb_use_purge_thread' => 
-    array (
-      'd' => false,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_purge_thread',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_use_stacktrace' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_stacktrace',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_use_sys_malloc' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_sys_malloc',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_use_sys_stats_table' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_sys_stats_table',
-          'u' => 71,
-          't' => 2,
-        ),
-      ),
-    ),
-    'innodb_use_trim' => 
-    array (
-      'd' => false,
-      't' => 2,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'innodb_use_trim',
-          'u' => 71,
-          't' => 2,
         ),
       ),
     ),
@@ -43521,6 +40878,90 @@ $data = array (
         ),
       ),
     ),
+    'innodb_adaptive_max_sleep_delay' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_adaptive_max_sleep_delay',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_api_bk_commit_interval' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_api_bk_commit_interval',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_api_disable_rowlock' => 
+    array (
+      'd' => false,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_api_disable_rowlock',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_api_enable_binlog' => 
+    array (
+      'd' => false,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_api_enable_binlog',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_api_enable_mdl' => 
+    array (
+      'd' => false,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_api_enable_mdl',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_api_trx_level' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_api_trx_level',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
     'innodb_background_drop_list_empty' => 
     array (
       'd' => true,
@@ -43563,6 +41004,20 @@ $data = array (
         ),
       ),
     ),
+    'innodb_buffer_pool_instances' => 
+    array (
+      'd' => false,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_buffer_pool_instances',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
     'innodb_checkpoint_disabled' => 
     array (
       'd' => true,
@@ -43577,6 +41032,20 @@ $data = array (
         ),
       ),
     ),
+    'innodb_commit_concurrency' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_commit_concurrency',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
     'innodb_compress_debug' => 
     array (
       'd' => true,
@@ -43586,6 +41055,20 @@ $data = array (
         0 => 
         array (
           'a' => 'sysvar_innodb_compress_debug',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_concurrency_tickets' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_concurrency_tickets',
           'u' => 72,
           't' => 1,
         ),
@@ -43717,20 +41200,6 @@ $data = array (
         ),
       ),
     ),
-    'innodb_fil_make_page_dirty_debug' => 
-    array (
-      'd' => true,
-      't' => 3,
-      'a' => 
-      array (
-        0 => 
-        array (
-          'a' => 'sysvar_innodb_fil_make_page_dirty_debug',
-          'u' => 72,
-          't' => 1,
-        ),
-      ),
-    ),
     'innodb_fsync_threshold' => 
     array (
       'd' => true,
@@ -43745,7 +41214,7 @@ $data = array (
         ),
       ),
     ),
-    'innodb_limit_optimistic_insert_debug' => 
+    'innodb_idle_flush_pct' => 
     array (
       'd' => true,
       't' => 3,
@@ -43753,7 +41222,7 @@ $data = array (
       array (
         0 => 
         array (
-          'a' => 'sysvar_innodb_limit_optimistic_insert_debug',
+          'a' => 'sysvar_innodb_idle_flush_pct',
           'u' => 72,
           't' => 1,
         ),
@@ -43768,6 +41237,48 @@ $data = array (
         0 => 
         array (
           'a' => 'sysvar_innodb_log_checkpoint_fuzzy_now',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_log_checksums' => 
+    array (
+      'd' => true,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_log_checksums',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_log_compressed_pages' => 
+    array (
+      'd' => true,
+      't' => 2,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_log_compressed_pages',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_log_files_in_group' => 
+    array (
+      'd' => false,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_log_files_in_group',
           'u' => 72,
           't' => 1,
         ),
@@ -43829,15 +41340,15 @@ $data = array (
         ),
       ),
     ),
-    'innodb_merge_threshold_set_all_debug' => 
+    'innodb_page_cleaners' => 
     array (
-      'd' => true,
+      'd' => false,
       't' => 3,
       'a' => 
       array (
         0 => 
         array (
-          'a' => 'sysvar_innodb_merge_threshold_set_all_debug',
+          'a' => 'sysvar_innodb_page_cleaners',
           'u' => 72,
           't' => 1,
         ),
@@ -43913,7 +41424,7 @@ $data = array (
         ),
       ),
     ),
-    'innodb_saved_page_number_debug' => 
+    'innodb_replication_delay' => 
     array (
       'd' => true,
       't' => 3,
@@ -43921,7 +41432,21 @@ $data = array (
       array (
         0 => 
         array (
-          'a' => 'sysvar_innodb_saved_page_number_debug',
+          'a' => 'sysvar_innodb_replication_delay',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_rollback_segments' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_rollback_segments',
           'u' => 72,
           't' => 1,
         ),
@@ -43955,6 +41480,20 @@ $data = array (
         ),
       ),
     ),
+    'innodb_sync_array_size' => 
+    array (
+      'd' => false,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_sync_array_size',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
     'innodb_sync_debug' => 
     array (
       'd' => false,
@@ -43983,15 +41522,29 @@ $data = array (
         ),
       ),
     ),
-    'innodb_trx_purge_view_update_only_debug' => 
+    'innodb_thread_concurrency' => 
     array (
       'd' => true,
-      't' => 2,
+      't' => 3,
       'a' => 
       array (
         0 => 
         array (
-          'a' => 'sysvar_innodb_trx_purge_view_update_only_debug',
+          'a' => 'sysvar_innodb_thread_concurrency',
+          'u' => 72,
+          't' => 1,
+        ),
+      ),
+    ),
+    'innodb_thread_sleep_delay' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_innodb_thread_sleep_delay',
           'u' => 72,
           't' => 1,
         ),
@@ -49089,6 +46642,24 @@ $data = array (
         ),
       ),
     ),
+    'Flush_commands' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Flush_commands',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Flush_commands',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
     'Global_connection_memory' => 
     array (
       'a' => 
@@ -49139,6 +46710,24 @@ $data = array (
         array (
           'a' => 'statvar_Innodb_buffer_pool_resize_status_progress',
           'u' => 47,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Innodb_have_atomic_builtins' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Innodb_have_atomic_builtins',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Innodb_have_atomic_builtins',
+          'u' => 48,
           't' => 1,
         ),
       ),
@@ -49809,6 +47398,24 @@ $data = array (
         ),
       ),
     ),
+    'Com_backup_table' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
     'Com_change_repl_filter' => 
     array (
       'a' => 
@@ -50013,6 +47620,42 @@ $data = array (
         ),
       ),
     ),
+    'Com_load_master_data' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_load_master_table' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
     'Com_lock_instance' => 
     array (
       'a' => 
@@ -50021,6 +47664,24 @@ $data = array (
         array (
           'a' => 'statvar_Com_xxx',
           'u' => 47,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_multi' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
           't' => 1,
         ),
       ),
@@ -50057,6 +47718,42 @@ $data = array (
         array (
           'a' => 'statvar_Com_xxx',
           'u' => 47,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_restore_table' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_revoke_grant' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
           't' => 1,
         ),
       ),
@@ -50121,6 +47818,42 @@ $data = array (
         ),
       ),
     ),
+    'Com_show_client_statistics' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_column_types' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
     'Com_show_create_library' => 
     array (
       'a' => 
@@ -50157,7 +47890,37 @@ $data = array (
         ),
       ),
     ),
+    'Com_show_index_statistics' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
     'Com_show_library_status' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_master_status' => 
     array (
       'a' => 
       array (
@@ -50206,6 +47969,84 @@ $data = array (
       ),
     ),
     'Com_show_replicas' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_table_statistics' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_user_statistics' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_show_variable' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+        1 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 48,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_slave_start' => 
+    array (
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'statvar_Com_xxx',
+          'u' => 47,
+          't' => 1,
+        ),
+      ),
+    ),
+    'Com_slave_stop' => 
     array (
       'a' => 
       array (
@@ -52217,6 +50058,20 @@ $data = array (
         1 => 
         array (
           'a' => 'sysvar_log_syslog_tag',
+          'u' => 28,
+          't' => 1,
+        ),
+      ),
+    ),
+    'multi_range_count' => 
+    array (
+      'd' => true,
+      't' => 3,
+      'a' => 
+      array (
+        0 => 
+        array (
+          'a' => 'sysvar_multi_range_count',
           'u' => 28,
           't' => 1,
         ),

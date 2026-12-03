@@ -10,6 +10,7 @@ pub mod extract;
 pub mod find_missing_data;
 pub mod mariadb;
 pub mod mysql;
+pub mod variables_diff;
 
 use clap::{Parser, Subcommand, ValueEnum};
 
@@ -84,6 +85,26 @@ enum Commands {
         keep_images: bool,
         #[arg(long, value_name = "FILE", help = "Write a full JSON report to this file")]
         output: Option<String>,
+    },
+    #[command(
+        about = "Summarise variables added/removed between two revisions of the dist files",
+        long_about = "Diff the variable names in a distributed dist file (default dist/merged-slim.json) \
+                      between the last git tag and the working tree (or --from/--to), annotating each \
+                      with its family (mysql / mariadb / both / aurora)."
+    )]
+    VariablesDiff {
+        #[arg(long, help = "Base revision (default: last git tag)")]
+        from: Option<String>,
+        #[arg(long, help = "Target revision (default: working tree)")]
+        to: Option<String>,
+        #[arg(long, default_value = "dist/merged-slim.json", help = "dist file to diff")]
+        file: String,
+        #[arg(long, default_value_t = 40, help = "max names to print per section")]
+        limit: usize,
+        #[arg(long, help = "emit JSON instead of text")]
+        json: bool,
+        #[arg(long, help = "exit 2 when variables were removed (CI guard)")]
+        fail_on_removed: bool,
     },
 }
 
@@ -160,6 +181,23 @@ fn main() {
                     output,
                 },
             );
+        }
+        Commands::VariablesDiff {
+            from,
+            to,
+            file,
+            limit,
+            json,
+            fail_on_removed,
+        } => {
+            variables_diff::run(variables_diff::Options {
+                from,
+                to,
+                file,
+                limit,
+                json,
+                fail_on_removed,
+            });
         }
     }
 }

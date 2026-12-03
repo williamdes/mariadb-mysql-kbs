@@ -67,16 +67,26 @@ check_token() {
 }
 
 function generate_post_data {
-  cat <<EOF
-{
-  "tag_name": "v$version",
-  "target_commitish": "$branch",
-  "name": "v$version",
-  "body": "Version $version",
-  "draft": true,
-  "prerelease": false
-}
-EOF
+  local prev_tag vars_summary diff_cmd
+  prev_tag="$(git describe --tags --abbrev=0 "v$version^" 2>/dev/null || echo "HEAD~1")"
+  if [ -x ./target/release/mariadb-mysql-kbs ]; then
+    diff_cmd=(./target/release/mariadb-mysql-kbs variables-diff)
+  else
+    diff_cmd=(cargo run --quiet --bin mariadb-mysql-kbs -- variables-diff)
+  fi
+  vars_summary="$("${diff_cmd[@]}" --from "$prev_tag" --to "v$version" --limit 1000 2>/dev/null \
+      || echo "(variables diff unavailable)")"
+  jq -n \
+    --arg tag "v$version" \
+    --arg branch "$branch" \
+    --arg body "Version $version
+
+## Variables added/removed since $prev_tag
+
+\`\`\`
+$vars_summary
+\`\`\`" \
+    '{tag_name: $tag, target_commitish: $branch, name: $tag, body: $body, draft: true, prerelease: false}'
 }
 
 function uploadArtifact {

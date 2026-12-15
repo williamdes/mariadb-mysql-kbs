@@ -62,6 +62,9 @@ pub fn clean_type(type_str: String) -> Option<String> {
         } else if type_str.contains("enum") {
             //enumerated
             return Some("enumeration".to_string());
+        } else if type_str.starts_with("set (") || type_str == "set" {
+            // e.g. wsrep_mode documents "Set (multiple values can be combined, ...)"
+            return Some("enumeration".to_string());
         } else if type_str.contains("directory name")
             || type_str.contains("path name")
             || type_str.contains("path to")

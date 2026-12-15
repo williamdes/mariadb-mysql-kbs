@@ -20,10 +20,11 @@ jobs:
         steps:
             - uses: actions/checkout@v7
               with:
+                  persist-credentials: false
                   # To also fetch the gh-pages branch
                   fetch-depth: 0
             - name: build doctum docs
-              uses: sudo-bot/action-doctum@dev
+              uses: sudo-bot/action-doctum@v5
               with:
                   config-file: ./scripts/doctum-config.php
                   method: "update"

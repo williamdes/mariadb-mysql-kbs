@@ -21,6 +21,8 @@ jobs:
 
         steps:
             - uses: actions/checkout@v7
+              with:
+                  persist-credentials: false
             - name: Use Node.js ${{ matrix.node_version }}
               uses: actions/setup-node@v7
               with:
@@ -77,6 +79,8 @@ jobs:
                       }
         steps:
             - uses: actions/checkout@v7
+              with:
+                  persist-credentials: false
             - name: Use php ${{ matrix.php-version }}
               uses: shivammathur/setup-php@v2
               with:

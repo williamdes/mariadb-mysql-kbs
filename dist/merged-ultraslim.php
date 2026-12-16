@@ -2577,6 +2577,7 @@ $data = array (
     'wsrep_mode' => 
     array (
       'd' => true,
+      't' => 5,
       'a' => 
       array (
         0 => 

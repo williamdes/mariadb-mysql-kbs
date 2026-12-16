@@ -2314,6 +2314,7 @@
             "scope": [
                 "global"
             ],
+            "type": "enumeration",
             "validValues": [
                 "APPLIER_SKIP_FK_CHECKS_IN_IST",
                 "BF_ABORT_MARIABACKUP",

@@ -2581,6 +2581,7 @@
 |----|-----|
 |Name|`wsrep_mode`|
 |Command line|`--wsrep-mode=value`|
+|Type of variable|`enumeration`|
 |Scope|`global`|
 |Default value|`(Empty)`|
 |Dynamic|`true`|

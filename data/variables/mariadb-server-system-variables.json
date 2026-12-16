@@ -2182,7 +2182,14 @@
         "global",
         "session"
       ],
-      "type": "enumeration"
+      "type": "enumeration",
+      "validValues": [
+        "DEFAULT",
+        "COPY",
+        "INPLACE",
+        "NOCOPY",
+        "INSTANT"
+      ]
     },
     {
       "cli": "--old-mode",
@@ -3481,8 +3488,19 @@
     },
     {
       "cli": "--tmp-table-size=#",
+      "default": "16777216",
+      "dynamic": true,
       "id": "tmp_table_size",
-      "name": "tmp_table_size"
+      "name": "tmp_table_size",
+      "range": {
+        "from": 0,
+        "to": 18446744073709551615
+      },
+      "scope": [
+        "global",
+        "session"
+      ],
+      "type": "integer"
     },
     {
       "cli": "--tmpdir=path,-t path",

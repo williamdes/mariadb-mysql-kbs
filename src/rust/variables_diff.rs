@@ -14,7 +14,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::process::Command;
 
-const DEFAULT_FILE: &str = "dist/merged-slim.json";
+pub const DEFAULT_FILE: &str = "dist/merged-slim.json";
 
 pub struct Options {
     pub from: Option<String>,

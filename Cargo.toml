@@ -13,9 +13,8 @@ categories = ["command-line-utilities"]
 license = "MPL-2.0"
 include = [
     "/src/rust/**/*.rs",
-    "/dist/*.json",
-    "/dist/*.md",
-    "/data/*.json",
+    "/dist/merged-slim.json",
+    "/dist/merged-ultraslim.json",
     "/Cargo.toml",
     "/LICENSE",
 ]

@@ -97,7 +97,11 @@ enum Commands {
         from: Option<String>,
         #[arg(long, help = "Target revision (default: working tree)")]
         to: Option<String>,
-        #[arg(long, default_value = "dist/merged-slim.json", help = "dist file to diff")]
+        #[arg(
+            long,
+            default_value = variables_diff::DEFAULT_FILE,
+            help = "dist file to diff"
+        )]
         file: String,
         #[arg(long, default_value_t = 40, help = "max names to print per section")]
         limit: usize,

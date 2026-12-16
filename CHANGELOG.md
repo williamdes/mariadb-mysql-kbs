@@ -5,6 +5,121 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.4.0]
+
+### Changed
+
+- [9675e87](https://github.com/williamdes/mariadb-mysql-kbs/commit/9675e87f48619880d0496f0c4cd63aa35ff04a0f) [MariaDB] updates
+- [720f903](https://github.com/williamdes/mariadb-mysql-kbs/commit/720f903700913152e9652643d716facbb38e790a) [MariaDB] updates
+- [8384809](https://github.com/williamdes/mariadb-mysql-kbs/commit/8384809e8cb228897375776ac6452d4a61033794) [MariaDB] add 3 documented status variables
+- [92b8ffc](https://github.com/williamdes/mariadb-mysql-kbs/commit/92b8ffc44c0be8388107fd18d19d3f78fecf40cc) [MariaDB] updates
+- [2c4b400](https://github.com/williamdes/mariadb-mysql-kbs/commit/2c4b40084785531bfc344e4f0c21b073db59b3d5) [MariaDB] updates
+- [52b7567](https://github.com/williamdes/mariadb-mysql-kbs/commit/52b7567590dc0a3a397c24c280efcf6f86275d23) [MariaDB] updates
+- [b6f03a4](https://github.com/williamdes/mariadb-mysql-kbs/commit/b6f03a425b9a25dd712997458d54f346a1a84ed7) [MariaDB] updates
+- [0ae48d4](https://github.com/williamdes/mariadb-mysql-kbs/commit/0ae48d421b4d04542b5255428d0868f7b4f85bf8) [MySQL] add Com_xxx status counters linking to statvar_Com_xxx (#351)
+- [c55e15d](https://github.com/williamdes/mariadb-mysql-kbs/commit/c55e15d9bdf1f80b018a915e736e1626f6ba8f95) [MySQL] updates
+- [9b79a61](https://github.com/williamdes/mariadb-mysql-kbs/commit/9b79a61bccb47a922736fc03637b0fcd23bf54ee) [MariaDB] updates
+- [f24e9e8](https://github.com/williamdes/mariadb-mysql-kbs/commit/f24e9e8f6af2aabb84fab26076f205aef55863eb) [MySQL] updates
+- [d048695](https://github.com/williamdes/mariadb-mysql-kbs/commit/d048695006fae8dc869c0bc8a8daae4e9d6ad565) [MySQL] updates
+- [7ffb9e2](https://github.com/williamdes/mariadb-mysql-kbs/commit/7ffb9e2d865ba424a5a5bc807195df2c992e96c2) [MySQL] updates
+- [971d8aa](https://github.com/williamdes/mariadb-mysql-kbs/commit/971d8aaccb06bdb61fae18a1873f0aea395532fc) [MariaDB] updates
+- [89953e2](https://github.com/williamdes/mariadb-mysql-kbs/commit/89953e2a53973b0a6f98f7f61a9eb82df23e1d54) [MariaDB] updates
+- [34cba38](https://github.com/williamdes/mariadb-mysql-kbs/commit/34cba38393d990e660a299fc1ebc2cb8ee1ba83a) [MariaDB] updates
+- [e0f2a55](https://github.com/williamdes/mariadb-mysql-kbs/commit/e0f2a558a419e04c2e77302a5dfc5548162250b5) [MariaDB] updates
+- [d797290](https://github.com/williamdes/mariadb-mysql-kbs/commit/d79729069429d1bfed6d0452286c68375c841485) [MariaDB] && [MySQL] updates
+- [a8f356e](https://github.com/williamdes/mariadb-mysql-kbs/commit/a8f356ebd1a8189afb7c23ecc27a8a167ed681ae) [MariaDB] updates
+- [0420c25](https://github.com/williamdes/mariadb-mysql-kbs/commit/0420c25cc9050bff6637cb23143c0d9e59e0cc0a) [MariaDB] updates
+- [7bb167d](https://github.com/williamdes/mariadb-mysql-kbs/commit/7bb167dc1873c7c96a9ad5b56e8929e7a496c9e2) [MariaDB] && [MySQL] updates
+- [d00de1f](https://github.com/williamdes/mariadb-mysql-kbs/commit/d00de1f2e23c0a79c7ddb7c735878aae5fb23391) [MariaDB] && [MySQL] updates
+- [4c52ff7](https://github.com/williamdes/mariadb-mysql-kbs/commit/4c52ff73a1274e746f6c317b2e09ea24529464d0) [MariaDB] updates
+- [367d255](https://github.com/williamdes/mariadb-mysql-kbs/commit/367d255447a6619cf71569ed5dc4246ec3e4850a) [MySQL] updates
+- [6cac77c](https://github.com/williamdes/mariadb-mysql-kbs/commit/6cac77c6fef7eabbccaed89ab852d2cda064ec4e) [MariaDB] updates
+
+### Fixed
+
+- [60957c6](https://github.com/williamdes/mariadb-mysql-kbs/commit/60957c66461ab5d357cee1d032b59e80e7d40eca) parse MariaDB alias variables and "Set (...)" data type
+- [f6fd2bc](https://github.com/williamdes/mariadb-mysql-kbs/commit/f6fd2bc9a1b4200266544bd36f998b466fdc5c81) map MariaDB "Set (...)" data type to enumeration
+- [5fdaa71](https://github.com/williamdes/mariadb-mysql-kbs/commit/5fdaa7187f1578627176eb1cc70a6762ce5bd4c3) map "numeric (bytes)" type to byte
+- [064f793](https://github.com/williamdes/mariadb-mysql-kbs/commit/064f793485c9d5ff0bfb3cb93adfcb604aee3301) quote paths and use NUL separation in create-pr.sh
+- [558cf7f](https://github.com/williamdes/mariadb-mysql-kbs/commit/558cf7f3e9967bc5085bbe1c537b374ec9456d42) sanitize and size-cap the `fetch` debug command output
+- [a5ce61c](https://github.com/williamdes/mariadb-mysql-kbs/commit/a5ce61ce9222c41ee4c5f0ae24a6941885a44ec7) emit valid PHP for merged-ultraslim and validate URLs
+- [f7f3e42](https://github.com/williamdes/mariadb-mysql-kbs/commit/f7f3e4213521c0e5d45195f7f1459cbb7fad6714) keep existing data when a page extracts to 0 entries
+- [515989d](https://github.com/williamdes/mariadb-mysql-kbs/commit/515989dd2acbc2e53d9e75135ebfa4f52898085c) send browser request headers to dev.mysql.com to avoid 403
+- [8b1d5f4](https://github.com/williamdes/mariadb-mysql-kbs/commit/8b1d5f49b5a63ddbcfd0d95cdc72f6eb621eb835) skip example values in MySQL sublink detection
+- [e5e4836](https://github.com/williamdes/mariadb-mysql-kbs/commit/e5e483672f889f970ef96c8a5e677c7a672cc43b) quiet mysql extract logs and recognise more types
+- [4031764](https://github.com/williamdes/mariadb-mysql-kbs/commit/4031764b49700ff6dbf4cbb6e0ce6196e1433621) strip trailing "(version note)" from CLI values
+- [fc889d5](https://github.com/williamdes/mariadb-mysql-kbs/commit/fc889d50f38dec435dd9b75f5d4baa6d05f316f8) clean up CLI joining and default backticks
+- [5b6f87b](https://github.com/williamdes/mariadb-mysql-kbs/commit/5b6f87ba01b5032b4bc4c3d1b9ff5481ecede096) missing type detection for `Aurora_zdr_oom_threshold` and `aurora_temptable*_ram_allocation`
+- [8bd74bd](https://github.com/williamdes/mariadb-mysql-kbs/commit/8bd74bd5177b7a81c3d0fd4eec578d44fd400332) #381 - multi value CLI in MariaDB docs
+- [c921386](https://github.com/williamdes/mariadb-mysql-kbs/commit/c921386708dd53bddeb8cde43e018f97ce0657aa) AWS AuroraDB link
+
+### Features
+
+- [5797b88](https://github.com/williamdes/mariadb-mysql-kbs/commit/5797b88d50ad2f7860252867e8b8ea50df01809e) add variables-diff subcommand, embed in release body
+- [71c7601](https://github.com/williamdes/mariadb-mysql-kbs/commit/71c7601a4aa8680e9785df1fdbcb497339aa2ff5) close MariaDB variable gaps found by check-server-variables
+- [6cf3420](https://github.com/williamdes/mariadb-mysql-kbs/commit/6cf342082ffbebabde14755fadc76f9aa10cee27) add MariaDB pages found by check-server-variables
+- [5e0d072](https://github.com/williamdes/mariadb-mysql-kbs/commit/5e0d07238e2f66f9e2f8f9431daffc72968f7640) extract MySQL performance-schema-status-variables page
+- [3133755](https://github.com/williamdes/mariadb-mysql-kbs/commit/3133755e7d8357043b1a68b9904c32c2c0ce18a7) extract MySQL X Plugin status variables page
+- [bca190b](https://github.com/williamdes/mariadb-mysql-kbs/commit/bca190bea82b88a45c799fef539610c4ee8ac809) extract MySQL group-replication-system-variables page
+- [0e151e8](https://github.com/williamdes/mariadb-mysql-kbs/commit/0e151e86f244132a7c48695e913e343894f8b379) complete the MySQL Com_xxx status-variable list
+- [9ca575c](https://github.com/williamdes/mariadb-mysql-kbs/commit/9ca575c18c9c26f03ba5cea01e9c0492b2de4683) add check-server-variables command
+- [2993a11](https://github.com/williamdes/mariadb-mysql-kbs/commit/2993a11cf5c28bcf305c73602999c02dcdd69f13) add per-file `redirects` flag to protect version-pinned pages
+- [4a1f5f3](https://github.com/williamdes/mariadb-mysql-kbs/commit/4a1f5f3d33d512b89d3f502e4729f82946c2f5f7) add `fetch` CLI command to dump a URL's raw HTTP response
+- [ee9a2f5](https://github.com/williamdes/mariadb-mysql-kbs/commit/ee9a2f5a13bc361a668ac6ed9c5b784b80064c94) flag data files whose source page was removed and stop browsing them
+- [0fb5440](https://github.com/williamdes/mariadb-mysql-kbs/commit/0fb5440be7d97348f59a45523442dcf0f33856e4) emit MySQL Com_xxx status counters under statvar_Com_xxx (#351)
+- [d23424b](https://github.com/williamdes/mariadb-mysql-kbs/commit/d23424babd6f75c0ce29ca153437c665b75b42f3) flag deprecated/removed MySQL variables as is_removed
+- [8d304fd](https://github.com/williamdes/mariadb-mysql-kbs/commit/8d304fdda96b8e98b47b0f4e4a262526a22742d0) extract from new MariaDB docs site
+- [0fcb1aa](https://github.com/williamdes/mariadb-mysql-kbs/commit/0fcb1aaa7ed0bf862103c1caaf045ee9a68dba9b) take the parent anchor as the id of the doc block
+- [992f51e](https://github.com/williamdes/mariadb-mysql-kbs/commit/992f51e21c45ac9e5d4177e8b1efd79f13b87003) add test case 10 for mysql
+- [ab81488](https://github.com/williamdes/mariadb-mysql-kbs/commit/ab81488e103cb8b9c5cbfc5d55b8f57086edfa5d) better handle some types parsing
+
+### Refactor
+
+- [53bb8b0](https://github.com/williamdes/mariadb-mysql-kbs/commit/53bb8b0aacb06ac5f18be3e69fc83db2d909abd0) type Search/SlimData for PHPStan 2 level max
+
+### Testing
+
+- [63b88f5](https://github.com/williamdes/mariadb-mysql-kbs/commit/63b88f5d5bcdcd7e573b3d0782d9f6fd59de0696) update server_id MariaDB URL to the new docs site
+- [2185b2d](https://github.com/williamdes/mariadb-mysql-kbs/commit/2185b2da560870ebb8f96b8a16486dbe1b2c7055) improve the error message
+- [2c697b0](https://github.com/williamdes/mariadb-mysql-kbs/commit/2c697b08cc87be9aa4234194b87d187cde317442) add one more test case and polish some edges
+
+### Others
+
+- [3379c1d](https://github.com/williamdes/mariadb-mysql-kbs/commit/3379c1de728ea37eedc81eba971662f9945035cf) trim cargo package and use DEFAULT_FILE in CLI default
+- [16c0622](https://github.com/williamdes/mariadb-mysql-kbs/commit/16c0622d017e3057fe768c8012dc5103d895ab65) bump Rust dependencies (patches)
+- [44605a2](https://github.com/williamdes/mariadb-mysql-kbs/commit/44605a218a04e5b34ffa8c4d57c489c72100326c) bump actions and disable persisted checkout credentials
+- [0fec886](https://github.com/williamdes/mariadb-mysql-kbs/commit/0fec8860900456029e0def33b05a452bd8b0bf62) bump npm dev dependencies to latest majors
+- [7048101](https://github.com/williamdes/mariadb-mysql-kbs/commit/7048101d5197675e51a0804418440626cc88d23e) bump Rust dependencies
+- [fd0b6ab](https://github.com/williamdes/mariadb-mysql-kbs/commit/fd0b6ab3817c48b836dbbfbd386bbd0aaa30aec0) bump Rust dependencies
+- [65495e1](https://github.com/williamdes/mariadb-mysql-kbs/commit/65495e142006c0113d2f6058c0fd2863cdaabf34) bump node test matrix to supported releases
+- [5ad76ec](https://github.com/williamdes/mariadb-mysql-kbs/commit/5ad76ec5512872cf7e634afd1140bc3ffb5c1682) bump wdes/coding-standard to ^3.3.3
+- [a58fffc](https://github.com/williamdes/mariadb-mysql-kbs/commit/a58fffcdcff11445b6766ba60b44f96e46c71449) bump GitHub Actions (keep major version tags)
+- [b9886e7](https://github.com/williamdes/mariadb-mysql-kbs/commit/b9886e72423c17b939f556f75a86b28fe323beee) bump the Rust crate version in the release script
+- [4172e2e](https://github.com/williamdes/mariadb-mysql-kbs/commit/4172e2e1ecf6d89ada6833f26e28d74856b2845a) pin Rust to 1.95.0 and fix redundant format-arg refs
+- [ed7ba7a](https://github.com/williamdes/mariadb-mysql-kbs/commit/ed7ba7a3edb27650096fd5cb3683edb757d440c9) switch Rust workflow to dtolnay/rust-toolchain
+- [bfb7012](https://github.com/williamdes/mariadb-mysql-kbs/commit/bfb7012178ec87300c0f8b75022eba6cd52b1292) adopt stricter Rust lints and rustfmt (from tab-atelier)
+- [e7ad1b4](https://github.com/williamdes/mariadb-mysql-kbs/commit/e7ad1b489504f7b5b14ebdec1a42c946456302d5) allow PHPUnit 12/13 and PHPStan 2, keep PHP 7.2 compat
+- [c6c6354](https://github.com/williamdes/mariadb-mysql-kbs/commit/c6c6354cf2efdf993cb3d2578d4751d9ecf64854) build extractor from source in cron
+- [83119d5](https://github.com/williamdes/mariadb-mysql-kbs/commit/83119d5d4fcc888d60526d7aadc8d906145edfd0) update crates
+- [ccc5455](https://github.com/williamdes/mariadb-mysql-kbs/commit/ccc5455067fd64de103ea741a9aae1d82a9617e7) bump Rust version to 1.92
+- [36c9b2e](https://github.com/williamdes/mariadb-mysql-kbs/commit/36c9b2e6ded413853b7a4bf2d8e37228f8a60629) bump Rust dependencies
+- [3a54558](https://github.com/williamdes/mariadb-mysql-kbs/commit/3a545585e07596f30248825c3e2ba96b943639b9) revert and fix env in matrix
+- [e8430e1](https://github.com/williamdes/mariadb-mysql-kbs/commit/e8430e11cbcdf9191136bef56bc40b38506802f3) try to quote versions
+- [1f2148c](https://github.com/williamdes/mariadb-mysql-kbs/commit/1f2148c6e7b43baa23493abaad70a028d69690cc) use Rust stable
+- [e6bc61c](https://github.com/williamdes/mariadb-mysql-kbs/commit/e6bc61c0d049e0789eba4b2ee3f6c86c9c017795) move PHP version to an env, add PHP 8.4 and 8.5
+- [5cc44bf](https://github.com/williamdes/mariadb-mysql-kbs/commit/5cc44bf0d5cef26bc6a107b4d359ab42848689d0) move grcov version to an env, and rust toolchain to an env
+- [5307ccc](https://github.com/williamdes/mariadb-mysql-kbs/commit/5307ccca540f2cd12bf7e11a446342a73c51ee0d) move node version to an ENV
+- [363d3da](https://github.com/williamdes/mariadb-mysql-kbs/commit/363d3da99433c39ed2733346301d4fc283bd057d) trigger Rust on CI file change
+- [e71ecfc](https://github.com/williamdes/mariadb-mysql-kbs/commit/e71ecfcd78e288f2ccce35a2220f9312448eeaa8) drop not used anymore Rust caches
+- [16de70c](https://github.com/williamdes/mariadb-mysql-kbs/commit/16de70c7886cd0c63f2418bec6f1261d0a99d639) add LLVM for coverage
+- [2c785d8](https://github.com/williamdes/mariadb-mysql-kbs/commit/2c785d8d415a0b9bf56517d8e264d36b4945da62) add LLVM for coverage
+- [22d2086](https://github.com/williamdes/mariadb-mysql-kbs/commit/22d2086041f96d8d40d6e8a4675d7f1665954dc0) fix rust commands
+- [40bc447](https://github.com/williamdes/mariadb-mysql-kbs/commit/40bc44753b4077ecb075b3ef22b3828202307aa5) use Rust stable
+- [2f3b081](https://github.com/williamdes/mariadb-mysql-kbs/commit/2f3b081196910b70286c0d720bae7b96413b82cb) drop override input
+- [0947412](https://github.com/williamdes/mariadb-mysql-kbs/commit/0947412f749452f1b3e96f530a0fa25bcb284262) bump actions and Node to v22 and replace deprecated actions
+- [c5e2902](https://github.com/williamdes/mariadb-mysql-kbs/commit/c5e29026e78ee3fa0b4e3784884bcb27f056a9e4) use version 1.3.1-rc2
+- [4c35ed2](https://github.com/williamdes/mariadb-mysql-kbs/commit/4c35ed29d9e5f57c644e2310eeab41bba326ebb6) bump dependencies and bump ureq & select
+
 ## [v1.3.0]
 
 ### Changed
@@ -390,10 +505,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [61263ca](https://github.com/williamdes/mariadb-mysql-kbs/commit/61263ca257ead278e377748bce45ed9fb8f2d25f) fix secret for sudo-bot GPG passphrase
 - [547e15e](https://github.com/williamdes/mariadb-mysql-kbs/commit/547e15ece69560a45556916edc7e7a58d99ce576) ci: remove duplicates lines on the sudo-bot script
 That simple..., wtf keyboard what did you do /o\
-
 - [a208602](https://github.com/williamdes/mariadb-mysql-kbs/commit/a2086022e8c68c151fcc0cf29753e2aa0430cf1d) ci: add more debugs for sudo-bot script
 What is wrong ? :/
-
 - [c8255a2](https://github.com/williamdes/mariadb-mysql-kbs/commit/c8255a254c6fc782a86ce8a62050662558914628) fix sudo-bot, use bash instead of sh
 - [3f0f318](https://github.com/williamdes/mariadb-mysql-kbs/commit/3f0f3185a346292a16ee71e0f9b9db4279545e0b) debug command line issue
 - [fa11e54](https://github.com/williamdes/mariadb-mysql-kbs/commit/fa11e54d410ba435f660afed58ee80d275b4be18) use bash equals for sudo-bot
@@ -609,7 +722,7 @@ What is wrong ? :/
 - [ee30714](https://github.com/williamdes/mariadb-mysql-kbs/commit/ee3071446e7d07753962afaa53fe99dd5b89e5a7) Detect bad version name in release script
 - [6e928c7](https://github.com/williamdes/mariadb-mysql-kbs/commit/6e928c70e38780007b145800e240f8f747b1578d) Add a release script
 - [03809c5](https://github.com/williamdes/mariadb-mysql-kbs/commit/03809c5af460f1c806826dd2a6308d99719bcb4b) make Swaggest\JsonSchema\Schema optional for Debian packaging vendors
-- [22744bb](https://github.com/williamdes/mariadb-mysql-kbs/commit/22744bb96b45aef525119dfc9cef2fcdd9650d98) get rid of the url:: resolver to make the vendor optional 
+- [22744bb](https://github.com/williamdes/mariadb-mysql-kbs/commit/22744bb96b45aef525119dfc9cef2fcdd9650d98) get rid of the url:: resolver to make the vendor optional
 - [ab4a210](https://github.com/williamdes/mariadb-mysql-kbs/commit/ab4a2109604528b40581ac4a036d219f8feef7ce) added sign-release script
 - [7e58e57](https://github.com/williamdes/mariadb-mysql-kbs/commit/7e58e571772d4bfff49c628876eaaae7e32f1f99) Improve sudo-bot template file
 - [668f1a0](https://github.com/williamdes/mariadb-mysql-kbs/commit/668f1a014870202ea994404baedbb6d60bae1676) Add docs build and PR
@@ -706,12 +819,12 @@ What is wrong ? :/
 - [25241ee](https://github.com/williamdes/mariadb-mysql-kbs/commit/25241eed66be5943685159ad7583a121b04947ed) dependencies and package-lock.json
 - [824f4f0](https://github.com/williamdes/mariadb-mysql-kbs/commit/824f4f01517dbf5e0654d486402545001d3f2015) [MySQL] data
 - [55d6f72](https://github.com/williamdes/mariadb-mysql-kbs/commit/55d6f72913e24c2f32f2c9c3df285ba117f10f8a) [MariaDB] data
-- [f679d22](https://github.com/williamdes/mariadb-mysql-kbs/commit/f679d2207b5c8d99044471de6e492b3ccd5b4a78) dependencies and package-lock.json 
+- [f679d22](https://github.com/williamdes/mariadb-mysql-kbs/commit/f679d2207b5c8d99044471de6e492b3ccd5b4a78) dependencies and package-lock.json
 - [46f52d8](https://github.com/williamdes/mariadb-mysql-kbs/commit/46f52d8c91a332480b7f5907d28fea3e391662df) [MySQL] data
 - [22a609b](https://github.com/williamdes/mariadb-mysql-kbs/commit/22a609b4072296a943102965f79b6e9a2be61fc2) swaggest/json-schema from 0.12.3+ to 0.12.9+ & phpunit command
 - [18d2e32](https://github.com/williamdes/mariadb-mysql-kbs/commit/18d2e3237f3ed8a316fe3c4c2683012196b2ac9d) [MySQL] data
 - [c5cafc6](https://github.com/williamdes/mariadb-mysql-kbs/commit/c5cafc66b59aee56e0db8ca42a0ddb8e0fc14f7e) [MariaDB] && [MySQL] updates
-- [b2f66ca](https://github.com/williamdes/mariadb-mysql-kbs/commit/b2f66ca3851a5908d491769cacb4cbc726c558bd) dependencies and package-lock.json 
+- [b2f66ca](https://github.com/williamdes/mariadb-mysql-kbs/commit/b2f66ca3851a5908d491769cacb4cbc726c558bd) dependencies and package-lock.json
 - [ac490c2](https://github.com/williamdes/mariadb-mysql-kbs/commit/ac490c2c6f3b7267fb72cb06d7990e547dd435d3) @sudo-bot cron script and README.md
 - [13b93dc](https://github.com/williamdes/mariadb-mysql-kbs/commit/13b93dc37cb2f2e1d5ebfe6cc990a1065920da7a) [MariaDB] && [MySQL] updates
 - [a9ddf62](https://github.com/williamdes/mariadb-mysql-kbs/commit/a9ddf62d554500b04a52ca0d425cceab955a656a) prettier and mocha dependencies
@@ -998,6 +1111,7 @@ What is wrong ? :/
 
 - [cb6e800](https://github.com/williamdes/mariadb-mysql-kbs/commit/cb6e800fd15eb7e2a582d489a17bf86dec079d58) Added test for common.js
 
+[1.4.0]: https://github.com/williamdes/mariadb-mysql-kbs/compare/v1.3.0..v1.4.0
 [1.3.0]: https://github.com/williamdes/mariadb-mysql-kbs/compare/v1.2.14..v1.3.0
 [1.2.14]: https://github.com/williamdes/mariadb-mysql-kbs/compare/v1.2.13..v1.2.14
 [1.2.13]: https://github.com/williamdes/mariadb-mysql-kbs/compare/v1.2.12..v1.2.13

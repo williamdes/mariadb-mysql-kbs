@@ -54,7 +54,7 @@ pub struct QueryResponse {
     pub body: String,
 }
 
-#[derive(Debug, PartialEq, Serialize)]
+#[derive(Clone, Debug, PartialEq, Serialize)]
 pub struct Range {
     #[serde(skip_serializing_if = "Option::is_none")]
     pub from: Option<i128>,

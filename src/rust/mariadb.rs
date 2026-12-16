@@ -389,16 +389,22 @@ fn process_li(mut entry: KbParsedEntry, li_node: Node) -> KbParsedEntry {
         }
         "data type" | "type" => {
             if li_node.find(Name("code")).count() == 1 {
-                entry.r#type = Some(
-                    li_node
-                        .find(Name("code"))
-                        .next()
-                        .unwrap()
-                        .text()
-                        .to_lowercase()
-                        .trim()
-                        .to_string(),
-                );
+                let code_text = li_node
+                    .find(Name("code"))
+                    .next()
+                    .unwrap()
+                    .text()
+                    .to_lowercase()
+                    .trim()
+                    .to_string();
+                // A <code> holding an example assignment (e.g. "Set (… for
+                // example <code>wsrep_mode=X,Y</code>)") is not the type label;
+                // fall back to the full row text.
+                entry.r#type = Some(if code_text.contains('=') {
+                    row_value.to_lowercase().trim().to_string()
+                } else {
+                    code_text
+                });
             } else {
                 entry.r#type = Some(row_value.to_lowercase().trim().to_string());
             }
@@ -810,7 +816,104 @@ pub fn extract_mariadb_from_text(qr: QueryResponse) -> Vec<KbParsedEntry> {
     // are not anchored headings, so the loop above never sees them.
     entries.extend(extract_aria_variable_table(&document));
 
+    resolve_aliases(&document, &mut entries);
+
     entries
+}
+
+/// Some variables are documented only as "An alias for `<other>`" (e.g.
+/// `tmp_table_size` -> `tmp_memory_table_size`), without their own property
+/// list. Inherit the missing fields from the target entry on the same page so
+/// the alias still carries `type`/`default`/`scope`.
+fn resolve_aliases(document: &Document, entries: &mut [KbParsedEntry]) {
+    let mut links: Vec<(String, String)> = Vec::new();
+    for heading in document.find(Class("anchored_heading").or(Class("heading"))) {
+        if !(heading.is(Name("h3")) || heading.is(Name("h4"))) {
+            continue;
+        }
+        let Some(id) = heading.attr("id") else {
+            continue;
+        };
+        let mut cur = heading;
+        let mut count = 30;
+        while let Some(next) = cur.next() {
+            cur = next;
+            count -= 1;
+            if count < 1 || cur.is(Class("anchored_heading")) || cur.is(Class("heading")) {
+                break;
+            }
+            if let Some(target) = alias_target_in(&cur) {
+                links.push((id.to_string(), target));
+                break;
+            }
+        }
+    }
+
+    for (alias_id, target_name) in links {
+        let source = entries
+            .iter()
+            .find(|e| e.name.as_deref() == Some(target_name.as_str()))
+            .map(|e| {
+                (
+                    e.r#type.clone(),
+                    e.default.clone(),
+                    e.scope.clone(),
+                    e.dynamic,
+                    e.valid_values.clone(),
+                    e.range.clone(),
+                )
+            });
+        let Some((type_, default_, scope_, dynamic_, valid_values_, range_)) = source else {
+            continue;
+        };
+        if let Some(entry) = entries.iter_mut().find(|e| e.id.as_deref() == Some(alias_id.as_str())) {
+            if entry.r#type.is_none() {
+                entry.r#type = type_;
+            }
+            if entry.default.is_none() {
+                entry.default = default_;
+            }
+            if entry.scope.is_none() {
+                entry.scope = scope_;
+            }
+            if entry.dynamic.is_none() {
+                entry.dynamic = dynamic_;
+            }
+            if entry.valid_values.is_none() {
+                entry.valid_values = valid_values_;
+            }
+            if entry.range.is_none() {
+                entry.range = range_;
+            }
+            entry.has_description = true;
+        }
+    }
+}
+
+/// If `node` (or a `p`/`li` inside it) says "An alias for `<code>X</code>`",
+/// return `X`.
+fn alias_target_in(node: &Node) -> Option<String> {
+    let mut candidates: Vec<Node> = Vec::new();
+    if node.is(Name("p")) || node.is(Name("li")) {
+        candidates.push(*node);
+    }
+    candidates.extend(node.find(Name("p")));
+    candidates.extend(node.find(Name("li")));
+    for cand in candidates {
+        if !cand.text().contains("An alias for") {
+            continue;
+        }
+        // The target is a link (`<a>`) or inline code (`<code>`).
+        for selector in [Name("a"), Name("code")] {
+            if let Some(target_node) = cand.find(selector).next() {
+                let target = target_node.text().trim().to_string();
+                if !target.is_empty() && !target.contains(char::is_whitespace) {
+                    return Some(target);
+                }
+            }
+        }
+    }
+    None
 }
 
 /// Fallback for GitBook "one variable per page" reference pages whose variable
@@ -946,6 +1049,39 @@ mod tests {
         let test_dir = env::current_dir().unwrap();
         fs::read_to_string(test_dir.to_str().unwrap().to_owned() + "/src/rust/data/" + file_name)
             .expect("Should have been able to read the test data file")
+    }
+
+    #[test]
+    fn alias_inherits_properties_from_target() {
+        // Some variables are documented only as "An alias for <other>".
+        let html = r#"<div>
+          <h4 id="tmp_memory_table_size" class="heading"><code>tmp_memory_table_size</code></h4>
+          <ul>
+            <li><p>Description: The maximum size of internal in-memory temporary tables.</p></li>
+            <li><p>Command line: <code>--tmp-memory-table-size=#</code></p></li>
+            <li><p>Scope: Global, Session</p></li>
+            <li><p>Dynamic: Yes</p></li>
+            <li><p>Data Type: <code>integer</code></p></li>
+            <li><p>Default Value: <code>16777216</code></p></li>
+          </ul>
+          <h4 id="tmp_table_size" class="heading"><code>tmp_table_size</code></h4>
+          <ul>
+            <li><p>Description: An alias for <code>tmp_memory_table_size</code>.</p></li>
+            <li><p>Command line: <code>--tmp-table-size=#</code></p></li>
+          </ul>
+        </div>"#;
+        let entries = extract_mariadb_from_text(QueryResponse {
+            body: html.to_string(),
+            url: "https://mariadb.com/docs/server/server-management/variables-and-modes/server-system-variables"
+                .to_string(),
+        });
+        let alias = entries
+            .iter()
+            .find(|e| e.name.as_deref() == Some("tmp_table_size"))
+            .expect("alias entry should be extracted");
+        assert_eq!(alias.r#type.as_deref(), Some("integer"));
+        assert_eq!(alias.default.as_deref(), Some("16777216"));
+        assert_eq!(alias.scope, Some(vec!["global".to_string(), "session".to_string()]));
     }
 
     #[test]

@@ -28,3 +28,6 @@ dist/merged-ultraslim.* linguist-vendored
 /package.json export-ignore
 /Cargo.toml export-ignore
 /Cargo.lock export-ignore
+/rustfmt.toml export-ignore
+/cliff.toml export-ignore
+/CHANGELOG.md export-ignore

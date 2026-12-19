@@ -3399,7 +3399,7 @@ $data = array (
     ),
     'handlersocket_verbose' => 
     array (
-      'd' => false,
+      'd' => true,
       't' => 3,
       'a' => 
       array (

@@ -58,18 +58,24 @@
     },
     {
       "cli": "--handlersocket-plain-secret=\"value\"",
-      "default": "Empty",
+      "default": "A random 16-character secret (from 10.11.19, 11.4.13, 11.8.9, 12.3.3, and 13.0.2); empty in 10.6 and earlier releases",
       "dynamic": false,
       "id": "handlersocket_plain_secret",
       "name": "handlersocket_plain_secret",
+      "scope": [
+        "global"
+      ],
       "type": "string"
     },
     {
       "cli": "--handlersocket-plain-secret-wr=\"value\"",
-      "default": "Empty",
+      "default": "The value of handlersocket_plain_secret (from 10.11.19, 11.4.13, 11.8.9, 12.3.3, and 13.0.2); empty in 10.6 and earlier releases",
       "dynamic": false,
       "id": "handlersocket_plain_secret_wr",
       "name": "handlersocket_plain_secret_wr",
+      "scope": [
+        "global"
+      ],
       "type": "string"
     },
     {
@@ -102,7 +108,7 @@
       "name": "handlersocket_rcvbuf",
       "range": {
         "from": 0,
-        "to": 1677216
+        "to": 16777216
       },
       "scope": [
         "global"
@@ -117,7 +123,7 @@
       "name": "handlersocket_readsize",
       "range": {
         "from": 0,
-        "to": 1677216
+        "to": 16777216
       },
       "scope": [
         "global"
@@ -132,7 +138,7 @@
       "name": "handlersocket_sndbuf",
       "range": {
         "from": 0,
-        "to": 1677216
+        "to": 16777216
       },
       "scope": [
         "global"
@@ -187,7 +193,7 @@
     {
       "cli": "--handlersocket-verbose=\"value\"",
       "default": "10",
-      "dynamic": false,
+      "dynamic": true,
       "id": "handlersocket_verbose",
       "name": "handlersocket_verbose",
       "scope": [
@@ -201,6 +207,7 @@
     },
     {
       "cli": "--handlersocket-wrlock-timeout=\"value\"",
+      "default": "12",
       "dynamic": false,
       "id": "handlersocket_wrlock_timeout",
       "name": "handlersocket_wrlock_timeout",

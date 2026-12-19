@@ -3311,7 +3311,8 @@
 |Name|`handlersocket_plain_secret`|
 |Command line|`--handlersocket-plain-secret="value"`|
 |Type of variable|`string`|
-|Default value|`Empty`|
+|Scope|`global`|
+|Default value|`A random 16-character secret (from 10.11.19, 11.4.13, 11.8.9, 12.3.3, and 13.0.2); empty in 10.6 and earlier releases`|
 |Dynamic|`false`|
 
 ### Documentation(s)
@@ -3325,7 +3326,8 @@
 |Name|`handlersocket_plain_secret_wr`|
 |Command line|`--handlersocket-plain-secret-wr="value"`|
 |Type of variable|`string`|
-|Default value|`Empty`|
+|Scope|`global`|
+|Default value|`The value of handlersocket_plain_secret (from 10.11.19, 11.4.13, 11.8.9, 12.3.3, and 13.0.2); empty in 10.6 and earlier releases`|
 |Dynamic|`false`|
 
 ### Documentation(s)
@@ -3372,7 +3374,7 @@
 |Scope|`global`|
 |Default value|`0`|
 |Dynamic|`false`|
-|Range|from: `0` to: `1677216`|
+|Range|from: `0` to: `16777216`|
 
 ### Documentation(s)
 |source|anchor name|
@@ -3388,7 +3390,7 @@
 |Scope|`global`|
 |Default value|`0 (possibly 4096)`|
 |Dynamic|`false`|
-|Range|from: `0` to: `1677216`|
+|Range|from: `0` to: `16777216`|
 
 ### Documentation(s)
 |source|anchor name|
@@ -3404,7 +3406,7 @@
 |Scope|`global`|
 |Default value|`0`|
 |Dynamic|`false`|
-|Range|from: `0` to: `1677216`|
+|Range|from: `0` to: `16777216`|
 
 ### Documentation(s)
 |source|anchor name|
@@ -3467,7 +3469,7 @@
 |Type of variable|`integer`|
 |Scope|`global`|
 |Default value|`10`|
-|Dynamic|`false`|
+|Dynamic|`true`|
 |Valid value(s)|`0`, `10000`|
 
 ### Documentation(s)
@@ -3482,6 +3484,7 @@
 |Command line|`--handlersocket-wrlock-timeout="value"`|
 |Type of variable|`integer`|
 |Scope|`global`|
+|Default value|`12`|
 |Dynamic|`false`|
 |Range|from: `0` to: `3600`|
 
@@ -26250,7 +26253,7 @@
 |Scope|`global`, `session`|
 |Default value|`6`|
 |Dynamic|`true`|
-|Range|from: `3` to: `200`|
+|Range|from: `3`|
 
 ### Documentation(s)
 |source|anchor name|

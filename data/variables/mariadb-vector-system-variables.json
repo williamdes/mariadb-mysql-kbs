@@ -23,8 +23,7 @@
       "id": "mhnsw_default_m",
       "name": "mhnsw_default_m",
       "range": {
-        "from": 3,
-        "to": 200
+        "from": 3
       },
       "scope": [
         "global",

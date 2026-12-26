@@ -3564,6 +3564,7 @@
       "type": "integer"
     },
     {
+      "cli": "--transaction-read-only[={0|1}]",
       "default": "OFF",
       "dynamic": true,
       "id": "transaction_read_only",
